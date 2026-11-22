@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="SCOR">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#151515"/>
+</linearGradient>
+</defs>
+<rect width="1920" height="620" fill="url(#bg)"/>
+<path d="M1180 0h360L1200 620H840z" fill="#242424"/>
+<path d="M1470 0h34L1104 620h-34z" fill="#F5B400" opacity=".7"/>
+<path d="M1540 0h12L1168 620h-12z" fill="#F5B400" opacity=".22"/>
+<path d="M0 618h1920" stroke="#F5B400" stroke-opacity=".3" stroke-width="4"/>
+</svg>

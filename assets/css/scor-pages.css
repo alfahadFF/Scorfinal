@@ -94,3 +94,39 @@ html[lang^="ar"] .scor-page .scor-eyebrow{letter-spacing:0;font-size:15px}
 .scor-contact-page a.scor-whatsapp-pill svg{display:block;width:18px;height:18px;flex:0 0 18px;fill:#F5B400;transition:fill .16s ease}
 .scor-contact-page a.scor-whatsapp-pill:hover,.scor-contact-page a.scor-whatsapp-pill:focus-visible{background:#F5B400;border-color:#F5B400;color:#151515;text-decoration:none}
 .scor-contact-page a.scor-whatsapp-pill:hover svg,.scor-contact-page a.scor-whatsapp-pill:focus-visible svg{fill:#151515}
+
+/* ---------- About Us page (batch 004) ---------- */
+.scor-about-page{color:#111827;background:#fff;line-height:1.7;min-height:300px}
+html[lang^="ar"] .scor-about-page{font-family:'SCOR Cairo',Arial,sans-serif}
+.scor-about-page .scor-page-hero:after{content:"";display:block;height:0}
+.scor-about-page .scor-about-body{padding:36px 0 78px}
+.scor-about-page .scor-about-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.85fr);gap:26px;align-items:start}
+.scor-about-page .scor-about-main{min-width:0}
+.scor-about-page .scor-about-main h2{color:#151515;margin-top:30px}
+.scor-about-page .scor-about-main h2:first-child{margin-top:0}
+.scor-about-page .scor-about-main p{font-size:17px;line-height:1.85;color:#242424;margin:0 0 16px}
+.scor-about-page .scor-about-main strong{color:#151515}
+.scor-about-page ul.scor-about-list{list-style:none;margin:0 0 18px;padding:0}
+.scor-about-page ul.scor-about-list li{position:relative;margin:0 0 12px;padding-inline-start:20px;color:#242424;font-size:17px;line-height:1.8;border-inline-start:3px solid #F5B400;padding-block:2px}
+.scor-about-page ul.scor-about-list li{padding-inline-start:16px}
+.scor-about-page .scor-about-side{background:#242424;color:#fff;padding:30px;border-radius:3px;min-width:0}
+.scor-about-page .scor-about-side h2{color:#fff;font-size:20px;margin:26px 0 12px}
+.scor-about-page .scor-about-side h2:first-child{margin-top:0}
+.scor-about-page .scor-about-address{font-style:normal;color:rgba(255,255,255,.86);font-size:15px;line-height:1.85;margin:0 0 10px;overflow-wrap:anywhere}
+.scor-about-page .scor-about-site{display:inline-block;color:#F5B400;font-weight:700;font-size:15px;text-decoration:none;border-bottom:1px solid rgba(245,180,0,.5);margin-bottom:4px}
+.scor-about-page .scor-about-site:hover,.scor-about-page .scor-about-site:focus-visible{color:#fff;border-bottom-color:#fff}
+.scor-about-page .scor-about-side .director-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:0}
+.scor-about-page .scor-about-side .director-card{border:1px solid rgba(255,255,255,.16);border-top:3px solid #F5B400;background:rgba(255,255,255,.05);padding:14px 16px}
+.scor-about-page .scor-about-side .director-card h3{color:#F5B400;font-size:16px;line-height:1.45;margin:0 0 6px;font-weight:700;text-transform:none}
+.scor-about-page .scor-about-side .director-card p{margin:0;font-size:15px;line-height:1.8}
+.scor-about-page .scor-about-side .director-card a{display:inline-block;color:#fff;text-decoration:none;overflow-wrap:anywhere;border-bottom:1px solid rgba(255,255,255,.35)}
+.scor-about-page .scor-about-side .director-card a:hover,.scor-about-page .scor-about-side .director-card a:focus-visible{color:#F5B400;border-bottom-color:#F5B400}
+.scor-about-page ul.scor-about-offices{list-style:none;margin:0;padding:0}
+.scor-about-page ul.scor-about-offices li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.scor-about-page ul.scor-about-offices strong{color:#fff;font-weight:700}
+.scor-about-page ul.scor-about-offices a{color:#F5B400;font-weight:700;text-decoration:none;direction:ltr;unicode-bidi:isolate}
+.scor-about-page ul.scor-about-offices a:hover,.scor-about-page ul.scor-about-offices a:focus-visible{color:#fff;text-decoration:underline}
+.scor-about-page .scor-about-more{margin:22px 0 0;font-size:14px;line-height:1.9;color:rgba(255,255,255,.8)}
+.scor-about-page .scor-about-more a{color:#F5B400;font-weight:700;text-decoration:none}
+.scor-about-page .scor-about-more a:hover,.scor-about-page .scor-about-more a:focus-visible{color:#fff;text-decoration:underline}
+@media(max-width:980px){.scor-about-page .scor-about-grid{grid-template-columns:1fr}.scor-about-page .scor-about-side{padding:24px}.scor-about-page .scor-about-body{padding:24px 0 52px}.scor-about-page .scor-about-main p,.scor-about-page ul.scor-about-list li{font-size:16px}}

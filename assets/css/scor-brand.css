@@ -338,3 +338,14 @@ footer .logo img, .sf-brand img { height: 30px !important; width: auto !importan
 @media (min-width:1313px) {
   body.fixed:not(.page-index):not(.scor-editorial-page) { padding-top:46px !important; }
 }
+
+/* Batch 004: the page-header band uses a CSS gradient (its data-image-src
+   referenced an image that no longer exists); no parallax script exists. */
+#pageContent .sperate.scor-header-space[data-image-src]{
+  min-height:210px;
+  background-color:#151515;
+  background-image:linear-gradient(115deg,#111827 0%,#151515 55%,#242424 100%);
+  border-bottom:4px solid #F5B400;
+}
+#pageContent .sperate.scor-header-space[data-image-src] h1{color:#fff}
+#pageContent .sperate.scor-header-space[data-image-src] h2{color:rgba(255,255,255,.8)}
