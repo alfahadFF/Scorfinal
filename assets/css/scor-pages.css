@@ -94,6 +94,11 @@ html[lang^="ar"] .scor-page .scor-eyebrow{letter-spacing:0;font-size:15px}
 .scor-contact-page a.scor-whatsapp-pill svg{display:block;width:18px;height:18px;flex:0 0 18px;fill:#F5B400;transition:fill .16s ease}
 .scor-contact-page a.scor-whatsapp-pill:hover,.scor-contact-page a.scor-whatsapp-pill:focus-visible{background:#F5B400;border-color:#F5B400;color:#151515;text-decoration:none}
 .scor-contact-page a.scor-whatsapp-pill:hover svg,.scor-contact-page a.scor-whatsapp-pill:focus-visible svg{fill:#151515}
+.scor-contact-page .scor-telegram-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.scor-contact-page a.scor-telegram-pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1px solid rgba(245,180,0,.45);border-radius:999px;background:rgba(245,180,0,.08);color:#fff;font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;transition:background-color .16s ease,color .16s ease,border-color .16s ease}
+.scor-contact-page a.scor-telegram-pill svg{display:block;width:18px;height:18px;flex:0 0 18px;fill:#F5B400;transition:fill .16s ease}
+.scor-contact-page a.scor-telegram-pill:hover,.scor-contact-page a.scor-telegram-pill:focus-visible{background:#F5B400;border-color:#F5B400;color:#151515;text-decoration:none}
+.scor-contact-page a.scor-telegram-pill:hover svg,.scor-contact-page a.scor-telegram-pill:focus-visible svg{fill:#151515}
 
 /* ---------- About Us page (batch 004) ---------- */
 .scor-about-page{color:#111827;background:#fff;line-height:1.7;min-height:300px}
