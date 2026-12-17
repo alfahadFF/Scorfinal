@@ -17,7 +17,8 @@
     reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} show(); }
   };
   var banner = null;
-  var LANG = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+  var RAW_LANG = (document.documentElement.lang || 'en').toLowerCase();
+  var LANG = /^pt(?:-|$)/.test(RAW_LANG) ? 'pt-br' : (/^es(?:-|$)/.test(RAW_LANG) ? 'es-419' : ((RAW_LANG.match(/^(ar|de|tr|fr|af)(?:-|$)/)||[])[1] || 'en'));
   var AR = LANG === 'ar';
   var STRINGS = {
     ar: {
@@ -40,6 +41,30 @@
       body: 'Tarama deneyiminizi iyileştirmek ve site trafiğini analiz etmek için çerezler kullanıyoruz. Zorunlu olmayan çerezleri kabul edebilir veya reddedebilirsiniz. Şunu okuyun: ',
       policy: 'Gizlilik Politikası',
       reject: 'Reddet', accept: 'Tümünü Kabul Et', settings: 'Çerez Ayarları'
+    },
+    fr: {
+      label: 'Consentement aux cookies',
+      head: 'Nous respectons votre vie privée.',
+      body: 'Nous utilisons des cookies pour améliorer votre expérience de navigation et analyser le trafic du site. Vous pouvez accepter ou refuser les cookies non essentiels. Consultez notre ',
+      policy: 'politique de confidentialité', reject: 'Refuser', accept: 'Tout accepter', settings: 'Paramètres des cookies'
+    },
+    'es-419': {
+      label: 'Consentimiento de cookies',
+      head: 'Valoramos tu privacidad.',
+      body: 'Usamos cookies para mejorar tu experiencia de navegación y analizar el tráfico del sitio. Puedes aceptar o rechazar las cookies no esenciales. Lee nuestra ',
+      policy: 'política de privacidad', reject: 'Rechazar', accept: 'Aceptar todas', settings: 'Configuración de cookies'
+    },
+    'pt-br': {
+      label: 'Consentimento de cookies',
+      head: 'Valorizamos sua privacidade.',
+      body: 'Usamos cookies para melhorar sua experiência de navegação e analisar o tráfego do site. Você pode aceitar ou rejeitar cookies não essenciais. Leia nossa ',
+      policy: 'Política de Privacidade', reject: 'Rejeitar', accept: 'Aceitar todas', settings: 'Configurações de cookies'
+    },
+    af: {
+      label: 'Koekietoestemming',
+      head: 'Ons waardeer jou privaatheid.',
+      body: 'Ons gebruik koekies om jou blaai-ervaring te verbeter en webwerfverkeer te ontleed. Jy kan nie-noodsaaklike koekies aanvaar of weier. Lees ons ',
+      policy: 'Privaatheidsbeleid', reject: 'Weier', accept: 'Aanvaar alles', settings: 'Koekie-instellings'
     }
   };
   var T = STRINGS[LANG] || {
@@ -52,7 +77,9 @@
   function hide() { if (banner) { banner.classList.remove('show'); setTimeout(function () { banner.remove(); banner = null; }, 500); } }
   function show() {
     if (banner) return;
-    var privacy = (document.currentScript && document.currentScript.dataset.privacy) || 'en/services/protection-of-personal-data.html';
+    var currentLocale = (location.pathname.split('/')[1] || 'en').toLowerCase();
+    if (!/^(en|ar|de|tr|fr|es-419|pt-br|af)$/.test(currentLocale)) currentLocale = 'en';
+    var privacy = (document.currentScript && document.currentScript.dataset.privacy) || '/' + currentLocale + '/services/protection-of-personal-data.html';
     banner = document.createElement('div');
     banner.className = 'scor-consent';
     banner.setAttribute('role', 'region');

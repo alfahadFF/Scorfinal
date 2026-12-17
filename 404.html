@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found (404) | SCOR</title>
-<meta name="description" content="The page you are looking for could not be found on the SCOR Heavy Equipment website.">
+<meta id="descriptionMeta" name="description" content="The page you are looking for could not be found on the SCOR Heavy Equipment website.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#151515">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="stylesheet" href="assets/css/scor-consent.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="stylesheet" href="/assets/css/scor-consent.css">
 <style>
 :root{--y:#F5B400;--y2:#C98F00;--c:#151515;--d:#242424;--g:#667085;--t:#111827}
 *{box-sizing:border-box}body{margin:0;font-family:Poppins,Arial,sans-serif;color:var(--t);background:#fff}
@@ -22,22 +22,81 @@ a.btn{background:var(--y);color:var(--c);font-weight:700;text-decoration:none;pa
 a.btn:hover{background:var(--y2);border-color:var(--y2);color:#fff}
 a.btn.ghost{background:transparent;color:var(--c);border-color:var(--d)}
 a.btn.ghost:hover{background:var(--c);color:#fff}
+.locale-links{display:flex;justify-content:center;gap:10px 18px;flex-wrap:wrap;margin:34px auto 0;max-width:760px;font-size:14px}
+.locale-links a{color:#344054;text-decoration:underline;text-underline-offset:3px}.locale-links a[aria-current="page"]{font-weight:700;color:#8a6200}
 footer{background:var(--c);color:#bbb;text-align:center;padding:18px;font-size:14px}
 </style>
 </head>
 <body>
-<header><a href="index.html"><img src="assets/img/companies/scor-logo-dark.png" alt="SCOR" style="height:38px!important;width:auto!important;max-width:240px!important"></a></header>
+<header><a id="homeLink" href="/"><img src="/assets/img/companies/scor-logo-dark.png" alt="SCOR" style="height:38px!important;width:auto!important;max-width:240px!important"></a></header>
 <main>
   <div class="code">4<span>0</span>4</div>
-  <h1>Page Not Found</h1>
-  <p>The page you are looking for is not available or has been removed. Please use the links below to continue browsing SCOR Heavy Equipment.</p>
+  <h1 id="notFoundTitle">Page Not Found</h1>
+  <p id="notFoundBody">The page you are looking for is not available or has been removed. Please use the links below to continue browsing SCOR Heavy Equipment.</p>
   <div class="btns">
-    <a class="btn" href="index.html">Go to Homepage</a>
-    <a class="btn ghost" href="en/products/backhoe-loaders.html">View Products</a>
-    <a class="btn ghost" href="/en/contact.html">Contact Us</a>
+    <a class="btn" id="homeButton" href="/">Go to Homepage</a>
+    <a class="btn ghost" id="productsButton" href="/en/products.html">View Products</a>
+    <a class="btn ghost" id="contactButton" href="/en/contact.html">Contact Us</a>
   </div>
+  <nav class="locale-links" id="errorLanguages" aria-label="Language">
+    <a href="/" hreflang="en">English</a><a href="/ar/" hreflang="ar">العربية</a>
+    <a href="/de/" hreflang="de">Deutsch</a><a href="/tr/" hreflang="tr">Türkçe</a>
+    <a href="/fr/" hreflang="fr">Français</a><a href="/es-419/" hreflang="es-419">Español</a>
+    <a href="/pt-br/" hreflang="pt-BR">Português</a><a href="/af/" hreflang="af">Afrikaans</a>
+  </nav>
 </main>
 <footer>Copyright © 2026 SCOR.</footer>
-<script src="assets/js/scor-consent.js" data-privacy="en/services/protection-of-personal-data.html" defer></script>
+<script>
+(function(){
+  var labels={
+    en:{name:'English',title:'Page Not Found (404) | SCOR',heading:'Page Not Found',body:'The page you are looking for is not available or has been removed. Please use the links below to continue browsing SCOR Heavy Equipment.',home:'Go to Homepage',products:'View Products',contact:'Contact Us',aria:'Language',description:'The page you are looking for could not be found on the SCOR Heavy Equipment website.'},
+    ar:{name:'العربية',title:'الصفحة غير موجودة (404) | SCOR',heading:'الصفحة غير موجودة',body:'الصفحة التي تبحث عنها غير متاحة أو تمت إزالتها. يُرجى استخدام الروابط أدناه لمتابعة تصفح موقع SCOR للمعدات الثقيلة.',home:'الانتقال إلى الصفحة الرئيسية',products:'عرض المنتجات',contact:'اتصل بنا',aria:'اللغة',description:'الصفحة التي تبحث عنها غير موجودة على موقع SCOR للمعدات الثقيلة.'},
+    de:{name:'Deutsch',title:'Seite nicht gefunden (404) | SCOR',heading:'Seite nicht gefunden',body:'Die gesuchte Seite ist nicht verfügbar oder wurde entfernt. Verwenden Sie die folgenden Links, um SCOR Heavy Equipment weiter zu besuchen.',home:'Zur Startseite',products:'Produkte ansehen',contact:'Kontakt',aria:'Sprache',description:'Die gesuchte Seite wurde auf der Website von SCOR Heavy Equipment nicht gefunden.'},
+    tr:{name:'Türkçe',title:'Sayfa Bulunamadı (404) | SCOR',heading:'Sayfa Bulunamadı',body:'Aradığınız sayfa mevcut değil veya kaldırılmış. SCOR Heavy Equipment sitesinde gezinmeye devam etmek için aşağıdaki bağlantıları kullanın.',home:'Ana Sayfaya Git',products:'Ürünleri Görüntüle',contact:'Bize Ulaşın',aria:'Dil',description:'Aradığınız sayfa SCOR Heavy Equipment web sitesinde bulunamadı.'},
+    fr:{name:'Français',title:'Page introuvable (404) | SCOR',heading:'Page introuvable',body:'La page que vous recherchez est indisponible ou a été supprimée. Utilisez les liens ci-dessous pour continuer à parcourir le site de SCOR Heavy Equipment.',home:'Accéder à l’accueil',products:'Voir les produits',contact:'Nous contacter',aria:'Langue',description:'La page que vous recherchez est introuvable sur le site de SCOR Heavy Equipment.'},
+    'es-419':{name:'Español',title:'Página no encontrada (404) | SCOR',heading:'Página no encontrada',body:'La página que buscas no está disponible o se eliminó. Usa los enlaces de abajo para seguir navegando por el sitio de SCOR Heavy Equipment.',home:'Ir al inicio',products:'Ver productos',contact:'Contáctanos',aria:'Idioma',description:'La página que buscas no se encontró en el sitio web de SCOR Heavy Equipment.'},
+    'pt-br':{name:'Português',title:'Página não encontrada (404) | SCOR',heading:'Página não encontrada',body:'A página que você procura não está disponível ou foi removida. Use os links abaixo para continuar navegando no site da SCOR Heavy Equipment.',home:'Ir para a página inicial',products:'Ver produtos',contact:'Fale conosco',aria:'Idioma',description:'A página que você procura não foi encontrada no site da SCOR Heavy Equipment.'},
+    af:{name:'Afrikaans',title:'Bladsy nie gevind nie (404) | SCOR',heading:'Bladsy nie gevind nie',body:'Die bladsy waarna jy soek, is nie beskikbaar nie of is verwyder. Gebruik die skakels hieronder om verder deur die SCOR Heavy Equipment-webwerf te blaai.',home:'Gaan na tuisblad',products:'Bekyk produkte',contact:'Kontak ons',aria:'Taal',description:'Die bladsy waarna jy soek, kon nie op die SCOR Heavy Equipment-webwerf gevind word nie.'}
+  };
+  function localeOf(value){
+    var l=(value||'').toLowerCase();
+    if(/^pt(?:-|$)/.test(l))return 'pt-br';
+    if(/^es(?:-|$)/.test(l))return 'es-419';
+    if(/^fr(?:-|$)/.test(l))return 'fr';
+    if(/^af(?:-|$)/.test(l))return 'af';
+    var m=l.match(/^(en|ar|de|tr)(?:-|$)/);return m?m[1]:null;
+  }
+  var segment=location.pathname.split('/').filter(Boolean)[0]||'';
+  var lang=localeOf(segment);
+  if(!lang){try{lang=localeOf(localStorage.getItem('scor-lang'));}catch(e){}}
+  if(!lang){var prefs=navigator.languages||[navigator.language||'en'];for(var i=0;i<prefs.length;i++){lang=localeOf(prefs[i]);if(lang)break;}}
+  lang=lang||'en';
+  var t=labels[lang],prefix=lang==='en'?'/en':'/'+lang,homePath=lang==='en'?'/':'/'+lang+'/';
+  document.documentElement.lang=lang==='pt-br'?'pt-BR':lang;
+  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.title=t.title;
+  document.getElementById('notFoundTitle').textContent=t.heading;
+  document.getElementById('notFoundBody').textContent=t.body;
+  document.getElementById('homeButton').textContent=t.home;
+  document.getElementById('productsButton').textContent=t.products;
+  document.getElementById('contactButton').textContent=t.contact;
+  document.getElementById('homeLink').href=homePath;
+  document.getElementById('homeButton').href=homePath;
+  document.getElementById('productsButton').href=prefix+'/products.html';
+  document.getElementById('contactButton').href=prefix+'/contact.html';
+  document.getElementById('descriptionMeta').content=t.description;
+  var nav=document.getElementById('errorLanguages');nav.setAttribute('aria-label',t.aria);
+  Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){
+    var code=localeOf(a.getAttribute('hreflang'))||'en';
+    a.href=code==='en'?'/':'/'+code+'/';
+    a.textContent=labels[code].name;
+    if(code===lang)a.setAttribute('aria-current','page');
+    a.addEventListener('click',function(){try{localStorage.setItem('scor-lang',code);}catch(e){}});
+  });
+  var consent=document.querySelector('script[data-privacy]');
+  if(consent)consent.dataset.privacy=prefix+'/services/protection-of-personal-data.html';
+})();
+</script>
+<script data-privacy="/en/services/protection-of-personal-data.html" defer src="/assets/js/scor-consent.js?v=locales-20261015"></script>
 </body>
 </html>
