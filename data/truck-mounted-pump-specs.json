@@ -3,8 +3,186 @@
   "source_brand": "SCOR Heavy Machinery",
   "approved_naming_rule": "DE + approved nominal model size + PM; do not add boom-section counts to display names.",
   "match_policy": "Only unique exact size matches were applied. Ambiguous duplicate sizes and sizes without an approved code remain pending user mapping.",
-  "images_status": "Photos will be added in batches when supplied by the user.",
+  "images_status": "Six user-supplied photos are included for DE17PM; image statuses for the other models are unchanged.",
   "published_models": [
+    {
+      "display_name": "DE17PM",
+      "slug": "de17pm",
+      "source_heading_ar": "17M Concrete Pump Truck",
+      "source_model_code": "JH5200THB-17m",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 5,
+      "variant": "17 m model",
+      "image_status": "six_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de17pm/DE17-1.jpg",
+        "/assets/img/scor-products/de17pm/DE17-1m.jpeg",
+        "/assets/img/scor-products/de17pm/DE17-1v.jpeg",
+        "/assets/img/scor-products/de17pm/DE17-2.jpeg",
+        "/assets/img/scor-products/de17pm/DE17-2m.jpeg",
+        "/assets/img/scor-products/de17pm/DE17-2v.jpeg"
+      ],
+      "description_en": "Truck-mounted concrete pump with a listed vertical reach of 17 m and a horizontal placing range of 14 m. The source lists a theoretical volume of 90 m³ separately from high/low-speed pumping rates of 40/50 m³/h.",
+      "card_description_en": "Vertical reach: 17 m; horizontal range: 14 m. Source-listed figures: 90 m³ theoretical volume; 40/50 m³/h high/low-speed pumping rates.",
+      "notes_en": [
+        "The product description states 5 boom sections, while the specification table lists 4 boom arms. Both source entries are shown separately; the discrepancy remains unresolved.",
+        "The table lists 90 m³ as theoretical volume separately from 40/50 m³/h as high/low-speed pumping rates. The figures have not been combined or reinterpreted."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis and Model",
+          "rows": [
+            {
+              "label_en": "Factory model code",
+              "value": "JH5200THB-17m",
+              "source_value_ar": "JH5200THB-17m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Chassis type",
+              "value": "Custom chassis",
+              "source_value_ar": "شاسيه مخصص",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Engine power (specification table)",
+              "value": "150 kW",
+              "source_value_ar": "150 kW (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Engine speed (specification table)",
+              "value": "2200 rpm",
+              "source_value_ar": "2200 rpm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Vertical reach (listed)",
+              "value": "17 m",
+              "source_value_ar": "17 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "14 m",
+              "source_value_ar": "14 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "13 m",
+              "source_value_ar": "13 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom sections (product description)",
+              "value": "5 sections",
+              "source_value_ar": "النبذة: 5 أقسام",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom arms (specification table)",
+              "value": "4 arms",
+              "source_value_ar": "الجدول: 4 أذرع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom opening",
+              "value": "5 m",
+              "source_value_ar": "فتحة الذراع 5 m",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Front/rear outrigger spans",
+              "value": "4350/3260 mm",
+              "source_value_ar": "امتداد الدعامات الأمامية/الخلفية 4350/3260 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "خرطوم النهاية 3000 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "أنبوب التوصيل 125 mm",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Theoretical volume (as listed)",
+              "value": "90 m³",
+              "source_value_ar": "90 m³ (حجم نظري)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping rate (high/low speed, as listed)",
+              "value": "40/50 m³/h",
+              "source_value_ar": "40/50 m³/h (سرعة ضخ عالي/منخفض)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete outlet pressure (high/low, as listed)",
+              "value": "11/8 MPa",
+              "source_value_ar": "11/8 MPa (عالي/منخفض)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "500 L",
+              "source_value_ar": "القادوس 500 L",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic system pressure",
+              "value": "32 MPa",
+              "source_value_ar": "ضغط النظام الهيدروليكي 32 MPa",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil tank capacity",
+              "value": "320 L",
+              "source_value_ar": "خزان الزيت 320 L",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Vehicle dimensions (L × W × H)",
+              "value": "6900 × 2000 × 3000 mm",
+              "source_value_ar": "6900 × 2000 × 3000 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Vehicle weight",
+              "value": "11 T",
+              "source_value_ar": "11 T",
+              "value_is_translated": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "display_name": "DE38PM",
       "slug": "de38pm",
@@ -1823,5 +2001,15 @@
     "DE30PM",
     "DE36PM"
   ],
-  "existing_DE36PM_note": "Display label corrected to DE36PM; its specifications were held because the source has separate 36m Z and RZ variants."
+  "existing_DE36PM_note": "Display label corrected to DE36PM; its specifications were held because the source has separate 36m Z and RZ variants.",
+  "price_note_by_language": {
+    "en": "Price varies depending on the truck cab price.",
+    "ar": "السعر يختلف حسب سعر رأس الشاحنة.",
+    "de": "Der Preis variiert je nach Preis des Lkw-Fahrerhauses.",
+    "tr": "Fiyat, kamyon kabininin fiyatına göre değişir.",
+    "fr": "Le prix varie en fonction du prix de la cabine du camion.",
+    "es-419": "El precio varía según el precio de la cabina del camión.",
+    "pt-br": "O preço varia de acordo com o preço da cabine do caminhão.",
+    "af": "Die prys wissel na gelang van die prys van die vragmotorkajuit."
+  }
 }
