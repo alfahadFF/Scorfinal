@@ -3,10 +3,12 @@
   function init() {
     if (document.querySelector('.scor-lang-btn')) return;
     var lang = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
-    var current = lang.indexOf('ar') === 0 ? 'عربي' : 'EN';
+    var currentLabels = { ar: 'عربي', en: 'EN', de: 'DE', tr: 'TR', fr: 'FR', 'es-419': 'ES', 'pt-br': 'PT-BR', af: 'AF' };
+    var current = currentLabels[lang] || currentLabels[lang.split('-')[0]] || 'EN';
+    var ariaLabels = { ar: 'اللغة', en: 'Language', de: 'Sprache', tr: 'Dil', fr: 'Langue', 'es-419': 'Idioma', 'pt-br': 'Idioma', af: 'Taal' };
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'scor-lang-btn';
-    btn.setAttribute('aria-label', 'Language / اللغة');
+    btn.setAttribute('aria-label', ariaLabels[lang] || ariaLabels[lang.split('-')[0]] || 'Language');
     btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg><span>' + current + '</span>';
     btn.addEventListener('click', function () {
       var loc = document.querySelector('#localization');
@@ -26,8 +28,9 @@
 /* Add the MS category to existing header menus. Other menu items stay intact. */
 (function(){
   function addMortarCategory(){
-    var lang=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
-    var labels={ar:'ماكينات رش الملاط واللياسة',en:'Mortar Spraying Machines',de:'Mörtelspritzmaschinen',tr:'Harç Püskürtme Makineleri'};
+    var rawLang=(document.documentElement.lang||'en').toLowerCase();
+    var lang=(rawLang==='pt-br'||rawLang==='es-419')?rawLang:rawLang.split('-')[0];
+    var labels={ar:'ماكينات رش الملاط واللياسة',en:'Mortar Spraying Machines',de:'Mörtelspritzmaschinen',tr:'Harç Püskürtme Makineleri',fr:'Machines de projection de mortier','es-419':'Máquinas de proyección de mortero','pt-br':'Máquinas de projeção de argamassa',af:'Mortelspuitmasjiene'};
     if(!labels[lang]) lang='en';
     var href='/'+lang+'/products/mortar-spraying-machines.html';
     var anchor=document.querySelector('#mobileMenu a[href$="trailer-concrete-pumps.html"]');
@@ -110,8 +113,9 @@
 
     var globe = header.querySelector('.scor-lang-btn span');
     var globeMobileLabel = globe ? globe.textContent : '';
-    var labels = { ar: 'عربي', en: 'EN', de: 'DE', tr: 'TR' };
-    var language = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+    var labels = { ar: 'عربي', en: 'EN', de: 'DE', tr: 'TR', fr: 'FR', 'es-419': 'ES', 'pt-br': 'PT-BR', af: 'AF' };
+    var rawLanguage = (document.documentElement.lang || 'en').toLowerCase();
+    var language = (rawLanguage === 'es-419' || rawLanguage === 'pt-br') ? rawLanguage : rawLanguage.split('-')[0];
     var controlFor = function (item) { return item.querySelector(':scope > a.scrs'); };
     var panelFor = function (item) { return item.querySelector(':scope > .dropDown'); };
 
@@ -249,8 +253,9 @@
     var panel=menu && menu.querySelector('.row.dropDown');
     if(!trigger || !panel) return;
     if(!panel.id) panel.id='scor-mobile-navigation';
-    var lang=(document.documentElement.lang || 'en').toLowerCase().split('-')[0];
-    var labels={ar:'القائمة',en:'Menu',de:'Menü',tr:'Menü'};
+    var rawLang=(document.documentElement.lang || 'en').toLowerCase();
+    var lang=(rawLang==='es-419'||rawLang==='pt-br')?rawLang:rawLang.split('-')[0];
+    var labels={ar:'القائمة',en:'Menu',de:'Menü',tr:'Menü',fr:'Menu','es-419':'Menú','pt-br':'Menu',af:'Kieslys'};
     trigger.setAttribute('role','button');trigger.setAttribute('tabindex','0');
     trigger.setAttribute('aria-label',labels[lang] || labels.en);
     trigger.setAttribute('aria-controls',panel.id);

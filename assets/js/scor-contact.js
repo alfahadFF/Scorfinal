@@ -7,7 +7,11 @@
     en: { sending: 'Sending...', ok: 'Thank you! Your message has been sent successfully. We will contact you shortly.', err: 'Sorry, sending failed. Please write to us directly at info@scor-sy.de.' },
     de: { sending: 'Senden...', ok: 'Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet. Wir melden uns in Kürze bei Ihnen.', err: 'Das Senden ist leider fehlgeschlagen. Bitte schreiben Sie uns direkt an info@scor-sy.de.' },
     tr: { sending: 'Gönderiliyor...', ok: 'Teşekkürler! Mesajınız başarıyla gönderildi. Kısa süre içinde size ulaşacağız.', err: 'Gönderim başarısız oldu. Lütfen doğrudan info@scor-sy.de adresine yazın.' },
-    ar: { sending: 'جارٍ الإرسال...', ok: 'شكرًا لك! تم إرسال رسالتك بنجاح. سنتصل بك قريبًا.', err: 'عذرًا، فشل الإرسال. يرجى مراسلتنا مباشرة على info@scor-sy.de.' }
+    ar: { sending: 'جارٍ الإرسال...', ok: 'شكرًا لك! تم إرسال رسالتك بنجاح. سنتصل بك قريبًا.', err: 'عذرًا، فشل الإرسال. يرجى مراسلتنا مباشرة على info@scor-sy.de.' },
+    fr: { sending: 'Envoi en cours...', ok: 'Merci ! Votre message a bien été envoyé. Nous vous contacterons bientôt.', err: 'Désolé, l’envoi a échoué. Veuillez nous écrire directement à info@scor-sy.de.' },
+    'es-419': { sending: 'Enviando...', ok: '¡Gracias! Tu mensaje se envió correctamente. Nos pondremos en contacto contigo pronto.', err: 'Lo sentimos, no se pudo enviar el mensaje. Escríbenos directamente a info@scor-sy.de.' },
+    'pt-br': { sending: 'Enviando...', ok: 'Obrigado! Sua mensagem foi enviada com sucesso. Entraremos em contato em breve.', err: 'Desculpe, não foi possível enviar. Escreva diretamente para info@scor-sy.de.' },
+    af: { sending: 'Word gestuur...', ok: 'Dankie! Jou boodskap is suksesvol gestuur. Ons kontak jou binnekort.', err: 'Jammer, die boodskap kon nie gestuur word nie. Skryf asseblief direk aan info@scor-sy.de.' }
   };
 
   function send(form) {
@@ -15,7 +19,7 @@
     if (form.checkValidity && !form.checkValidity()) { form.reportValidity(); return; }
     form.dataset.scorSending = '1';
     var seg = (location.pathname.split('/')[1] || 'en').toLowerCase();
-    var msg = MSG[['ar', 'de', 'tr'].indexOf(seg) >= 0 ? seg : 'en'];
+    var msg = MSG[Object.prototype.hasOwnProperty.call(MSG, seg) ? seg : 'en'];
     var btn = form.querySelector('button[type="submit"]');
     var oldText = btn ? btn.textContent : '';
     if (btn) { btn.disabled = true; btn.textContent = msg.sending; }
