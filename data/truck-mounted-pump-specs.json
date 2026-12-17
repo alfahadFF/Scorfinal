@@ -1,0 +1,1827 @@
+{
+  "source_file": "SCOR_Pump_Trucks_Extracted.txt",
+  "source_brand": "SCOR Heavy Machinery",
+  "approved_naming_rule": "DE + approved nominal model size + PM; do not add boom-section counts to display names.",
+  "match_policy": "Only unique exact size matches were applied. Ambiguous duplicate sizes and sizes without an approved code remain pending user mapping.",
+  "images_status": "Photos will be added in batches when supplied by the user.",
+  "published_models": [
+    {
+      "display_name": "DE38PM",
+      "slug": "de38pm",
+      "source_heading_ar": "38م - خفيفة الوزن",
+      "variant": "Lightweight configuration",
+      "image_status": "pending_user_batch",
+      "description_en": "Lightweight truck-mounted concrete pump with a maximum vertical reach of 37.3 m and a theoretical pumping rate of 105 m³/h.",
+      "card_description_en": "Lightweight configuration. Vertical reach: 37.3 m. Theoretical pumping output: 105 m³/h.",
+      "notes_en": [
+        "The source does not state the unit for the required engine-power figure or main-pump displacement."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Required engine power",
+              "value": "220",
+              "source_value_ar": "قدرة المحرك المطلوبة: 220",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suitable wheelbase",
+              "value": "2 axles (4800–5200 mm) / 3 axles (5700–6200 mm)",
+              "source_value_ar": "محوران (4800-5200) / ٣ محاور (5700-6200)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "37.3 m",
+              "source_value_ar": "أقصى ارتفاع رأسي (م): 37.3",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "33.6 m",
+              "source_value_ar": "مدى التوزيع الأفقي (م): 33.6",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "25.8 m",
+              "source_value_ar": "عمق التوزيع (م): 25.8",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom articulation angles",
+              "value": "90° / 180° / 180° / 235° / 220°",
+              "source_value_ar": "90°/180°/180°/235°/220°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "value": "Fixed-displacement pump",
+              "source_value_ar": "مضخة ثابتة الإزاحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "470°",
+              "source_value_ar": "زاوية دوران البرج: 470°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "6298 mm",
+              "source_value_ar": "العرض بين الدعامات الأمامية (مم): 6298",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "8230 mm",
+              "source_value_ar": "العرض بين الدعامات الخلفية (مم): 8230",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "value": "8034 mm",
+              "source_value_ar": "المسافة الطولية بين الدعامات (مم): 8034",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "value": "X-R",
+              "source_value_ar": "نمط فتح الدعامات: X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "طول الخرطوم النهائي (مم): 3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Minimum boom deployment height",
+              "value": "7.5 m",
+              "source_value_ar": "أدنى ارتفاع لفتح الذراع (م): 7.5",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "قطر أنبوب الخرسانة (مم): 125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "value": "Powered from the truck chassis",
+              "source_value_ar": "تغذية من الشاسيه",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Control unit",
+              "value": "Electronic control unit",
+              "source_value_ar": "وحدة تحكم إلكترونية",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "جهد التشغيل (فولت): 24",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "value": "TECHWELL/OHM",
+              "source_value_ar": "TECHWELL/OHM",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "value": "Open circuit",
+              "source_value_ar": "دارة مفتوحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "System operating pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "PUSH/REXROTH",
+              "source_value_ar": "PUSH/REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "value": "PD11V192C/A11VO190",
+              "source_value_ar": "PD11V192C/A11VO190",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main pump displacement",
+              "value": "190",
+              "source_value_ar": "إزاحة المضخة الرئيسية: 190",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suction and return filter brand",
+              "value": "هاي تشو لي كه",
+              "source_value_ar": "هاي تشو لي كه",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom directional valve brand",
+              "value": "كه ماي/نوما",
+              "source_value_ar": "كه ماي/نوما",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "value": "OMT/NEM",
+              "source_value_ar": "OMT/NEM",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger directional valve brand",
+              "value": "Known Chinese brand",
+              "source_value_ar": "ماركة صينية معروفة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Cylinder seal brand",
+              "value": "Parker (United States)",
+              "source_value_ar": "Parker (الولايات المتحدة)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "610 L",
+              "source_value_ar": "سعة خزان زيت الهيدروليك (لتر): 610",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Air-cooled",
+              "source_value_ar": "تبريد هوائي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic cylinder brand",
+              "value": "شيه لي",
+              "source_value_ar": "شيه لي",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Transmission case brand",
+              "value": "جيه باي / سي باو / نان هوا",
+              "source_value_ar": "جيه باي / سي باو / نان هوا",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "value": "Eaton",
+              "source_value_ar": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Washing System",
+          "rows": [
+            {
+              "label_en": "Water pump",
+              "value": "High-pressure water pump",
+              "source_value_ar": "مضخة ماء عالية الضغط",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Water tank configuration",
+              "value": "Two tanks mounted at the outriggers on both sides",
+              "source_value_ar": "خزانان عند الدعامات على الجانبين",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Washing-water tank capacity",
+              "value": "330 L × 2",
+              "source_value_ar": "330 × 2 لتر",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Upper-structure dimensions (L × W × H)",
+              "value": "8060 × 2510 × 2810 mm",
+              "source_value_ar": "8060 × 2510 × 2810 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Approximate upper-structure weight",
+              "value": "16.5 t",
+              "source_value_ar": "16.5 طن",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Upper-structure shipping containers",
+              "value": "40HC",
+              "source_value_ar": "40HC",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete distribution valve",
+              "value": "S-valve",
+              "source_value_ar": "صمام S",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete piston manufacture",
+              "value": "Chinese-made",
+              "source_value_ar": "صيني الصنع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping drive-cylinder size",
+              "value": "140/80",
+              "source_value_ar": "140/80",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "8 MPa",
+              "source_value_ar": "8 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "105 m³/h",
+              "source_value_ar": "105 م³/ساعة",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "value": "230 × 1650 mm",
+              "source_value_ar": "230 × 1650",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical stroke rate",
+              "value": "25.5",
+              "source_value_ar": "25.5",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 م³",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "value": "160–220 mm",
+              "source_value_ar": "160-220 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Central lubrication",
+              "source_value_ar": "تشحيم مركزي",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE52PM",
+      "slug": "de52pm",
+      "source_heading_ar": "52م",
+      "variant": null,
+      "image_status": "pending_user_batch",
+      "description_en": "Truck-mounted concrete pump with a maximum vertical reach of 51.3 m and a theoretical pumping rate of 165 m³/h.",
+      "card_description_en": "Maximum vertical reach: 51.3 m. Theoretical pumping output: 165 m³/h.",
+      "notes_en": [
+        "The source lists two engine-power options but gives the hydraulic pump model and displacement as two 190-class pumps / 380. Confirm the applicable configuration with the supplier. The source does not state units for engine power or pump displacement."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Required engine power",
+              "value": "440 (two main pumps, 190 class) / 300 (two main pumps, 130 class)",
+              "source_value_ar": "440 (مضختان رئيسيتان فئة 190) / 300 (مضختان رئيسيتان فئة 130)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Suitable wheelbase",
+              "value": "3 axles (5700–6200 mm) / 4 axles (5700–7900 mm); distance between first and second axles ≥ 1950 mm",
+              "source_value_ar": "٣ محاور (5700-6200) / ٤ محاور (5700-7900)، المسافة بين الأول والثاني ≥ 1950",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "51.3 m",
+              "source_value_ar": "أقصى ارتفاع رأسي (م): 51.3",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "47.5 m",
+              "source_value_ar": "مدى التوزيع الأفقي (م): 47.5",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "36.8 m",
+              "source_value_ar": "عمق التوزيع (م): 36.8",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom articulation angles",
+              "value": "90° / 180° / 180° / 235° / 220° / 110°",
+              "source_value_ar": "90°/180°/180°/235°/220°/110°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "value": "Variable-displacement pump with proportional electric control",
+              "source_value_ar": "مضخة متغيرة الإزاحة بتحكم كهربائي تناسبي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "470°",
+              "source_value_ar": "زاوية دوران البرج: 470°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "9650 mm",
+              "source_value_ar": "العرض بين الدعامات الأمامية (مم): 9650",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "10320 mm",
+              "source_value_ar": "العرض بين الدعامات الخلفية (مم): 10320",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "value": "9780 mm",
+              "source_value_ar": "المسافة الطولية بين الدعامات (مم): 9780",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "value": "X-R",
+              "source_value_ar": "نمط فتح الدعامات: X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "طول الخرطوم النهائي (مم): 3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Minimum boom deployment height",
+              "value": "13.3 m",
+              "source_value_ar": "أدنى ارتفاع لفتح الذراع (م): 13.3",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "قطر أنبوب الخرسانة (مم): 125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "value": "Powered from the truck chassis",
+              "source_value_ar": "تغذية من الشاسيه",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Control unit",
+              "value": "Electronic control unit",
+              "source_value_ar": "وحدة تحكم إلكترونية",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "جهد التشغيل (فولت): 24",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "value": "TECHWELL/OHM",
+              "source_value_ar": "TECHWELL/OHM",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "value": "Open circuit",
+              "source_value_ar": "دارة مفتوحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "System operating pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "PUSH/REXROTH",
+              "source_value_ar": "PUSH/REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "value": "Two main pumps, 190 class",
+              "source_value_ar": "مضختان فئة 190",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main pump displacement",
+              "value": "380",
+              "source_value_ar": "380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suction and return filter brand",
+              "value": "هاي تشو لي كه",
+              "source_value_ar": "هاي تشو لي كه",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom directional valve brand",
+              "value": "كه ماي/نوما",
+              "source_value_ar": "كه ماي/نوما",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "value": "HAWE",
+              "source_value_ar": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger directional valve brand",
+              "value": "Known Chinese brand",
+              "source_value_ar": "ماركة صينية معروفة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Cylinder seal brand",
+              "value": "Parker (United States)",
+              "source_value_ar": "Parker (الولايات المتحدة)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "600 L",
+              "source_value_ar": "600 لتر",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Air-cooled",
+              "source_value_ar": "تبريد هوائي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic cylinder brand",
+              "value": "شيه لي",
+              "source_value_ar": "شيه لي",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Transmission case brand",
+              "value": "جيه باي / سي باو / نان هوا",
+              "source_value_ar": "جيه باي / سي باو / نان هوا",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "value": "Eaton",
+              "source_value_ar": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Washing System",
+          "rows": [
+            {
+              "label_en": "Water pump",
+              "value": "High-pressure water pump",
+              "source_value_ar": "مضخة ماء عالية الضغط",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Water tank configuration",
+              "value": "Tank mounted at one outrigger side",
+              "source_value_ar": "خزان عند الدعامة على جانب واحد",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Washing-water tank capacity",
+              "value": "520 L",
+              "source_value_ar": "520 لتر",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Upper-structure dimensions (L × W × H)",
+              "value": "10879 × 2544 × 3701 mm",
+              "source_value_ar": "10879 × 2544 × 3701 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Approximate upper-structure weight",
+              "value": "26.1 t (including oil)",
+              "source_value_ar": "26.1 طن (شامل الزيت)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Upper-structure shipping containers",
+              "value": "40HC + 40HC",
+              "source_value_ar": "40HC+40HC",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete distribution valve",
+              "value": "S-valve",
+              "source_value_ar": "صمام S",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete piston manufacture",
+              "value": "Chinese-made",
+              "source_value_ar": "صيني الصنع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping drive-cylinder size",
+              "value": "140/90",
+              "source_value_ar": "140/90",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "9.1 MPa",
+              "source_value_ar": "9.1 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "165 m³/h",
+              "source_value_ar": "165 م³/ساعة",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "value": "260 × 1900 mm",
+              "source_value_ar": "260 × 1900",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical stroke rate",
+              "value": "27",
+              "source_value_ar": "27",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 م³",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "value": "160–220 mm",
+              "source_value_ar": "160-220 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Central lubrication",
+              "source_value_ar": "تشحيم مركزي",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE58PM",
+      "slug": "de58pm",
+      "source_heading_ar": "58م - فئة C",
+      "variant": "Class C configuration",
+      "image_status": "pending_user_batch",
+      "description_en": "Class C truck-mounted concrete pump configuration with a maximum vertical reach of 57.1 m and a theoretical pumping rate of 180 m³/h.",
+      "card_description_en": "Class C configuration. Vertical reach: 57.1 m. Theoretical pumping output: 180 m³/h.",
+      "notes_en": [
+        "The source lists two engine-power options but gives the hydraulic pump model and displacement as two 190-class pumps / 380. Confirm the applicable configuration with the supplier. The source does not state units for engine power or pump displacement."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Supplier configuration",
+          "rows": [
+            {
+              "label_en": "Supplier configuration",
+              "value": "Class C",
+              "source_value_ar": "فئة C",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Required engine power",
+              "value": "440 (two main pumps, 190 class) / 300 (two main pumps, 130 class)",
+              "source_value_ar": "440 (مضختان رئيسيتان فئة 190) / 300 (مضختان رئيسيتان فئة 130)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Suitable wheelbase",
+              "value": "4 or 5 axles (7700–9100 mm); distance between first and second axles ≥ 1950 mm",
+              "source_value_ar": "٤ محاور/٥ محاور (7700-9100)، المسافة بين المحورين الأول والثاني ≥ 1950",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "57.1 m",
+              "source_value_ar": "أقصى ارتفاع رأسي (م): 57.1",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "53.1 m",
+              "source_value_ar": "مدى التوزيع الأفقي (م): 53.1",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "40.9 m",
+              "source_value_ar": "عمق التوزيع (م): 40.9",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom articulation angles",
+              "value": "90° / 180° / 180° / 240° / 192° / 90°",
+              "source_value_ar": "90°/180°/180°/240°/192°/90°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "value": "Variable-displacement pump with proportional electric control",
+              "source_value_ar": "مضخة متغيرة الإزاحة بتحكم كهربائي تناسبي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "470°",
+              "source_value_ar": "زاوية دوران البرج: 470°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "9600 mm",
+              "source_value_ar": "العرض بين الدعامات الأمامية (مم): 9600",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "13100 mm",
+              "source_value_ar": "العرض بين الدعامات الخلفية (مم): 13100",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "value": "10400 mm",
+              "source_value_ar": "المسافة الطولية بين الدعامات (مم): 10400",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "value": "X-R",
+              "source_value_ar": "نمط فتح الدعامات: X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "طول الخرطوم النهائي (مم): 3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Minimum boom deployment height",
+              "value": "12.3 m",
+              "source_value_ar": "أدنى ارتفاع لفتح الذراع (م): 12.3",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "قطر أنبوب الخرسانة (مم): 125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "value": "Powered from the truck chassis",
+              "source_value_ar": "تغذية من الشاسيه",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Control unit",
+              "value": "Electronic control unit",
+              "source_value_ar": "وحدة تحكم إلكترونية",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "جهد التشغيل (فولت): 24",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "value": "TECHWELL/OHM",
+              "source_value_ar": "TECHWELL/OHM",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "value": "Open circuit",
+              "source_value_ar": "دارة مفتوحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "System operating pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "PUSH/REXROTH",
+              "source_value_ar": "PUSH/REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "value": "Two main pumps, 190 class",
+              "source_value_ar": "مضختان فئة 190",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main pump displacement",
+              "value": "380",
+              "source_value_ar": "380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suction and return filter brand",
+              "value": "هاي تشو لي كه",
+              "source_value_ar": "هاي تشو لي كه",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom directional valve brand",
+              "value": "كه ماي/نوما",
+              "source_value_ar": "كه ماي/نوما",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "value": "HAWE",
+              "source_value_ar": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger directional valve brand",
+              "value": "Known Chinese brand",
+              "source_value_ar": "ماركة صينية معروفة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Cylinder seal brand",
+              "value": "Parker (United States)",
+              "source_value_ar": "Parker (الولايات المتحدة)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "600 L",
+              "source_value_ar": "600 لتر",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Air-cooled",
+              "source_value_ar": "تبريد هوائي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic cylinder brand",
+              "value": "شيه لي",
+              "source_value_ar": "شيه لي",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Transmission case brand",
+              "value": "جيه باي / سي باو / نان هوا",
+              "source_value_ar": "جيه باي / سي باو / نان هوا",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "value": "Eaton",
+              "source_value_ar": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Washing System",
+          "rows": [
+            {
+              "label_en": "Water pump",
+              "value": "High-pressure water pump",
+              "source_value_ar": "مضخة ماء عالية الضغط",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Water tank configuration",
+              "value": "Two tanks mounted at the outriggers on both sides",
+              "source_value_ar": "خزانان عند الدعامات على الجانبين",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Washing-water tank capacity",
+              "value": "900 L × 2",
+              "source_value_ar": "900 × 2 لتر",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Upper-structure dimensions (L × W × H)",
+              "value": "12760 × 2550 × 3618 mm",
+              "source_value_ar": "12760 × 2550 × 3618 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Approximate upper-structure weight",
+              "value": "34 t",
+              "source_value_ar": "34 طن",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Upper-structure shipping containers",
+              "value": "45HC + 45HC",
+              "source_value_ar": "45HC+45HC",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete distribution valve",
+              "value": "S-valve",
+              "source_value_ar": "صمام S",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete piston manufacture",
+              "value": "Chinese-made",
+              "source_value_ar": "صيني الصنع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping drive-cylinder size",
+              "value": "140/90",
+              "source_value_ar": "140/90",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "9.1 MPa",
+              "source_value_ar": "9.1 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "180 m³/h",
+              "source_value_ar": "180 م³/ساعة",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "value": "260 × 2100 mm",
+              "source_value_ar": "260 × 2100",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical stroke rate",
+              "value": "27",
+              "source_value_ar": "27",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 م³",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "value": "160–220 mm",
+              "source_value_ar": "160-220 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Central lubrication",
+              "source_value_ar": "تشحيم مركزي",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE62PM",
+      "slug": "de62pm",
+      "source_heading_ar": "62م - فئة E",
+      "variant": "Class E configuration",
+      "image_status": "pending_user_batch",
+      "description_en": "Class E truck-mounted concrete pump configuration with a maximum vertical reach of 61.3 m and a theoretical pumping rate of 180 m³/h.",
+      "card_description_en": "Class E configuration. Vertical reach: 61.3 m. Theoretical pumping output: 180 m³/h.",
+      "notes_en": [
+        "The source lists two engine-power options but gives the hydraulic pump model and displacement as two 190-class pumps / 380. Confirm the applicable configuration with the supplier. The source does not state units for engine power or pump displacement."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Supplier configuration",
+          "rows": [
+            {
+              "label_en": "Supplier configuration",
+              "value": "Class E",
+              "source_value_ar": "فئة E",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Required engine power",
+              "value": "440 (two main pumps, 190 class) / 300 (two main pumps, 130 class)",
+              "source_value_ar": "440 (مضختان رئيسيتان فئة 190) / 300 (مضختان رئيسيتان فئة 130)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Suitable wheelbase",
+              "value": "4 or 5 axles (7700–9100 mm); distance between first and second axles ≥ 1950 mm",
+              "source_value_ar": "٤ محاور/٥ محاور (7700-9100)، المسافة بين المحورين الأول والثاني ≥ 1950",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "61.3 m",
+              "source_value_ar": "أقصى ارتفاع رأسي (م): 61.3",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "56.2 m",
+              "source_value_ar": "مدى التوزيع الأفقي (م): 56.2",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "44.8 m",
+              "source_value_ar": "عمق التوزيع (م): 44.8",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom articulation angles",
+              "value": "90° / 180° / 180° / 230° / 180° / 180°",
+              "source_value_ar": "90°/180°/180°/230°/180°/180°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "value": "Variable-displacement pump with proportional electric control",
+              "source_value_ar": "مضخة متغيرة الإزاحة بتحكم كهربائي تناسبي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "470°",
+              "source_value_ar": "زاوية دوران البرج: 470°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "12696 mm",
+              "source_value_ar": "العرض بين الدعامات الأمامية (مم): 12696",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "12246 mm",
+              "source_value_ar": "العرض بين الدعامات الخلفية (مم): 12246",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "value": "12270 mm",
+              "source_value_ar": "المسافة الطولية بين الدعامات (مم): 12270",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "value": "X-R",
+              "source_value_ar": "نمط فتح الدعامات: X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "طول الخرطوم النهائي (مم): 3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Minimum boom deployment height",
+              "value": "11.2 m",
+              "source_value_ar": "أدنى ارتفاع لفتح الذراع (م): 11.2",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "قطر أنبوب الخرسانة (مم): 125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "value": "Powered from the truck chassis",
+              "source_value_ar": "تغذية من الشاسيه",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Control unit",
+              "value": "Electronic control unit",
+              "source_value_ar": "وحدة تحكم إلكترونية",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "جهد التشغيل (فولت): 24",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "value": "TECHWELL/OHM",
+              "source_value_ar": "TECHWELL/OHM",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "value": "Open circuit",
+              "source_value_ar": "دارة مفتوحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "System operating pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "PUSH/REXROTH",
+              "source_value_ar": "PUSH/REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "value": "Two main pumps, 190 class",
+              "source_value_ar": "مضختان فئة 190",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main pump displacement",
+              "value": "380",
+              "source_value_ar": "380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suction and return filter brand",
+              "value": "هاي تشو لي كه",
+              "source_value_ar": "هاي تشو لي كه",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom directional valve brand",
+              "value": "كه ماي/نوما",
+              "source_value_ar": "كه ماي/نوما",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "value": "HAWE",
+              "source_value_ar": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger directional valve brand",
+              "value": "Known Chinese brand",
+              "source_value_ar": "ماركة صينية معروفة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Cylinder seal brand",
+              "value": "Parker (United States)",
+              "source_value_ar": "Parker (الولايات المتحدة)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "600 L",
+              "source_value_ar": "600 لتر",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Air-cooled",
+              "source_value_ar": "تبريد هوائي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic cylinder brand",
+              "value": "شيه لي",
+              "source_value_ar": "شيه لي",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Transmission case brand",
+              "value": "جيه باي / سي باو / نان هوا",
+              "source_value_ar": "جيه باي / سي باو / نان هوا",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "value": "Eaton",
+              "source_value_ar": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Washing System",
+          "rows": [
+            {
+              "label_en": "Water pump",
+              "value": "High-pressure water pump",
+              "source_value_ar": "مضخة ماء عالية الضغط",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Water tank configuration",
+              "value": "Tank mounted at one outrigger side",
+              "source_value_ar": "خزان عند الدعامة على جانب واحد",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Washing-water tank capacity",
+              "value": "685 L",
+              "source_value_ar": "685 لتر",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Upper-structure dimensions (L × W × H)",
+              "value": "12347 × 2550 × 3665 mm",
+              "source_value_ar": "12347 × 2550 × 3665 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Approximate upper-structure weight",
+              "value": "37.9 t",
+              "source_value_ar": "37.9 طن",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Upper-structure shipping containers",
+              "value": "45HC + 45HC",
+              "source_value_ar": "45HC+45HC",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete distribution valve",
+              "value": "S-valve",
+              "source_value_ar": "صمام S",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete piston manufacture",
+              "value": "Chinese-made",
+              "source_value_ar": "صيني الصنع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping drive-cylinder size",
+              "value": "140/90",
+              "source_value_ar": "140/90",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "9.1 MPa",
+              "source_value_ar": "9.1 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "180 m³/h",
+              "source_value_ar": "180 م³/ساعة",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "value": "260 × 2100 mm",
+              "source_value_ar": "260 × 2100",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical stroke rate",
+              "value": "27",
+              "source_value_ar": "27",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 م³",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "value": "160–220 mm",
+              "source_value_ar": "160-220 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Central lubrication",
+              "source_value_ar": "تشحيم مركزي",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE70PM",
+      "slug": "de70pm",
+      "source_heading_ar": "70م",
+      "variant": null,
+      "image_status": "pending_user_batch",
+      "description_en": "Truck-mounted concrete pump with a maximum vertical reach of 69.4 m. The source lists theoretical pumping rates of 200/137 m³/h; the corresponding modes are not specified.",
+      "card_description_en": "Maximum vertical reach: 69.4 m. Theoretical pumping rates listed: 200/137 m³/h.",
+      "notes_en": [
+        "The source lists two engine-power options but gives the hydraulic pump model and displacement as two 190-class pumps / 380. Confirm the applicable configuration with the supplier. The source does not state units for engine power or pump displacement.",
+        "Pressure, output and stroke figures are given as slash-separated pairs in the source; it does not specify how the values pair or which operating modes they represent."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Required engine power",
+              "value": "440 (two main pumps, 190 class) / 300 (two main pumps, 130 class)",
+              "source_value_ar": "440 (مضختان رئيسيتان فئة 190) / 300 (مضختان رئيسيتان فئة 130)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Suitable wheelbase",
+              "value": "5 axles (10500–11000 mm); distance between first and second axles ≥ 1950 mm",
+              "source_value_ar": "٥ محاور (10500-11000)، المسافة بين المحورين الأول والثاني ≥ 1950",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "69.4 m",
+              "source_value_ar": "أقصى ارتفاع رأسي (م): 69.4",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "value": "64 m",
+              "source_value_ar": "مدى التوزيع الأفقي (م): 64",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "51.2 m",
+              "source_value_ar": "عمق التوزيع (م): 51.2",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom articulation angles",
+              "value": "90° / 180° / 180° / 231° / 180° / 192°",
+              "source_value_ar": "90°/180°/180°/231°/180°/192°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "value": "Variable-displacement pump with proportional electric control",
+              "source_value_ar": "مضخة متغيرة الإزاحة بتحكم كهربائي تناسبي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "540°",
+              "source_value_ar": "زاوية دوران البرج: 540°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "12762 mm",
+              "source_value_ar": "العرض بين الدعامات الأمامية (مم): 12762",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "15972 mm",
+              "source_value_ar": "العرض بين الدعامات الخلفية (مم): 15972",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "value": "13978 mm",
+              "source_value_ar": "المسافة الطولية بين الدعامات (مم): 13978",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "value": "X-R",
+              "source_value_ar": "نمط فتح الدعامات: X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "طول الخرطوم النهائي (مم): 3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Minimum boom deployment height",
+              "value": "13 m",
+              "source_value_ar": "أدنى ارتفاع لفتح الذراع (م): 13",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "قطر أنبوب الخرسانة (مم): 125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "value": "Powered from the truck chassis",
+              "source_value_ar": "تغذية من الشاسيه",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Control unit",
+              "value": "Electronic control unit",
+              "source_value_ar": "وحدة تحكم إلكترونية",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "جهد التشغيل (فولت): 24",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "value": "TECHWELL/OHM",
+              "source_value_ar": "TECHWELL/OHM",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "value": "Open circuit",
+              "source_value_ar": "دارة مفتوحة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "System operating pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "PUSH/REXROTH",
+              "source_value_ar": "PUSH/REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "value": "Two main pumps, 190 class",
+              "source_value_ar": "مضختان فئة 190",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main pump displacement",
+              "value": "380",
+              "source_value_ar": "380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Suction and return filter brand",
+              "value": "هاي تشو لي كه",
+              "source_value_ar": "هاي تشو لي كه",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom directional valve brand",
+              "value": "كه ماي/نوما",
+              "source_value_ar": "كه ماي/نوما",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "value": "HAWE",
+              "source_value_ar": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger directional valve brand",
+              "value": "Known Chinese brand",
+              "source_value_ar": "ماركة صينية معروفة",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Cylinder seal brand",
+              "value": "Parker (United States)",
+              "source_value_ar": "Parker (الولايات المتحدة)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "900 L",
+              "source_value_ar": "900 لتر",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Air-cooled",
+              "source_value_ar": "تبريد هوائي",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic cylinder brand",
+              "value": "شيه لي",
+              "source_value_ar": "شيه لي",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Transmission case brand",
+              "value": "جيه باي / سي باو / نان هوا",
+              "source_value_ar": "جيه باي / سي باو / نان هوا",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "value": "Eaton",
+              "source_value_ar": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Washing System",
+          "rows": [
+            {
+              "label_en": "Water pump",
+              "value": "High-pressure water pump",
+              "source_value_ar": "مضخة ماء عالية الضغط",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Water tank configuration",
+              "value": "Tank mounted at one outrigger side",
+              "source_value_ar": "خزان عند الدعامة على جانب واحد",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Washing-water tank capacity",
+              "value": "1250 L",
+              "source_value_ar": "1250 لتر",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Upper-structure dimensions (L × W × H)",
+              "value": "14544 × 2550 × 3740 mm",
+              "source_value_ar": "14544 × 2550 × 3740 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Approximate upper-structure weight",
+              "value": "46.3 t",
+              "source_value_ar": "46.3 طن",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete distribution valve",
+              "value": "S-valve",
+              "source_value_ar": "صمام S",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete piston manufacture",
+              "value": "Chinese-made",
+              "source_value_ar": "صيني الصنع",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Pumping drive-cylinder size",
+              "value": "160/90",
+              "source_value_ar": "160/90",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "8.2 / 12 MPa",
+              "source_value_ar": "8.2/12 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "200 / 137 m³/h",
+              "source_value_ar": "200/137 م³/ساعة",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "value": "260 × 2100 mm",
+              "source_value_ar": "260 × 2100",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical stroke rate",
+              "value": "30 / 20.5",
+              "source_value_ar": "30/20.5",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 م³",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "value": "160–220 mm",
+              "source_value_ar": "160-220 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 مم",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Central lubrication",
+              "source_value_ar": "تشحيم مركزي",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pending_source_entries": [
+    "24m — mixer and pump",
+    "25m — 25m boom on 30-class chassis",
+    "25m — new version",
+    "30m — mixer and pump",
+    "30m — five-section pump",
+    "36m — Z boom",
+    "36m — RZ boom",
+    "43m",
+    "47m",
+    "50m",
+    "63m — JH5440THB"
+  ],
+  "approved_codes_without_source_entry": [
+    "DE17PM",
+    "DE20PM",
+    "DE48PM",
+    "DE56PM",
+    "DE80PM"
+  ],
+  "approved_codes_with_ambiguous_source_records": [
+    "DE25PM",
+    "DE30PM",
+    "DE36PM"
+  ],
+  "existing_DE36PM_note": "Display label corrected to DE36PM; its specifications were held because the source has separate 36m Z and RZ variants."
+}
