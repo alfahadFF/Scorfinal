@@ -3,7 +3,7 @@
   "source_brand": "SCOR Heavy Machinery",
   "approved_naming_rule": "DE + approved nominal model size + PM; do not add boom-section counts to display names.",
   "match_policy": "Only unique exact size matches were applied. Ambiguous duplicate sizes and sizes without an approved code remain pending user mapping.",
-  "images_status": "Six user-supplied photos are included for DE17PM; image statuses for the other models are unchanged.",
+  "images_status": "Three user-supplied photos are included for DE80PM; six for DE17PM, DE20PM, DE30PM, DE36PM, DE38PM, DE48PM, DE52PM and DE62PM; nine for DE25PM, DE56PM, DE58PM and DE70PM; image statuses for other models are unchanged.",
   "published_models": [
     {
       "display_name": "DE17PM",
@@ -184,11 +184,781 @@
       ]
     },
     {
+      "display_name": "DE20PM",
+      "slug": "de20pm",
+      "source_heading_ar": "20M Concrete Pump Truck",
+      "source_model_code": "JH5200THB-20m",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 6,
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/20m-concrete-pump-truck.html",
+      "variant": "20 m truck-mounted concrete pump",
+      "image_status": "six_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de20pm/DE20-1.jpeg",
+        "/assets/img/scor-products/de20pm/DE20-1m.jpeg",
+        "/assets/img/scor-products/de20pm/DE20-1v.jpeg",
+        "/assets/img/scor-products/de20pm/DE20-2.jpeg",
+        "/assets/img/scor-products/de20pm/DE20-2m.jpeg",
+        "/assets/img/scor-products/de20pm/DE20-2v.jpeg"
+      ],
+      "description_en": "Truck-mounted concrete pump with a 20 m vertical reach, a 17 m horizontal placing radius, and a maximum pumping capacity of 105 m³/h. Chassis options are Jiefang/Foton, with a 220 HP engine.",
+      "card_description_en": "Vertical reach: 20 m; horizontal placing radius: 17 m; maximum pumping capacity: 105 m³/h. Jiefang/Foton chassis; 220 HP engine.",
+      "notes_en": [],
+      "spec_groups": [
+        {
+          "name_en": "Chassis and Performance",
+          "rows": [
+            {
+              "label_en": "Factory model code",
+              "value": "JH5200THB-20m",
+              "source_value_ar": "JH5200THB-20m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Chassis options",
+              "value": "Jiefang / Foton",
+              "source_value_ar": "النبذة الرسمية: Jiefang / Foton",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Engine power",
+              "value": "220 HP",
+              "source_value_ar": "النبذة الرسمية: 220 HP",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wheelbase",
+              "value": "3750 mm",
+              "source_value_ar": "3750 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum driving speed",
+              "value": "100 km/h",
+              "source_value_ar": "100 km/h (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "20 m",
+              "source_value_ar": "20 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing radius",
+              "value": "17 m",
+              "source_value_ar": "17 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "16 m",
+              "source_value_ar": "16 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Number of boom sections",
+              "value": "4",
+              "source_value_ar": "4 أقسام (النبذة والجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom opening height",
+              "value": "5 m",
+              "source_value_ar": "5 m (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger span (front/rear)",
+              "value": "5842/4253 mm",
+              "source_value_ar": "النبذة الرسمية: 5842/4253 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "3000 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "125 mm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Maximum pumping capacity",
+              "value": "105 m³/h",
+              "source_value_ar": "النبذة الرسمية: 105 m³/h",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum theoretical delivery volume",
+              "value": "90 m³",
+              "source_value_ar": "90 m³ (حجم نظري، الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete distribution valve type",
+              "value": "S valve",
+              "source_value_ar": "صمام S (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete outlet pressure (high/low)",
+              "value": "11/8 MPa",
+              "source_value_ar": "11/8 MPa (عالي/منخفض، الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hopper capacity",
+              "value": "500 L",
+              "source_value_ar": "القادوس: 500 L (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Maximum loading height",
+              "value": "≤ 1000 mm",
+              "source_value_ar": "≤ 1000 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "30 mm",
+              "source_value_ar": "30 mm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulic System",
+          "rows": [
+            {
+              "label_en": "Lubrication method",
+              "value": "Centralized lubrication",
+              "source_value_ar": "تشحيم مركزي (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic system type",
+              "value": "Open",
+              "source_value_ar": "Open (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic system working pressure",
+              "value": "32 MPa",
+              "source_value_ar": "32 MPa (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic oil pump model",
+              "value": "A11V L130",
+              "source_value_ar": "A11V L130 (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic oil tank capacity",
+              "value": "320 L",
+              "source_value_ar": "320 L (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic oil cooling method",
+              "value": "Radiator air cooling",
+              "source_value_ar": "Radiator air cooling (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Control module",
+              "value": "PWM",
+              "source_value_ar": "PWM (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "24 V (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless remote-control brand",
+              "value": "Jinzhongzun",
+              "source_value_ar": "Jinzhongzun (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Vehicle dimensions (L × W × H)",
+              "value": "9538 × 2350 × 3375 mm",
+              "source_value_ar": "النبذة الرسمية: 9538 × 2350 × 3375 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Gross vehicle weight",
+              "value": "18.3 T",
+              "source_value_ar": "النبذة الرسمية: 18.3 T",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Upper-body dimensions (approx.)",
+              "value": "5600 × 2000 × 3000 mm",
+              "source_value_ar": "5600 × 2000 × 3000 mm (أبعاد التجهيز العلوي، الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Upper-body weight (including bracket)",
+              "value": "8.3 T",
+              "source_value_ar": "8.3 T (وزن التجهيز العلوي، الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE25PM",
+      "slug": "de25pm",
+      "source_heading_ar": "25M Concrete Pump Truck",
+      "source_model_code": "JH5200THB-25m",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 7,
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/25M%20concrete%20pump%20truck%20.html",
+      "variant": "25 m four-section truck-mounted concrete pump",
+      "image_status": "nine_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de25pm/DE25.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-1.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-1m.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-1v.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-2.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-2m.jpeg",
+        "/assets/img/scor-products/de25pm/DE25-2v.jpeg",
+        "/assets/img/scor-products/de25pm/DE25m.jpeg",
+        "/assets/img/scor-products/de25pm/DE25v.jpeg"
+      ],
+      "description_en": "Truck-mounted concrete pump in the 25 m class with a four-section boom, 24.2 m vertical reach, 20.6 m horizontal placing radius, 13.8 m placing depth and a maximum pumping capacity of 105 m³/h. Available chassis options include FAW Jiefang, China National Heavy Duty Truck and BAIC Foton, paired with a 220 HP engine.",
+      "card_description_en": "Vertical reach: 24.2 m; horizontal placing radius: 20.6 m; maximum pumping capacity: 105 m³/h. Four-section boom; 220 HP engine.",
+      "notes_en": [],
+      "spec_groups": [
+        {
+          "name_en": "Chassis and Performance",
+          "rows": [
+            {
+              "label_en": "Factory model code",
+              "value": "JH5200THB-25m",
+              "source_value_ar": "JH5200THB-25m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Chassis options",
+              "value": "FAW Jiefang / China National Heavy Duty Truck / BAIC Foton",
+              "source_value_ar": "النبذة الرسمية: FAW Jiefang / China National Heavy Duty Truck / BAIC Foton",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Engine power",
+              "value": "220 HP",
+              "source_value_ar": "النبذة الرسمية: 220 HP",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Emission standard",
+              "value": "National VI",
+              "source_value_ar": "National VI (النبذة الرسمية)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "24.2 m",
+              "source_value_ar": "النبذة الرسمية: 24.2 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing radius",
+              "value": "20.6 m",
+              "source_value_ar": "النبذة الرسمية: 20.6 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "13.8 m",
+              "source_value_ar": "13.8 m (النبذة والجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Number of boom sections",
+              "value": "4",
+              "source_value_ar": "4 أقسام (النبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom opening height",
+              "value": "5.5 m",
+              "source_value_ar": "5.5 m (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom section lengths (sections 1–4)",
+              "value": "7140 / 4585 / 4590 / 4910 mm",
+              "source_value_ar": "7140 / 4585 / 4590 / 4910 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom rotation angles",
+              "value": "90° / 180° / 230° / 200°",
+              "source_value_ar": "90° / 180° / 230° / 200° (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control mode",
+              "value": "Electro-proportional",
+              "source_value_ar": "Electro-proportional (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom folding type",
+              "value": "M-type",
+              "source_value_ar": "M-type (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "470°",
+              "source_value_ar": "470° (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger span (front/rear)",
+              "value": "5842/4253 mm",
+              "source_value_ar": "النبذة الرسمية: 5842/4253 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Longitudinal distance between front and rear outriggers",
+              "value": "5500 mm",
+              "source_value_ar": "5500 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger opening mode",
+              "value": "X-H",
+              "source_value_ar": "X-H (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "3000 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "125 mm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Maximum pumping capacity",
+              "value": "105 m³/h",
+              "source_value_ar": "النبذة الرسمية: 105 m³/h",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete distribution valve type",
+              "value": "S valve",
+              "source_value_ar": "S Valve (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "8 MPa",
+              "source_value_ar": "النبذة الرسمية: 8 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Distribution valve reversals",
+              "value": "24",
+              "source_value_ar": "24 (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum loading height",
+              "value": "1450 mm",
+              "source_value_ar": "1450 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hopper capacity",
+              "value": "0.65 m³",
+              "source_value_ar": "0.65 m³ (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Centralized lubrication",
+              "source_value_ar": "Centralized lubrication (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulic System",
+          "rows": [
+            {
+              "label_en": "Hydraulic system type",
+              "value": "Open type",
+              "source_value_ar": "Open type (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic system working pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic oil pump displacement",
+              "value": "130 ml/r",
+              "source_value_ar": "130 ml/r (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic oil tank capacity",
+              "value": "420 L",
+              "source_value_ar": "420 L (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic oil cooling method",
+              "value": "Fan cooling",
+              "source_value_ar": "Fan cool (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "High/low pressure switching valve",
+              "value": "Not equipped",
+              "source_value_ar": "غير مجهز (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "24 V (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Vehicle dimensions (L × W × H)",
+              "value": "9538 × 2350 × 3375 mm",
+              "source_value_ar": "النبذة الرسمية: 9538 × 2350 × 3375 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Gross vehicle weight",
+              "value": "18.3 T",
+              "source_value_ar": "النبذة الرسمية: 18.3 T",
+              "value_is_translated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "display_name": "DE30PM",
+      "slug": "de30pm",
+      "source_heading_ar": "30M Concrete Pump Truck",
+      "source_model_code": "JH5200THB-30m",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 8,
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/30m-concrete-pump.html",
+      "variant": "30 m four-section truck-mounted concrete pump",
+      "image_status": "six_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de30pm/DE30.jpeg",
+        "/assets/img/scor-products/de30pm/DE30-1.jpeg",
+        "/assets/img/scor-products/de30pm/DE30-1m.jpeg",
+        "/assets/img/scor-products/de30pm/DE30-1v.jpeg",
+        "/assets/img/scor-products/de30pm/DE30m.jpeg",
+        "/assets/img/scor-products/de30pm/DE30v.jpeg"
+      ],
+      "description_en": "The SCOR DE30PM is a 30 m-class truck-mounted concrete pump with a 29.2 m vertical reach, 25.6 m horizontal placing radius, 17.3 m placing depth and a maximum pumping capacity of 105 m³/h. It has a four-section boom and is available with FAW Jiefang, China National Heavy Duty Truck or BAIC Foton chassis, paired with a 220 HP CA6DLD-22E6 engine.",
+      "card_description_en": "Vertical reach: 29.2 m; horizontal placing radius: 25.6 m; maximum pumping capacity: 105 m³/h. Four-section boom; 220 HP engine.",
+      "notes_en": [],
+      "spec_groups": [
+        {
+          "name_en": "Chassis and Performance",
+          "rows": [
+            {
+              "label_en": "Factory model code",
+              "value": "JH5200THB-30m",
+              "source_value_ar": "JH5200THB-30m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Chassis options",
+              "value": "FAW Jiefang / China National Heavy Duty Truck / BAIC Foton",
+              "source_value_ar": "النبذة الرسمية: FAW Jiefang / China National Heavy Duty Truck / BAIC Foton",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Engine model",
+              "value": "CA6DLD-22E6",
+              "source_value_ar": "CA6DLD-22E6 (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Engine power",
+              "value": "220 HP",
+              "source_value_ar": "220 HP (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Emission standard",
+              "value": "National VI",
+              "source_value_ar": "National VI (النبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Wheelbase",
+              "value": "4800 mm",
+              "source_value_ar": "4800 mm (النبذة الرسمية)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "29.2 m",
+              "source_value_ar": "29.2 m (النبذة والجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing radius",
+              "value": "25.6 m",
+              "source_value_ar": "25.6 m (النبذة والجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "17.3 m",
+              "source_value_ar": "17.3 m (النبذة والجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Number of boom sections",
+              "value": "4",
+              "source_value_ar": "4 أقسام (المواصفات الأساسية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control mode",
+              "value": "Electro-proportional",
+              "source_value_ar": "Electric proportion (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom folding type",
+              "value": "M-type",
+              "source_value_ar": "M type (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "360°",
+              "source_value_ar": "360° (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger span (front/rear)",
+              "value": "5842/4253 mm",
+              "source_value_ar": "النبذة الرسمية: 5842/4253 mm",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Outrigger support configuration",
+              "value": "Single-sided support",
+              "source_value_ar": "Single-sided support (النبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Outrigger opening mode",
+              "value": "X-H",
+              "source_value_ar": "X-H (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "3000 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "125 mm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Maximum pumping capacity",
+              "value": "105 m³/h",
+              "source_value_ar": "105 m³/h (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "8 MPa",
+              "source_value_ar": "8 MPa (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete distribution valve type",
+              "value": "S valve",
+              "source_value_ar": "S Valve (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Maximum loading height",
+              "value": "1450 mm",
+              "source_value_ar": "1450 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hopper capacity",
+              "value": "0.65 m³",
+              "source_value_ar": "0.65 m³ (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Centralized automatic lubrication",
+              "source_value_ar": "Centralized automatic (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulic System",
+          "rows": [
+            {
+              "label_en": "Hydraulic system type",
+              "value": "Open type",
+              "source_value_ar": "Open (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic system working pressure",
+              "value": "31.5 MPa",
+              "source_value_ar": "31.5 MPa (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Operating voltage",
+              "value": "24",
+              "source_value_ar": "24 (الجدول؛ الوحدة غير معروضة)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Vehicle dimensions (L × W × H)",
+              "value": "10190 × 2350 × 3700 mm",
+              "source_value_ar": "النبذة الرسمية: 10190 × 2350 × 3700 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Gross vehicle weight",
+              "value": "20 T",
+              "source_value_ar": "20 T (النبذة الرسمية)",
+              "value_is_translated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "display_name": "DE38PM",
       "slug": "de38pm",
       "source_heading_ar": "38م - خفيفة الوزن",
       "variant": "Lightweight configuration",
-      "image_status": "pending_user_batch",
+      "image_status": "six_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de38pm/DE38.jpeg",
+        "/assets/img/scor-products/de38pm/DE38-1.jpeg",
+        "/assets/img/scor-products/de38pm/DE38-1m.jpeg",
+        "/assets/img/scor-products/de38pm/DE38-1v.jpeg",
+        "/assets/img/scor-products/de38pm/DE38m.jpeg",
+        "/assets/img/scor-products/de38pm/DE38v.jpeg"
+      ],
       "description_en": "Lightweight truck-mounted concrete pump with a maximum vertical reach of 37.3 m and a theoretical pumping rate of 105 m³/h.",
       "card_description_en": "Lightweight configuration. Vertical reach: 37.3 m. Theoretical pumping output: 105 m³/h.",
       "notes_en": [
@@ -539,11 +1309,239 @@
       ]
     },
     {
+      "display_name": "DE48PM",
+      "slug": "de48pm",
+      "source_heading_ar": "48M Concrete Pump Truck",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 10,
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/48m-concrete-pump.html",
+      "variant": "48 m-class truck-mounted concrete pump",
+      "image_status": "six_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de48pm/DE48.jpeg",
+        "/assets/img/scor-products/de48pm/DE48-1.jpeg",
+        "/assets/img/scor-products/de48pm/DE48-1m.jpeg",
+        "/assets/img/scor-products/de48pm/DE48-1v.jpeg",
+        "/assets/img/scor-products/de48pm/DE48m.jpeg",
+        "/assets/img/scor-products/de48pm/DE48v.jpeg"
+      ],
+      "description_en": "The SCOR DE48PM is a truck-mounted concrete pump in the 48 m class, with a vertical reach of 42.8 m, a horizontal placing radius of 38.5 m, a theoretical pumping rate of 134 m³/h and a maximum concrete outlet pressure of 6.2 MPa. It features an Auman/Jiefang chassis with a 470 HP engine, National VI emissions, an X-R outrigger arrangement and an open hydraulic system with a Rexroth main pump.",
+      "card_description_en": "Vertical reach: 42.8 m. Horizontal placing radius: 38.5 m. Theoretical pumping capacity: 134 m³/h. 470 HP Auman/Jiefang chassis.",
+      "notes_en": [],
+      "spec_groups": [
+        {
+          "name_en": "Chassis and Performance",
+          "rows": [
+            {
+              "label_en": "Chassis options",
+              "value": "Auman/Jiefang",
+              "source_value_ar": "Auman/Jiefang (النبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Engine power",
+              "value": "470 HP",
+              "source_value_ar": "470 HP (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Emission standard",
+              "value": "National VI",
+              "source_value_ar": "National VI (النبذة الرسمية)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "42.8 m",
+              "source_value_ar": "42.8 m (النبذة الرسمية؛ يختلف عن الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing radius",
+              "value": "38.5 m",
+              "source_value_ar": "38.5 m (النبذة الرسمية؛ يختلف عن الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "32.7 m",
+              "source_value_ar": "32.7 m (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control mode",
+              "value": "Electric proportion",
+              "source_value_ar": "Electric proportion (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Boom folding type",
+              "value": "RZ type",
+              "source_value_ar": "RZ type (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "value": "360°",
+              "source_value_ar": "360° (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger opening mode",
+              "value": "X-R",
+              "source_value_ar": "X-R (الجدول والنبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "3000 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "125 mm (الجدول)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "value": "134 m³/h",
+              "source_value_ar": "134 m³/h (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "value": "6.2 MPa",
+              "source_value_ar": "6.2 MPa (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete distribution valve type",
+              "value": "S valve",
+              "source_value_ar": "S Valve (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Concrete cylinder",
+              "value": "230",
+              "source_value_ar": "230 (الجدول؛ الوحدة غير مذكورة)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum feeding height",
+              "value": "1500 mm",
+              "source_value_ar": "1500 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hopper capacity",
+              "value": "0.65 m³",
+              "source_value_ar": "0.65 m³ (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Slump of pumped concrete",
+              "value": "80–220",
+              "source_value_ar": "80–220 (الجدول؛ الوحدة غير مذكورة)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "value": "40 mm",
+              "source_value_ar": "40 mm (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "value": "Centralized lubrication",
+              "source_value_ar": "Centralized lubrication (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulic System",
+          "rows": [
+            {
+              "label_en": "Hydraulic system type",
+              "value": "Open type",
+              "source_value_ar": "Open type (الجدول والنبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "value": "Rexroth",
+              "source_value_ar": "Germany Rexroth main pump (النبذة الرسمية)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "value": "600 L",
+              "source_value_ar": "600 L (الجدول)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "value": "Forced-air cooling",
+              "source_value_ar": "Forced-air Cooling (الجدول)",
+              "value_is_translated": true
+            },
+            {
+              "label_en": "High-low pressure changeover valve",
+              "value": "None",
+              "source_value_ar": "None (الجدول)",
+              "value_is_translated": true
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "rows": [
+            {
+              "label_en": "Operating voltage",
+              "value": "24 V",
+              "source_value_ar": "24 V (الجدول؛ خانة الوحدة V)",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Vehicle dimensions (L × W × H)",
+              "value": "12117 × 2546 × 3905 mm",
+              "source_value_ar": "12117 × 2546 × 3905 mm (النبذة الرسمية)",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Gross vehicle weight",
+              "value": "32 T",
+              "source_value_ar": "32 T (النبذة الرسمية)",
+              "value_is_translated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "display_name": "DE52PM",
       "slug": "de52pm",
       "source_heading_ar": "52م",
       "variant": null,
-      "image_status": "pending_user_batch",
+      "image_status": "six_user_supplied_photos",
       "description_en": "Truck-mounted concrete pump with a maximum vertical reach of 51.3 m and a theoretical pumping rate of 165 m³/h.",
       "card_description_en": "Maximum vertical reach: 51.3 m. Theoretical pumping output: 165 m³/h.",
       "notes_en": [
@@ -891,6 +1889,165 @@
             }
           ]
         }
+      ],
+      "images": [
+        "/assets/img/scor-products/de52pm/DE52.jpeg",
+        "/assets/img/scor-products/de52pm/DE52-1.jpeg",
+        "/assets/img/scor-products/de52pm/DE52-1m.jpeg",
+        "/assets/img/scor-products/de52pm/DE52-1v.jpeg",
+        "/assets/img/scor-products/de52pm/DE52m.jpeg",
+        "/assets/img/scor-products/de52pm/DE52v.jpeg"
+      ]
+    },
+    {
+      "display_name": "DE56PM",
+      "slug": "de56pm",
+      "source_heading_ar": "56M Concrete Pump Truck",
+      "source_file": "JIUHE_concrete_pumps_main_specs.xlsx",
+      "source_sheet": "المواصفات الرئيسية",
+      "source_row": 13,
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/56M%20Concrete%20Pump%20Truck.html",
+      "variant": null,
+      "image_status": "nine_user_supplied_photos",
+      "images": [
+        "/assets/img/scor-products/de56pm/DE56.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-1.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-1m.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-1v.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-2.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-2m.jpeg",
+        "/assets/img/scor-products/de56pm/DE56-2v.jpeg",
+        "/assets/img/scor-products/de56pm/DE56m.jpeg",
+        "/assets/img/scor-products/de56pm/DE56v.jpeg"
+      ],
+      "description_en": "Truck-mounted concrete pump with a maximum vertical reach of 56 m, a horizontal placing radius of 51 m, a placing depth of 39.6 m, and a pumping capacity of 180 m³/h.",
+      "card_description_en": "Maximum vertical reach: 56 m. Horizontal placing radius: 51 m. Pumping capacity: 180 m³/h.",
+      "notes_en": [
+        "The source does not specify the number of boom sections; no count is inferred."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Chassis brand",
+              "value": "Liberation/Auman",
+              "source_value_ar": "Liberation/Auman",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Engine power",
+              "value": "460/470 HP",
+              "source_value_ar": "460/470 HP",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Emission standard",
+              "value": "VI",
+              "source_value_ar": "VI",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "value": "56 m",
+              "source_value_ar": "56 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing radius",
+              "value": "51 m",
+              "source_value_ar": "51 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "value": "39.6 m",
+              "source_value_ar": "39.6 m",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "value": "9600 mm",
+              "source_value_ar": "9600 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "value": "13400 mm",
+              "source_value_ar": "13400 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between front and rear outriggers",
+              "value": "10300 mm",
+              "source_value_ar": "10300 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "value": "3000 mm",
+              "source_value_ar": "3000 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete delivery pipe diameter",
+              "value": "125 mm",
+              "source_value_ar": "125 mm",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "rows": [
+            {
+              "label_en": "Overall vehicle dimensions (L × W × H)",
+              "value": "13840 × 2550 × 4000 mm",
+              "source_value_ar": "13840 × 2550 × 4000 mm",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Gross vehicle weight",
+              "value": "44.5 T",
+              "source_value_ar": "44.5 T",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Upper-structure weight",
+              "value": "35 T",
+              "source_value_ar": "35 T",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "rows": [
+            {
+              "label_en": "Concrete outlet pressure",
+              "value": "9.1 MPa",
+              "source_value_ar": "9.1 MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumping capacity",
+              "value": "180 m³/h",
+              "source_value_ar": "180 m³/h",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hopper capacity",
+              "value": "0.8 m³",
+              "source_value_ar": "0.8 m³",
+              "value_is_translated": false
+            }
+          ]
+        }
       ]
     },
     {
@@ -898,7 +2055,7 @@
       "slug": "de58pm",
       "source_heading_ar": "58م - فئة C",
       "variant": "Class C configuration",
-      "image_status": "pending_user_batch",
+      "image_status": "nine_user_supplied_photos",
       "description_en": "Class C truck-mounted concrete pump configuration with a maximum vertical reach of 57.1 m and a theoretical pumping rate of 180 m³/h.",
       "card_description_en": "Class C configuration. Vertical reach: 57.1 m. Theoretical pumping output: 180 m³/h.",
       "notes_en": [
@@ -1257,6 +2414,17 @@
             }
           ]
         }
+      ],
+      "images": [
+        "/assets/img/scor-products/de58pm/DE58.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-1.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-1m.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-1v.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-2.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-2m.jpeg",
+        "/assets/img/scor-products/de58pm/DE58-2v.jpeg",
+        "/assets/img/scor-products/de58pm/DE58m.jpeg",
+        "/assets/img/scor-products/de58pm/DE58v.jpeg"
       ]
     },
     {
@@ -1264,7 +2432,7 @@
       "slug": "de62pm",
       "source_heading_ar": "62م - فئة E",
       "variant": "Class E configuration",
-      "image_status": "pending_user_batch",
+      "image_status": "six_user_supplied_photos",
       "description_en": "Class E truck-mounted concrete pump configuration with a maximum vertical reach of 61.3 m and a theoretical pumping rate of 180 m³/h.",
       "card_description_en": "Class E configuration. Vertical reach: 61.3 m. Theoretical pumping output: 180 m³/h.",
       "notes_en": [
@@ -1623,6 +2791,14 @@
             }
           ]
         }
+      ],
+      "images": [
+        "/assets/img/scor-products/de62pm/DE62.jpeg",
+        "/assets/img/scor-products/de62pm/DE62-1.jpeg",
+        "/assets/img/scor-products/de62pm/DE62-1m.jpeg",
+        "/assets/img/scor-products/de62pm/DE62-1v.jpeg",
+        "/assets/img/scor-products/de62pm/DE62m.jpeg",
+        "/assets/img/scor-products/de62pm/DE62v.jpeg"
       ]
     },
     {
@@ -1630,7 +2806,7 @@
       "slug": "de70pm",
       "source_heading_ar": "70م",
       "variant": null,
-      "image_status": "pending_user_batch",
+      "image_status": "nine_user_supplied_photos",
       "description_en": "Truck-mounted concrete pump with a maximum vertical reach of 69.4 m. The source lists theoretical pumping rates of 200/137 m³/h; the corresponding modes are not specified.",
       "card_description_en": "Maximum vertical reach: 69.4 m. Theoretical pumping rates listed: 200/137 m³/h.",
       "notes_en": [
@@ -1973,6 +3149,438 @@
             }
           ]
         }
+      ],
+      "images": [
+        "/assets/img/scor-products/de70pm/DE70.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-1.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-1m.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-1v.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-2.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-2m.jpeg",
+        "/assets/img/scor-products/de70pm/DE70-2v.jpeg",
+        "/assets/img/scor-products/de70pm/DE70m.jpeg",
+        "/assets/img/scor-products/de70pm/DE70v.jpeg"
+      ]
+    },
+    {
+      "display_name": "DE80PM",
+      "slug": "de80pm",
+      "source_heading_en": "80M Concrete Pump Truck",
+      "source_url": "https://www.jhconcretepumptruck.com/concrete-pump-truck/80m.html",
+      "variant": null,
+      "image_status": "three_user_supplied_photos",
+      "description_en": "80M truck-mounted concrete pump with a maximum vertical boom height of 78.2 m, horizontal distribution radius of 73 m, and maximum output capacity of 180 m³/h.",
+      "card_description_en": "Maximum vertical boom height: 78.2 m. Horizontal distribution radius: 73 m. Maximum output: 180 m³/h.",
+      "notes_en": [
+        "The official page is titled “80M Concrete Pump Truck” and separately lists a maximum vertical boom height of 78.2 m; the nominal page heading and the stated height are kept distinct.",
+        "Units not specified by the source page have not been inferred. The source does not provide a factory model code; DE80PM is the locally approved display code."
+      ],
+      "spec_groups": [
+        {
+          "name_en": "Chassis",
+          "source_group_en": "Chassis",
+          "rows": [
+            {
+              "label_en": "Chassis",
+              "source_label_en": "Chassis",
+              "value": "SHACMAN /SINOTRUK",
+              "source_value_en": "SHACMAN /SINOTRUK",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Chassis engine power",
+              "source_label_en": "Chassis engine power",
+              "value": "510 HP",
+              "source_value_en": "510HP",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wheelbase",
+              "source_label_en": "Wheelbase",
+              "value": "2300+5600+1350+1525/2100+5175+1400+1400",
+              "source_value_en": "2300+5600+1350+1525/2100+5175+1400+1400",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Engine model",
+              "source_label_en": "Engine Model",
+              "value": "MC13.54-61/WP13.510E62",
+              "source_value_en": "MC13.54-61/WP13.510E62",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Tire",
+              "source_label_en": "Tire",
+              "value": "385/65R22.5-20PR,315/80R22.5-18PR,385/65R22.5-20PR",
+              "source_value_en": "385/65R22.5-20PR,315/80R22.5-18PR,385/65R22.5-20PR",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Boom and Outriggers",
+          "source_group_en": "Boom system",
+          "rows": [
+            {
+              "label_en": "Maximum vertical reach",
+              "source_label_en": "Maximum vertical height of boom (M)",
+              "value": "78.2 m",
+              "source_value_en": "78.2",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Horizontal placing range",
+              "source_label_en": "Horizontal distribution radius of boom (M)",
+              "value": "73 m",
+              "source_value_en": "73",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Placing depth",
+              "source_label_en": "Depth of distribution (M)",
+              "value": "55.2 m",
+              "source_value_en": "55.2",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom control method",
+              "source_label_en": "Control mode of boom",
+              "value": "Electric proportion",
+              "source_value_en": "Electric proportion",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom folding type",
+              "source_label_en": "Folding type of boom",
+              "value": "RZ type",
+              "source_value_en": "RZ type",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Turret rotation angle",
+              "source_label_en": "Rotating angle of turret",
+              "value": "±270°",
+              "source_value_en": "±270°",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Front outrigger span",
+              "source_label_en": "Span distance of front landing leg (MM)",
+              "value": "17800 mm",
+              "source_value_en": "17800",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Rear outrigger span",
+              "source_label_en": "Span distance of rear landing leg (MM)",
+              "value": "17300 mm",
+              "source_value_en": "17300",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Longitudinal distance between outriggers",
+              "source_label_en": "Longitudinal distance between front and rear landing leg (MM)",
+              "value": "17380 mm",
+              "source_value_en": "17380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Outrigger deployment pattern",
+              "source_label_en": "Opening mode of landing leg",
+              "value": "X-R",
+              "source_value_en": "X-R",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "End hose length",
+              "source_label_en": "Length of end hose (MM)",
+              "value": "3000 mm",
+              "source_value_en": "3000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete pipe diameter",
+              "source_label_en": "Diameter of concrete delivery pipe (MM)",
+              "value": "125 mm",
+              "source_value_en": "125",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Electrical Control",
+          "source_group_en": "Electric Control System",
+          "rows": [
+            {
+              "label_en": "Power supply",
+              "source_label_en": "Power Supply",
+              "value": "24 V",
+              "source_value_en": "24V",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Operating voltage",
+              "source_label_en": "Working Voltage",
+              "value": "24 V",
+              "source_value_en": "24V",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Control unit",
+              "source_label_en": "Control Module",
+              "value": "Germany IFM",
+              "source_value_en": "Germany IFM",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Relay",
+              "source_label_en": "Relay",
+              "value": "Schneider",
+              "source_value_en": "Schneider",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Wireless controller brand",
+              "source_label_en": "Wireless Remote Controller",
+              "value": "HBC",
+              "source_value_en": "HBC",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Hydraulics",
+          "source_group_en": "Hydraulic transmission system",
+          "rows": [
+            {
+              "label_en": "Hydraulic circuit type",
+              "source_label_en": "Hydraulic System Type",
+              "value": "Open type",
+              "source_value_en": "Open type",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "System operating pressure",
+              "source_label_en": "System Working Pressure",
+              "value": "35 MPa",
+              "source_value_en": "35MPa",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump brand",
+              "source_label_en": "Main Hydraulic Pump",
+              "value": "REXROTH",
+              "source_value_en": "REXROTH",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main hydraulic pump model",
+              "source_label_en": "Main Hydraulic Pump Type",
+              "value": "A11VO190+A11VO190",
+              "source_value_en": "A11VO190+A11VO190",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Main pump displacement",
+              "source_label_en": "Main Hydraulic Pump Displacement",
+              "value": "380",
+              "source_value_en": "380",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Multi-way valve",
+              "source_label_en": "Multi-Way Valve",
+              "value": "HAWE",
+              "source_value_en": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Boom counterbalance valve brand",
+              "source_label_en": "Boom Counterbalance Valve",
+              "value": "HAWE",
+              "source_value_en": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Multi-tandem valve for outriggers",
+              "source_label_en": "Multitandem Valve for leg",
+              "value": "HAWE",
+              "source_value_en": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil return filter element",
+              "source_label_en": "Oil return filter element",
+              "value": "Germany Hydac",
+              "source_value_en": "Germany Hydac",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Multi-tandem valve for boom",
+              "source_label_en": "Multitandem Valve for boom",
+              "value": "HAWE",
+              "source_value_en": "HAWE",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic hose",
+              "source_label_en": "Hydraulic Hose",
+              "value": "PARKER",
+              "source_value_en": "PARKER",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hydraulic oil-tank capacity",
+              "source_label_en": "Hydraulic Oil Tank Capacity",
+              "value": "880",
+              "source_value_en": "880",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Oil cooling method",
+              "source_label_en": "Hydraulic Oil Cooling",
+              "value": "Forced-air cooling",
+              "source_value_en": "Forced-air cooling",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "High/low-pressure exchanger",
+              "source_label_en": "High And Low Pressure Exchanger",
+              "value": "No",
+              "source_value_en": "No",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "PTO box",
+              "source_label_en": "PTO Box",
+              "value": "Germany Stiebel",
+              "source_value_en": "Germany Stiebel",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Hose fitting brand",
+              "source_label_en": "Hose Joint",
+              "value": "Eaton",
+              "source_value_en": "Eaton",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Dimensions and Weights",
+          "source_group_en": "DIMENSIONS&WEIGHT",
+          "rows": [
+            {
+              "label_en": "Total length",
+              "source_label_en": "Total length (MM)",
+              "value": "17830 mm",
+              "source_value_en": "17830",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Total width",
+              "source_label_en": "Total width (MM)",
+              "value": "2550 mm",
+              "source_value_en": "2550",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Total height",
+              "source_label_en": "Total height (MM)",
+              "value": "4000 mm",
+              "source_value_en": "4000",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Total weight",
+              "source_label_en": "Total weight (T)",
+              "value": "54 t",
+              "source_value_en": "54",
+              "value_is_translated": false
+            }
+          ]
+        },
+        {
+          "name_en": "Concrete Pumping",
+          "source_group_en": "Pumping system",
+          "rows": [
+            {
+              "label_en": "Maximum theoretical pumping rate",
+              "source_label_en": "Max output capacity(m³/h)",
+              "value": "180 m³/h",
+              "source_value_en": "180",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete distribution valve",
+              "source_label_en": "Form of concrete distribution valve",
+              "value": "S valve",
+              "source_value_en": "S valve",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum concrete outlet pressure",
+              "source_label_en": "Maximum concrete outlet pressure (Mpa)",
+              "value": "8.3/12 MPa",
+              "source_value_en": "8.3/12",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Distribution valve reversing times",
+              "source_label_en": "Reversing times of distribution valve",
+              "value": "26/19",
+              "source_value_en": "26/19",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Concrete cylinder bore × stroke",
+              "source_label_en": "Inner diameter/stroke of delivery cylinder",
+              "value": "260/2100",
+              "source_value_en": "260/2100",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum feeding height",
+              "source_label_en": "Maximum feeding height (MM)",
+              "value": "1500 mm",
+              "source_value_en": "1500",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Receiving hopper capacity",
+              "source_label_en": "Hopper capacity (M3 )",
+              "value": "0.6 m³",
+              "source_value_en": "0.6",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Pumpable-concrete slump",
+              "source_label_en": "Slump of pumped concrete",
+              "value": "160-220",
+              "source_value_en": "160-220",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Maximum aggregate size",
+              "source_label_en": "Dimension of allowable maximum aggregate (MM)",
+              "value": "40 mm",
+              "source_value_en": "40",
+              "value_is_translated": false
+            },
+            {
+              "label_en": "Lubrication method",
+              "source_label_en": "Lubricating method",
+              "value": "Centralized lubrication",
+              "source_value_en": "Centralized lubrication",
+              "value_is_translated": false
+            }
+          ]
+        }
+      ],
+      "images": [
+        "/assets/img/scor-products/de80pm/DE80.jpeg",
+        "/assets/img/scor-products/de80pm/DE80m.jpeg",
+        "/assets/img/scor-products/de80pm/DE80v.jpeg"
       ]
     }
   ],
@@ -1989,27 +3597,28 @@
     "50m",
     "63m — JH5440THB"
   ],
-  "approved_codes_without_source_entry": [
-    "DE17PM",
-    "DE20PM",
-    "DE48PM",
-    "DE56PM",
-    "DE80PM"
-  ],
+  "approved_codes_without_source_entry": [],
   "approved_codes_with_ambiguous_source_records": [
-    "DE25PM",
-    "DE30PM",
     "DE36PM"
   ],
-  "existing_DE36PM_note": "Display label corrected to DE36PM; its specifications were held because the source has separate 36m Z and RZ variants.",
+  "existing_DE36PM_note": "The user confirmed that the new photos update the existing SCOR DE36PM product. Its identity and current page specifications were retained; the separate source records for 36m Z- and RZ-boom variants remain ambiguous and were not used to change those specifications.",
+  "existing_DE36PM_image_status": "six_user_supplied_photos_added_to_existing_product_pages_and_category_cards",
+  "existing_DE36PM_images": [
+    "/assets/img/scor-products/de36-5pm/DE36.jpeg",
+    "/assets/img/scor-products/de36-5pm/DE36-1.jpeg",
+    "/assets/img/scor-products/de36-5pm/DE36-1m.jpeg",
+    "/assets/img/scor-products/de36-5pm/DE36-1v.jpeg",
+    "/assets/img/scor-products/de36-5pm/DE36m.jpeg",
+    "/assets/img/scor-products/de36-5pm/DE36v.jpeg"
+  ],
   "price_note_by_language": {
-    "en": "Price varies depending on the truck cab price.",
-    "ar": "السعر يختلف حسب سعر رأس الشاحنة.",
-    "de": "Der Preis variiert je nach Preis des Lkw-Fahrerhauses.",
-    "tr": "Fiyat, kamyon kabininin fiyatına göre değişir.",
-    "fr": "Le prix varie en fonction du prix de la cabine du camion.",
-    "es-419": "El precio varía según el precio de la cabina del camión.",
-    "pt-br": "O preço varia de acordo com o preço da cabine do caminhão.",
-    "af": "Die prys wissel na gelang van die prys van die vragmotorkajuit."
+    "en": "Price varies depending on the truck cab type.",
+    "ar": "السعر يختلف حسب نوع رأس الشاحنة.",
+    "de": "Der Preis richtet sich nach dem Typ des Lkw-Fahrerhauses.",
+    "tr": "Fiyat, kamyon kabini tipine göre değişir.",
+    "fr": "Le prix varie selon le type de cabine du camion.",
+    "es-419": "El precio varía según el tipo de cabina del camión.",
+    "pt-br": "O preço varia conforme o tipo de cabine do caminhão.",
+    "af": "Die prys wissel volgens die tipe vragmotorkajuit."
   }
 }
