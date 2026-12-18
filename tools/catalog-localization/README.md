@@ -13,11 +13,12 @@ From the repository root, sync the core catalogs, preview the generated locales,
 
 ```sh
 python tools/catalog-localization/sync_skid_steer.py
+python tools/catalog-localization/sync_arabic_truck_pumps.py
 python tools/catalog-localization/localize_catalog.py --dry-run
 python tools/catalog-localization/localize_catalog.py
 python tools/catalog-localization/qa_locales.py
 ```
 
-The sync step updates the English, German, and Turkish skid-steer catalog entries from their own product pages; Arabic already has the category and is kept intact. The localization generator creates the French, Latin American Spanish, Brazilian Portuguese, and Afrikaans versions from the English catalog while using each locale's own skid-steer product data.
+The skid-steer sync updates the English, German, and Turkish catalog entries from their own product pages; Arabic already has that category. The Arabic truck-pump sync refreshes the 13 cards' specification groups directly from their localized Arabic product pages while preserving the embedded galleries and model metadata. The localization generator creates the French, Latin American Spanish, Brazilian Portuguese, and Afrikaans versions from the English catalog while using each locale's own skid-steer product data.
 
-QA checks that all eight standalone catalogs expose the same 12 category buttons, include all 8 skid-steer models and 13 truck-mounted concrete-pump models, retain the RS Series rock-saw attachment, and contain no language selector. It also checks model IDs, image references, translated skid-steer data, and numerical specifications. Existing Arabic category/product counts are preserved; the other seven catalogs are expected to have 150 catalog cards each.
+QA checks that all eight standalone catalogs expose the same 12 category buttons, include all 8 skid-steer models and 13 truck-mounted concrete-pump models, retain the RS Series rock-saw attachment, and contain no language selector. It also checks model IDs, image references, translated skid-steer data, and numerical specifications. For the Arabic truck-pump category, it verifies that each model's catalog specs exactly match the corresponding Arabic product page. Existing Arabic category/product counts are preserved; the other seven catalogs are expected to have 150 catalog cards each.

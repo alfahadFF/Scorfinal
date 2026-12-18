@@ -245,6 +245,17 @@ def assert_all_catalogs(source):
             assert skid.get('eyebrow') == skid.get('label'), (
                 f'{path.name}: skid-steer eyebrow is not localized'
             )
+            truck_items = additions.get('truck-mounted-pumps', {}).get('items', [])
+            expected_truck_models = [display for _, display in catalog_pages.TRUCK_PUMP_MODELS]
+            actual_truck_models = [item.get('display') for item in truck_items]
+            assert actual_truck_models == expected_truck_models, (
+                f'{path.name}: Arabic truck-pump model order/list differs from product pages'
+            )
+            expected_truck_groups = catalog_pages.build_truck_pump_spec_groups('ar')
+            for item in truck_items:
+                assert item.get('groups') == expected_truck_groups[item['display']], (
+                    f'{path.name}: {item["display"]} specs differ from its Arabic product page'
+                )
         else:
             expected_skid = catalog_pages.build_skid_category(language)
             assert skid == expected_skid, (
