@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Semi-sleepwaens",
+    "heroTitle": "Semi-sleepwaens — vervaardig en verskaf volgens bestelling",
+    "cardSubtitle": "Sewe aanpasbare tipes vir vrag, materiale, houers en voertuigvervoer.",
+    "description": "SCOR ontwerp en verskaf aanpasbare semi-sleepwaens. Afmetings, loonvrag, aantal asse en vering word volgens elke projek en die aslasregulasies van die bestemmingsland bepaal.",
+    "allTypes": "Sewe semi-sleepwatipes",
+    "use": "Tipiese gebruik",
+    "specifications": "Tipiese, aanpasbare spesifikasies",
+    "features": "Beskikbare kenmerke en toerusting",
+    "viewCategory": "Bekyk semi-sleepwatipes",
+    "requestQuote": "Versoek ’n kwotasie en tegniese spesifikasies",
+    "back": "Alle semi-sleepwaens",
+    "commonOptionsTitle": "Algemene aanpassingsopsies",
+    "commonOptions": [
+      "Asse: BPW / FUWA of ’n ander handelsmerk volgens versoek.",
+      "Vering: meganies of lugvering; opsionele ligas.",
+      "Remme: WABCO-klep; ABS / EBS as opsies beskikbaar.",
+      "Bande: 12R22.5 of 315/80R22.5.",
+      "Koppelpen (kingpin): JOST of gelykwaardig, 2 of 3,5 duim; 28 t-steunpote.",
+      "Verfafwerking en klantlogo volgens bestelling."
+    ],
+    "axleWeightTitle": "Nota oor aslaste",
+    "axleWeightNote": "Finale spesifikasies en afmetings word volgens die kliënt se versoek en die aslaswette van die bestemmingsland bepaal.",
+    "photoNote": "Dieselfde tydelike foto word vir al sewe tipes gebruik totdat tipe-eie foto's beskikbaar is.",
+    "photoAlt": "Gedeelde illustrasiefoto van ’n semi-sleepwa",
+    "contact": "Kontak",
+    "metaDescription": "SCOR-semi-sleepwaens word volgens bestelling vervaardig en verskaf. Ontdek sewe aanpasbare tipes, spesifikasies, toerusting en aslasvereistes."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Platvorm-semisleepwa (Flatbed)",
+      "use": "Oopdekvervoer vir vrag wat van die kant of van bo af gelaai moet word.",
+      "specs": [
+        "Lengte: 12,5 m of 13,6 m; breedte: 2,5 m; loonvrag: 30–60 t.",
+        "Q345B / T700-staalstruktuur met ’n traanplaatvloer.",
+        "3 of 4 BPW / FUWA-asse; bladveer- of lugvering."
+      ],
+      "features": [
+        "8–12 Twist Lock-slotte.",
+        "Sywaartse vasmaakpunte en ’n gereedskapkis.",
+        "Oop platform sonder sywande."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Laevloer-semisleepwa (Lowbed / Lowboy)",
+      "use": "Vervoer van swaar of hoë toerusting en vragte waar ’n lae laaivlak nuttig is.",
+      "specs": [
+        "Loonvrag: 40–120 t of meer, afhangend van die askonfigurasie.",
+        "Lengte: 13–18 m; platformhoogte: 850–1 250 mm.",
+        "HG60 / T700-staal; 2–6 vaste of hidroulies gestuurde asse."
+      ],
+      "features": [
+        "Agterste opritte vir laai.",
+        "RGN-konfigurasie as opsie.",
+        "Swannek en verbredings- / verlengingsbalke as opsies."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Kipbak-semisleepwa (Tipper / Dump)",
+      "use": "Vervoer van grootmaatmateriaal met hidrouliese kantelaflaaiing.",
+      "specs": [
+        "Bakvolume: 25–60 m³; loonvrag: 40–80 t.",
+        "U-vormige of reghoekige bak van HARDOX 450 / T700 / Q345-staal.",
+        "Voorste meerstadium-ligsilinder: HYVA of gelykwaardig."
+      ],
+      "features": [
+        "Outomatiese agterklep en sluitstelsel.",
+        "Beskerming vir die agterligte."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Houersonderstel-semisleepwa (Skeletal Chassis)",
+      "use": "Vervoer van 20-, 40- of 45-voet-houers.",
+      "specs": [
+        "Vir 20 / 40 / 45 vt-houers; verlengbare opsie beskikbaar.",
+        "Loonvrag: 30–50 t; tarra: 5–6,5 t.",
+        "2 of 3 asse."
+      ],
+      "features": [
+        "4–12 ISO-houerslotte.",
+        "Oop raamonderstel en swaardiens-agterbuffer."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Relingkant-semisleepwa (Fence Side Wall)",
+      "use": "Vragvervoer waar hoë of verwyderbare sybevestiging nodig is.",
+      "specs": [
+        "Lengte: 12,5–13,6 m; sywandhoogte: 600–2 200 mm; loonvrag: 30–60 t.",
+        "3 of 4 BPW / FUWA-asse."
+      ],
+      "features": [
+        "Sywande en deure kan oopgemaak of verwyder word.",
+        "Verwyderbare dakboë vir ’n seil."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Boks- / verkoelde semisleepwa (Box / Refrigerated)",
+      "use": "Geslote vragvervoer; met ’n verkoelde opset vir temperatuurbeheerde vrag.",
+      "specs": [
+        "Lengte: 12,5 m of 13,6 m; breedte: 2,55–2,60 m.",
+        "PU-isolasie, 80–100 mm dik.",
+        "Thermo King- of Carrier-verkoeling as opsie, van +25 tot −25 °C.",
+        "3 asse met lugvering."
+      ],
+      "features": [
+        "T-Channel-vloer en termiese seëls aan al vier kante.",
+        "LED-beligting."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Motorvoertuigvervoer-semisleepwa (Car Carrier)",
+      "use": "Vervoer van voertuie op twee vlakke, met kapasiteit volgens voertuiggrootte.",
+      "specs": [
+        "Twee vlakke vir 6 / 8 / 10 / 12 motors, afhangend van voertuiggrootte.",
+        "Lengte: 14–22 m, onderhewig aan bedryfsregulasies.",
+        "2 of 3 asse."
+      ],
+      "features": [
+        "Hidrouliese boonste vlak en geperforeerde platforms.",
+        "Wielbande en ’n voorste lier."
+      ]
+    }
+  ]
+}

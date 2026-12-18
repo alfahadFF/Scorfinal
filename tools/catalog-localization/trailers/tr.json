@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Yarı Römorklar",
+    "heroTitle": "Yarı Römorklar – Siparişe Göre Üretim ve Tedarik",
+    "cardSubtitle": "Yük, malzeme, konteyner ve araç taşımacılığı için özelleştirilebilir yedi tip.",
+    "description": "SCOR, ölçüleri, taşıma kapasitesi, dingil sayısı ve süspansiyonu projeye ve varış ülkesindeki dingil yükü mevzuatına göre yapılandırılabilen yarı römorklar tasarlar ve tedarik eder.",
+    "allTypes": "Yedi yarı römork tipi",
+    "use": "Tipik kullanım",
+    "specifications": "Tipik ve özelleştirilebilir teknik özellikler",
+    "features": "Sunulan özellikler ve donanım",
+    "viewCategory": "Yarı römork tiplerini görüntüle",
+    "requestQuote": "Fiyat teklifi ve teknik özellikleri isteyin",
+    "back": "Tüm yarı römorklar",
+    "commonOptionsTitle": "Ortak özelleştirme seçenekleri",
+    "commonOptions": [
+      "Dingiller: BPW / FUWA veya talebe göre başka marka.",
+      "Süspansiyon: mekanik veya havalı; isteğe bağlı kaldırılabilir dingil.",
+      "Frenler: WABCO valfi; ABS / EBS isteğe bağlı.",
+      "Lastikler: 12R22.5 veya 315/80R22.5.",
+      "Kingpin: JOST veya eşdeğeri, 2 inç ya da 3,5 inç; 28 t kapasiteli destek ayakları.",
+      "Boya ve müşteri logosu talebe göre uygulanır."
+    ],
+    "axleWeightTitle": "Dingil yükü notu",
+    "axleWeightNote": "Nihai teknik özellikler ve ölçüler, müşteri talebine ve varış ülkesindeki dingil yükü mevzuatına göre belirlenir.",
+    "photoNote": "Her tipe özel fotoğraflar sağlanana kadar yedi tipin tamamında aynı geçici fotoğraf kullanılır.",
+    "photoAlt": "Yarı römork için ortak tanıtım fotoğrafı",
+    "contact": "İletişim",
+    "metaDescription": "SCOR yarı römorkları siparişe göre üretilir ve tedarik edilir. Özelleştirilebilir yedi tipi, teknik özellikleri, donanım seçeneklerini ve dingil yükü notlarını inceleyin."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Düz Platform Yarı Römork (Flatbed)",
+      "use": "Yanlardan veya üstten yükleme erişimi gereken genel yükler için açık platformlu taşıma.",
+      "specs": [
+        "Uzunluk: 12,5 m veya 13,6 m; genişlik: 2,5 m; taşıma kapasitesi: 30–60 t.",
+        "Q345B / T700 çelik yapı ve baklavalı sac zemin.",
+        "3 veya 4 BPW / FUWA dingil; yaprak yaylı veya havalı süspansiyon."
+      ],
+      "features": [
+        "8–12 adet Twist Lock.",
+        "Yan bağlama noktaları ve takım sandığı.",
+        "Yan duvarsız açık platform."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Lowbed / Lowboy Yarı Römork (Lowbed / Lowboy)",
+      "use": "Düşük yükleme yüksekliğinden yararlanan ağır veya yüksek ekipman ve yüklerin taşınması.",
+      "specs": [
+        "Taşıma kapasitesi: dingil düzenine bağlı olarak 40–120 t veya üzeri.",
+        "Uzunluk: 13–18 m; platform yüksekliği: 850–1.250 mm.",
+        "HG60 / T700 çelik; 2–6 sabit veya hidrolik yönlendirmeli dingil."
+      ],
+      "features": [
+        "Arka yükleme rampaları.",
+        "İsteğe bağlı RGN düzeni.",
+        "İsteğe bağlı boyun ve genişletme / uzatma kirişleri."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Damperli Yarı Römork (Tipper / Dump)",
+      "use": "Hidrolik devirme boşaltmasıyla dökme malzeme taşımacılığı.",
+      "specs": [
+        "Gövde hacmi: 25–60 m³; taşıma kapasitesi: 40–80 t.",
+        "U biçimli veya dikdörtgen gövde; HARDOX 450 / T700 / Q345 çeliği.",
+        "Öne monte, çok kademeli kaldırma silindiri: HYVA veya eşdeğeri."
+      ],
+      "features": [
+        "Otomatik arka kapak ve kilitleme sistemi.",
+        "Arka aydınlatma donanımı için koruma."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Konteyner Şasi Yarı Römork (Skeletal Chassis)",
+      "use": "20, 40 veya 45 ft konteynerlerin taşınması.",
+      "specs": [
+        "20 / 40 / 45 ft konteynerler için; uzatılabilir seçenek mevcuttur.",
+        "Taşıma kapasitesi: 30–50 t; boş ağırlık: 5–6,5 t.",
+        "2 veya 3 dingil."
+      ],
+      "features": [
+        "4–12 ISO konteyner kilidi.",
+        "Açık iskelet şasi ve ağır hizmet tipi arka tampon."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Kafes Yan Duvarlı Yarı Römork (Fence Side Wall)",
+      "use": "Yüksek veya sökülebilir yan tutucular gerektiren yüklerin taşınması.",
+      "specs": [
+        "Uzunluk: 12,5–13,6 m; yan yükseklik: 600–2.200 mm; taşıma kapasitesi: 30–60 t.",
+        "3 veya 4 BPW / FUWA dingil."
+      ],
+      "features": [
+        "Açılabilir veya sökülebilir yan duvarlar ve kapılar.",
+        "Branda için sökülebilir tavan kemerleri."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Kapalı Kutu / Frigorifik Yarı Römork (Box / Refrigerated)",
+      "use": "Kapalı yük taşımacılığı; sıcaklık kontrollü yükler için soğutmalı yapı seçeneği.",
+      "specs": [
+        "Uzunluk: 12,5 m veya 13,6 m; genişlik: 2,55–2,60 m.",
+        "80–100 mm kalınlığında PU yalıtım.",
+        "İsteğe bağlı Thermo King veya Carrier soğutma ünitesi, +25 ila −25 °C.",
+        "Havalı süspansiyonlu 3 dingil."
+      ],
+      "features": [
+        "T-Channel zemin ve dört yönde termal contalar.",
+        "LED aydınlatma."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Araç Taşıyıcı Yarı Römork (Car Carrier)",
+      "use": "Araç boyutuna göre kapasitesi belirlenen, iki katlı araç taşımacılığı.",
+      "specs": [
+        "Araç boyutuna bağlı olarak iki katta 6 / 8 / 10 / 12 otomobil.",
+        "Uzunluk: işletme mevzuatına tabi olarak 14–22 m.",
+        "2 veya 3 dingil."
+      ],
+      "features": [
+        "Hidrolik üst kat ve delikli platformlar.",
+        "Tekerlek bağlama kayışları ve ön vinç."
+      ]
+    }
+  ]
+}

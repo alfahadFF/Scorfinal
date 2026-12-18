@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Sattelauflieger",
+    "heroTitle": "Sattelauflieger – Fertigung und Lieferung nach Maß",
+    "cardSubtitle": "Sieben konfigurierbare Typen für Fracht, Materialien, Container und Fahrzeugtransport.",
+    "description": "SCOR entwickelt und liefert konfigurierbare Sattelauflieger. Abmessungen, Nutzlast, Achszahl und Federung werden auf das jeweilige Projekt und die Achslastvorschriften des Ziellandes abgestimmt.",
+    "allTypes": "Sieben Sattelaufliegertypen",
+    "use": "Typischer Einsatz",
+    "specifications": "Typische, konfigurierbare technische Daten",
+    "features": "Verfügbare Merkmale und Ausrüstung",
+    "viewCategory": "Sattelaufliegertypen ansehen",
+    "requestQuote": "Angebot und technische Daten anfordern",
+    "back": "Alle Sattelauflieger",
+    "commonOptionsTitle": "Gemeinsame Anpassungsoptionen",
+    "commonOptions": [
+      "Achsen: BPW / FUWA oder andere Hersteller nach Vorgabe.",
+      "Federung: mechanisch oder Luftfederung; optionale Liftachse.",
+      "Bremsen: WABCO-Ventil; ABS / EBS optional.",
+      "Reifen: 12R22.5 oder 315/80R22.5.",
+      "Königszapfen: JOST oder gleichwertig, 2 oder 3,5 Zoll; Stützbeine für 28 t.",
+      "Lackierung und Kundenlogo nach Wunsch."
+    ],
+    "axleWeightTitle": "Hinweis zu Achslasten",
+    "axleWeightNote": "Die endgültigen technischen Daten und Abmessungen richten sich nach dem Kundenwunsch und den Achslastvorschriften im Zielland.",
+    "photoNote": "Bis zur Bereitstellung typspezifischer Fotos wird für alle sieben Typen dasselbe Beispielfoto verwendet.",
+    "photoAlt": "Gemeinsames Beispielfoto eines Sattelaufliegers",
+    "contact": "Kontakt",
+    "metaDescription": "SCOR-Sattelauflieger nach Maß. Entdecken Sie sieben konfigurierbare Typen mit technischen Daten, Ausstattungsoptionen und Hinweisen zu Achslasten."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Plateau-Sattelauflieger (Flatbed)",
+      "use": "Offener Ladungstransport, wenn beim Be- und Entladen ein seitlicher oder oberer Zugang benötigt wird.",
+      "specs": [
+        "Länge: 12,5 m oder 13,6 m; Breite: 2,5 m; Nutzlast: 30–60 t.",
+        "Stahlkonstruktion aus Q345B / T700 mit Boden aus Tränenblech.",
+        "3 oder 4 BPW- / FUWA-Achsen; Blattfeder- oder Luftfederung."
+      ],
+      "features": [
+        "8–12 Twistlocks.",
+        "Seitliche Zurrpunkte und Werkzeugkasten.",
+        "Offene Ladefläche ohne Seitenwände."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Tieflader-Sattelauflieger (Lowbed / Lowboy)",
+      "use": "Transport schwerer oder hoher Maschinen und Lasten, für die eine niedrige Ladehöhe hilfreich ist.",
+      "specs": [
+        "Nutzlast: 40–120 t oder mehr, abhängig von der Achskonfiguration.",
+        "Länge: 13–18 m; Ladeflächenhöhe: 850–1.250 mm.",
+        "Stahl HG60 / T700; 2–6 starre oder hydraulisch gelenkte Achsen."
+      ],
+      "features": [
+        "Hintere Auffahrrampen.",
+        "RGN-Ausführung optional.",
+        "Schwanenhals sowie Verbreiterungs- / Verlängerungsträger optional."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Kippauflieger (Tipper / Dump)",
+      "use": "Transport von Schüttgut mit hydraulischer Kippentladung.",
+      "specs": [
+        "Muldenvolumen: 25–60 m³; Nutzlast: 40–80 t.",
+        "U-förmige oder rechteckige Mulde aus HARDOX 450 / T700 / Q345.",
+        "Vorn montierter mehrstufiger Hubzylinder: HYVA oder gleichwertig."
+      ],
+      "features": [
+        "Automatische Heckklappe und Verriegelungssystem.",
+        "Schutz für die Heckbeleuchtung."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Containerchassis-Sattelauflieger (Skeletal Chassis)",
+      "use": "Transport von 20-, 40- oder 45-Fuß-Containern.",
+      "specs": [
+        "Für 20- / 40- / 45-Fuß-Container; ausziehbare Ausführung optional.",
+        "Nutzlast: 30–50 t; Leergewicht: 5–6,5 t.",
+        "2 oder 3 Achsen."
+      ],
+      "features": [
+        "4–12 ISO-Containerverriegelungen.",
+        "Offener Rahmen und verstärkter Heckstoßfänger."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Bordwand-Sattelauflieger (Fence Side Wall)",
+      "use": "Gütertransport mit hohen oder abnehmbaren seitlichen Begrenzungen.",
+      "specs": [
+        "Länge: 12,5–13,6 m; Bordwandhöhe: 600–2.200 mm; Nutzlast: 30–60 t.",
+        "3 oder 4 BPW- / FUWA-Achsen."
+      ],
+      "features": [
+        "Seitenwände und Türen zum Öffnen oder Abnehmen.",
+        "Abnehmbare Dachquerträger für eine Plane."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Koffer- / Kühlauflieger (Box / Refrigerated)",
+      "use": "Geschlossener Gütertransport; mit Kühlaufbau für temperaturgeführte Ladung.",
+      "specs": [
+        "Länge: 12,5 m oder 13,6 m; Breite: 2,55–2,60 m.",
+        "PU-Isolierung mit 80–100 mm Stärke.",
+        "Kühlaggregat von Thermo King oder Carrier optional, von +25 bis −25 °C.",
+        "3 Achsen mit Luftfederung."
+      ],
+      "features": [
+        "T-Kanal-Boden und umlaufende thermische Dichtungen an vier Seiten.",
+        "LED-Beleuchtung."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Autotransporter-Sattelauflieger (Car Carrier)",
+      "use": "Fahrzeugtransport auf zwei Ebenen; die Kapazität richtet sich nach der Fahrzeuggröße.",
+      "specs": [
+        "Zwei Ebenen für 6 / 8 / 10 / 12 Pkw, abhängig von deren Größe.",
+        "Länge: 14–22 m, vorbehaltlich der Betriebsvorschriften.",
+        "2 oder 3 Achsen."
+      ],
+      "features": [
+        "Hydraulische obere Ladeebene und perforierte Plattformen.",
+        "Radgurte und vordere Seilwinde."
+      ]
+    }
+  ]
+}

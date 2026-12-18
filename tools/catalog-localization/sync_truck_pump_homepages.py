@@ -18,10 +18,12 @@ HOMEPAGES = {
 }
 TRUCK_HREF = "truck-mounted-concrete-pumps.html"
 TRAILER_HREF = "trailer-concrete-pumps.html"
-IMAGE_REL = "assets/img/scor-products/de36-5pm/01-truck-front-side.webp"
+IMAGE_REL = "assets/img/scor-products/de36-5pm/DE36.jpeg"
 CARD_CSS = """
                         #productGroups ul li.scor-truck-pump-card .title {height:auto;min-height:36px;display:flex;align-items:center;justify-content:center;}
                         #productGroups ul li.scor-truck-pump-card .title a {width:100%;line-height:1.2;overflow-wrap:anywhere;}
+                        #productGroups ul li.scor-truck-pump-card .image {height:202px;min-height:202px;display:flex;align-items:center;justify-content:center;}
+                        #productGroups ul li.scor-truck-pump-card .image img {width:100%!important;height:202px!important;object-fit:contain!important;padding:8px!important;background:#fff!important;}
                         @media only screen and (max-width: 40.063em) {
                             #productGroups ul li.scor-truck-pump-card .title {min-height:44px;}
                             #productGroups ul li.scor-truck-pump-card .title a {font-size:11px;line-height:1.2;}
@@ -90,9 +92,9 @@ def _homepage_card(text, lang, label):
         '<li class="columns small-3 scor-truck-pump-card"><div class="transition">'
         f'<div class="title"><a href="{href}">{safe}</a></div>'
         '<div class="sub"></div><div class="image">'
-        f'<a href="{href}"><img alt="{safe}" decoding="async" height="719" '
-        f'loading="eager" src="{image}" width="1080" '
-        'style="width:100%;height:202px;object-fit:cover;"/></a>'
+        f'<a href="{href}"><img alt="{safe}" decoding="async" height="1728" '
+        f'loading="eager" src="{image}" width="2266" '
+        'style="width:100%;height:202px;object-fit:contain;"/></a>'
         '</div></div></li>'
     )
     section = section[:card_end] + card + section[card_end:]
@@ -128,16 +130,68 @@ def _mobile_menu_link(text, lang, label):
     return text[:li_end] + link + text[li_end:], True
 
 
+def _sync_pump_image_tags(text):
+    def fix_tag(match):
+        tag = match.group(0)
+        if "01-truck-front-side.webp" not in tag:
+            return tag
+        tag = re.sub(
+            r'src=(["\'])[^"\']*01-truck-front-side\.webp\1',
+            'src="/assets/img/scor-products/de36-5pm/DE36.jpeg"',
+            tag,
+            count=1,
+        )
+        for attribute, value in (("width", "2266"), ("height", "1728")):
+            pattern = re.compile(r'\b' + attribute + r'=("|\')[^"\']*\1')
+            if pattern.search(tag):
+                tag = pattern.sub(attribute + '="' + value + '"', tag, count=1)
+            else:
+                tag = tag.replace(" src=", f' {attribute}="{value}" src=', 1)
+        style_match = re.search(r'style=(["\'])(.*?)\1', tag)
+        if style_match:
+            style = re.sub(r'object-fit\s*:\s*cover', 'object-fit:contain', style_match.group(2), flags=re.I)
+            tag = tag[:style_match.start(2)] + style + tag[style_match.end(2):]
+        return tag
+
+    return re.sub(r'<img\b[^>]*>', fix_tag, text)
+
+
+def _mark_product_pump_category(text):
+    products_start = text.find('id="products"')
+    if products_start < 0:
+        raise ValueError("Missing #products list while marking the truck-pump category")
+    href_pos = text.find('href="products/truck-mounted-concrete-pumps.html"', products_start)
+    if href_pos < 0:
+        raise ValueError("Missing truck-mounted-pump category card in the product list")
+    item_start = text.rfind('<li class="product', products_start, href_pos)
+    item_end = text.find(">", item_start, href_pos)
+    if item_start < 0 or item_end < 0:
+        raise ValueError("Could not locate the truck-mounted-pump category card")
+    opening = text[item_start:item_end + 1]
+    if "scor-truck-pump-category-card" in opening:
+        return text
+    opening = opening.replace('class="product"', 'class="product scor-truck-pump-category-card"', 1)
+    return text[:item_start] + opening + text[item_end + 1:]
+
+
 def main():
     for lang, (path, label) in HOMEPAGES.items():
         text = path.read_text(encoding="utf-8")
         text, card_added = _homepage_card(text, lang, label)
         text, mobile_added = _mobile_menu_link(text, lang, label)
+        text = _sync_pump_image_tags(text)
         path.write_text(text, encoding="utf-8")
+
+        products_page = ROOT / lang / "products.html"
+        products_text = products_page.read_text(encoding="utf-8")
+        products_text = _sync_pump_image_tags(products_text)
+        products_text = _mark_product_pump_category(products_text)
+        products_page.write_text(products_text, encoding="utf-8")
         print(
             f"{path.relative_to(ROOT)}: "
             f"homepage card {'added' if card_added else 'already present'}; "
-            f"mobile menu {'updated' if mobile_added else 'already present'}"
+            f"mobile menu {'updated' if mobile_added else 'already present'}; "
+            f"pump image/category card normalized in {products_page.relative_to(ROOT)}"
         )
 
 

@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Semirremolques",
+    "heroTitle": "Semirremolques — fabricación y suministro a pedido",
+    "cardSubtitle": "Siete tipos configurables para transportar carga, materiales, contenedores y vehículos.",
+    "description": "SCOR diseña y suministra semirremolques personalizables. Las dimensiones, la carga útil, el número de ejes y la suspensión se definen para cada proyecto y según las normas de carga por eje del país de destino.",
+    "allTypes": "Siete tipos de semirremolque",
+    "use": "Uso habitual",
+    "specifications": "Especificaciones típicas configurables",
+    "features": "Características y equipo ofrecidos",
+    "viewCategory": "Ver tipos de semirremolque",
+    "requestQuote": "Solicitar cotización y especificaciones técnicas",
+    "back": "Todos los semirremolques",
+    "commonOptionsTitle": "Opciones de personalización comunes",
+    "commonOptions": [
+      "Ejes: BPW / FUWA u otra marca según lo solicitado.",
+      "Suspensión: mecánica o neumática; eje elevable opcional.",
+      "Frenos: válvula WABCO; ABS / EBS opcionales.",
+      "Neumáticos: 12R22.5 o 315/80R22.5.",
+      "Kingpin: JOST o equivalente, de 2 o 3.5 pulgadas; patas de apoyo de 28 t.",
+      "Pintura y logotipo del cliente a pedido."
+    ],
+    "axleWeightTitle": "Nota sobre carga por eje",
+    "axleWeightNote": "Las especificaciones y dimensiones finales se determinan según el pedido del cliente y las normas de carga por eje del país de destino.",
+    "photoNote": "Se usa la misma foto temporal en los siete tipos hasta contar con imágenes específicas para cada uno.",
+    "photoAlt": "Foto ilustrativa compartida de un semirremolque",
+    "contact": "Contacto",
+    "metaDescription": "Semirremolques SCOR fabricados y suministrados a pedido. Conozca siete tipos configurables, sus especificaciones, equipos y consideraciones de carga por eje."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Semirremolque plataforma (Flatbed)",
+      "use": "Transporte en plataforma abierta para carga que requiere acceso de carga por los costados o desde arriba.",
+      "specs": [
+        "Largo: 12.5 m o 13.6 m; ancho: 2.5 m; carga útil: 30–60 t.",
+        "Estructura de acero Q345B / T700 y piso de chapa antideslizante.",
+        "3 o 4 ejes BPW / FUWA; suspensión de muelles o neumática."
+      ],
+      "features": [
+        "8–12 cierres Twist Lock.",
+        "Puntos laterales de amarre y caja de herramientas.",
+        "Plataforma abierta sin laterales."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Semirremolque de cama baja (Lowbed / Lowboy)",
+      "use": "Transporte de equipos pesados o altos para los que resulta útil una plataforma de carga baja.",
+      "specs": [
+        "Carga útil: 40–120 t o más, según la configuración de ejes.",
+        "Largo: 13–18 m; altura de plataforma: 850–1,250 mm.",
+        "Acero HG60 / T700; de 2 a 6 ejes fijos o con dirección hidráulica."
+      ],
+      "features": [
+        "Rampas traseras de carga.",
+        "Configuración RGN opcional.",
+        "Cuello y vigas de ensanche / extensión opcionales."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Semirremolque volquete (Tipper / Dump)",
+      "use": "Transporte de materiales a granel con descarga mediante volteo hidráulico.",
+      "specs": [
+        "Volumen de caja: 25–60 m³; carga útil: 40–80 t.",
+        "Caja en U o rectangular de acero HARDOX 450 / T700 / Q345.",
+        "Cilindro de elevación frontal de varias etapas: HYVA o equivalente."
+      ],
+      "features": [
+        "Compuerta trasera automática y sistema de cierre.",
+        "Protección de las luces traseras."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Semirremolque portacontenedores (Skeletal Chassis)",
+      "use": "Transporte de contenedores de 20, 40 o 45 pies.",
+      "specs": [
+        "Para contenedores de 20 / 40 / 45 pies; opción extensible.",
+        "Carga útil: 30–50 t; peso en vacío: 5–6.5 t.",
+        "2 o 3 ejes."
+      ],
+      "features": [
+        "4–12 cierres ISO para contenedores.",
+        "Chasis abierto y parachoques trasero de servicio pesado."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Semirremolque con laterales altos (Fence Side Wall)",
+      "use": "Transporte de carga que requiere contención lateral alta o desmontable.",
+      "specs": [
+        "Largo: 12.5–13.6 m; altura lateral: 600–2,200 mm; carga útil: 30–60 t.",
+        "3 o 4 ejes BPW / FUWA."
+      ],
+      "features": [
+        "Laterales y puertas abatibles o desmontables.",
+        "Arcos de techo desmontables para lona."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Semirremolque caja / refrigerado (Box / Refrigerated)",
+      "use": "Transporte en caja cerrada, con configuración refrigerada para carga con temperatura controlada.",
+      "specs": [
+        "Largo: 12.5 m o 13.6 m; ancho: 2.55–2.60 m.",
+        "Aislamiento de PU de 80–100 mm de espesor.",
+        "Refrigeración Thermo King o Carrier opcional, de +25 a −25 °C.",
+        "3 ejes con suspensión neumática."
+      ],
+      "features": [
+        "Piso T-Channel y sellos térmicos en los cuatro lados.",
+        "Iluminación LED."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Semirremolque portavehículos (Car Carrier)",
+      "use": "Transporte de vehículos en dos niveles, con capacidad según el tamaño de cada unidad.",
+      "specs": [
+        "Dos niveles para 6 / 8 / 10 / 12 autos, según su tamaño.",
+        "Largo: 14–22 m, sujeto a las normas de operación.",
+        "2 o 3 ejes."
+      ],
+      "features": [
+        "Plataforma superior hidráulica y plataformas perforadas.",
+        "Correas para ruedas y malacate frontal."
+      ]
+    }
+  ]
+}

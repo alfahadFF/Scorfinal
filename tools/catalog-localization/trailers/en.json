@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Semi-Trailers",
+    "heroTitle": "Semi-Trailers — Built and Supplied to Order",
+    "cardSubtitle": "Seven customizable types for freight, materials, containers and vehicle transport.",
+    "description": "SCOR designs and supplies customizable semi-trailers. Dimensions, payload, axle count and suspension are configured for each project and the axle-weight regulations in the destination country.",
+    "allTypes": "Seven semi-trailer types",
+    "use": "Typical use",
+    "specifications": "Typical specifications (configurable)",
+    "features": "Features and equipment offered",
+    "viewCategory": "View semi-trailer types",
+    "requestQuote": "Request a quote and technical specifications",
+    "back": "All semi-trailers",
+    "commonOptionsTitle": "Common customization options",
+    "commonOptions": [
+      "Axles: BPW / FUWA or another make as specified.",
+      "Suspension: mechanical or air; optional lift axle.",
+      "Brakes: WABCO valve; ABS / EBS available as options.",
+      "Tyres: 12R22.5 or 315/80R22.5.",
+      "Kingpin: JOST or equivalent, 2 in or 3.5 in; 28 t landing legs.",
+      "Paint finish and customer logo to order."
+    ],
+    "axleWeightTitle": "Axle-weight note",
+    "axleWeightNote": "Final specifications and dimensions are determined according to the customer's request and the axle-weight laws in the destination country.",
+    "photoNote": "The same temporary photo is used for all seven types until type-specific photos are supplied.",
+    "photoAlt": "Shared illustrative semi-trailer photo",
+    "contact": "Contact",
+    "metaDescription": "SCOR semi-trailers built and supplied to order. Explore seven customizable types, specifications, equipment options and axle-weight considerations."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Flatbed Semi-Trailer (Flatbed)",
+      "use": "Open-deck transport for general cargo and loads that need side or overhead loading access.",
+      "specs": [
+        "Length: 12.5 m or 13.6 m; width: 2.5 m; payload: 30–60 t.",
+        "Q345B / T700 steel structure with a chequered-plate floor.",
+        "3 or 4 BPW / FUWA axles; leaf-spring or air suspension."
+      ],
+      "features": [
+        "8–12 twist locks.",
+        "Side lashing points and a tool box.",
+        "Open deck with no side walls."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Lowbed / Lowboy Semi-Trailer (Lowbed / Lowboy)",
+      "use": "Transport of heavy or tall equipment and loads for which a low loading deck is useful.",
+      "specs": [
+        "Payload: 40–120 t or more, depending on axle configuration.",
+        "Length: 13–18 m; deck height: 850–1,250 mm.",
+        "HG60 / T700 steel; 2–6 fixed axles or hydraulically steered axles."
+      ],
+      "features": [
+        "Rear loading ramps.",
+        "RGN configuration available as an option.",
+        "Gooseneck and widening / extension beams available as options."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Tipper / Dump Semi-Trailer (Tipper / Dump)",
+      "use": "Bulk-material transport with hydraulic tipping discharge.",
+      "specs": [
+        "Body volume: 25–60 m³; payload: 40–80 t.",
+        "U-shaped or rectangular body in HARDOX 450 / T700 / Q345 steel.",
+        "Front-mounted, multi-stage lifting cylinder: HYVA or equivalent."
+      ],
+      "features": [
+        "Automatic tailgate and locking system.",
+        "Protection for the rear lighting."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Skeletal Container Chassis Semi-Trailer (Skeletal Chassis)",
+      "use": "Transport of 20-, 40- or 45-foot containers.",
+      "specs": [
+        "For 20 / 40 / 45 ft containers, with an extendable option.",
+        "Payload: 30–50 t; tare weight: 5–6.5 t.",
+        "2 or 3 axles."
+      ],
+      "features": [
+        "4–12 ISO container locks.",
+        "Open skeletal frame and heavy-duty rear bumper."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Fence-Side / High-Side Semi-Trailer (Fence Side Wall)",
+      "use": "Freight transport where high or removable side retention is required.",
+      "specs": [
+        "Length: 12.5–13.6 m; side height: 600–2,200 mm; payload: 30–60 t.",
+        "3 or 4 BPW / FUWA axles."
+      ],
+      "features": [
+        "Sides and doors can be opened or removed.",
+        "Removable roof bows for a tarpaulin."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Box / Refrigerated Semi-Trailer (Box / Refrigerated)",
+      "use": "Enclosed freight transport, with a refrigerated configuration for temperature-controlled cargo.",
+      "specs": [
+        "Length: 12.5 m or 13.6 m; width: 2.55–2.60 m.",
+        "PU insulation, 80–100 mm thick.",
+        "Optional Thermo King or Carrier refrigeration, from +25 to −25 °C.",
+        "3 axles with air suspension."
+      ],
+      "features": [
+        "T-channel floor and four-sided thermal seals.",
+        "LED lighting."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Car Carrier Semi-Trailer (Car Carrier)",
+      "use": "Two-deck vehicle transport, with capacity selected for vehicle size.",
+      "specs": [
+        "Two decks for 6 / 8 / 10 / 12 cars, depending on vehicle size.",
+        "Length: 14–22 m, subject to operating regulations.",
+        "2 or 3 axles."
+      ],
+      "features": [
+        "Hydraulic upper deck and perforated platforms.",
+        "Wheel straps and a front winch."
+      ]
+    }
+  ]
+}

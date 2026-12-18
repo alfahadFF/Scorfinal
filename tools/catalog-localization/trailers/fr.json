@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Semi-remorques",
+    "heroTitle": "Semi-remorques – fabrication et fourniture sur commande",
+    "cardSubtitle": "Sept types configurables pour le transport de marchandises, matériaux, conteneurs et véhicules.",
+    "description": "SCOR conçoit et fournit des semi-remorques personnalisables. Les dimensions, la charge utile, le nombre d’essieux et la suspension sont définis selon le projet et la réglementation sur les charges par essieu du pays de destination.",
+    "allTypes": "Sept types de semi-remorques",
+    "use": "Utilisation courante",
+    "specifications": "Caractéristiques indicatives et configurables",
+    "features": "Équipements et caractéristiques proposés",
+    "viewCategory": "Voir les types de semi-remorques",
+    "requestQuote": "Demander un devis et les spécifications techniques",
+    "back": "Toutes les semi-remorques",
+    "commonOptionsTitle": "Options de personnalisation communes",
+    "commonOptions": [
+      "Essieux : BPW / FUWA ou autre marque selon la demande.",
+      "Suspension : mécanique ou pneumatique ; essieu relevable en option.",
+      "Freinage : valve WABCO ; ABS / EBS en option.",
+      "Pneus : 12R22.5 ou 315/80R22.5.",
+      "Pivot d’attelage (kingpin) JOST ou équivalent, 2 ou 3,5 pouces ; béquilles de 28 t.",
+      "Peinture et logos du client sur demande."
+    ],
+    "axleWeightTitle": "Note sur les charges par essieu",
+    "axleWeightNote": "Les spécifications et dimensions finales sont définies selon la demande du client et la réglementation sur les charges par essieu dans le pays de destination.",
+    "photoNote": "La même photo temporaire est utilisée pour les sept types en attendant des photos propres à chaque type.",
+    "photoAlt": "Photo illustrative commune d’une semi-remorque",
+    "contact": "Contact",
+    "metaDescription": "Semi-remorques SCOR fabriquées et fournies sur commande. Découvrez sept types personnalisables, leurs caractéristiques, équipements et les règles de charge par essieu."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Semi-remorque plateau (Flatbed)",
+      "use": "Transport sur plateau ouvert pour les marchandises nécessitant un chargement latéral ou par le dessus.",
+      "specs": [
+        "Longueur : 12,5 m ou 13,6 m ; largeur : 2,5 m ; charge utile : 30–60 t.",
+        "Structure en acier Q345B / T700 avec plancher en tôle larmée.",
+        "3 ou 4 essieux BPW / FUWA ; suspension à lames ou pneumatique."
+      ],
+      "features": [
+        "8 à 12 verrous Twist Lock.",
+        "Points d’arrimage latéraux et coffre à outils.",
+        "Plateau ouvert sans ridelles."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Semi-remorque surbaissée (Lowbed / Lowboy)",
+      "use": "Transport d’équipements lourds ou hauts pour lesquels un plateau bas facilite le chargement.",
+      "specs": [
+        "Charge utile : 40–120 t ou plus selon la configuration des essieux.",
+        "Longueur : 13–18 m ; hauteur du plateau : 850–1 250 mm.",
+        "Acier HG60 / T700 ; 2 à 6 essieux fixes ou directeurs hydrauliques."
+      ],
+      "features": [
+        "Rampes de chargement arrière.",
+        "Configuration RGN en option.",
+        "Col de cygne et poutres d’élargissement / d’extension en option."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Semi-remorque benne (Tipper / Dump)",
+      "use": "Transport de matériaux en vrac avec déchargement par basculement hydraulique.",
+      "specs": [
+        "Volume de caisse : 25–60 m³ ; charge utile : 40–80 t.",
+        "Caisse en U ou rectangulaire en acier HARDOX 450 / T700 / Q345.",
+        "Vérin de levage avant à plusieurs étages : HYVA ou équivalent."
+      ],
+      "features": [
+        "Hayon arrière automatique et système de verrouillage.",
+        "Protection des feux arrière."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Châssis porte-conteneurs (Skeletal Chassis)",
+      "use": "Transport de conteneurs de 20, 40 ou 45 pieds.",
+      "specs": [
+        "Pour conteneurs de 20 / 40 / 45 pieds ; version extensible en option.",
+        "Charge utile : 30–50 t ; poids à vide : 5–6,5 t.",
+        "2 ou 3 essieux."
+      ],
+      "features": [
+        "4 à 12 verrous de conteneur ISO.",
+        "Châssis ouvert et pare-chocs arrière renforcé."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Semi-remorque à ridelles hautes (Fence Side Wall)",
+      "use": "Transport de marchandises nécessitant des côtés hauts ou amovibles.",
+      "specs": [
+        "Longueur : 12,5–13,6 m ; hauteur des ridelles : 600–2 200 mm ; charge utile : 30–60 t.",
+        "3 ou 4 essieux BPW / FUWA."
+      ],
+      "features": [
+        "Ridelles et portes ouvrantes ou amovibles.",
+        "Arceaux de toit amovibles pour bâche."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Semi-remorque fourgon / frigorifique (Box / Refrigerated)",
+      "use": "Transport de marchandises en caisse fermée, avec configuration frigorifique pour les cargaisons à température contrôlée.",
+      "specs": [
+        "Longueur : 12,5 m ou 13,6 m ; largeur : 2,55–2,60 m.",
+        "Isolation en PU de 80–100 mm d’épaisseur.",
+        "Groupe frigorifique Thermo King ou Carrier en option, de +25 à −25 °C.",
+        "3 essieux avec suspension pneumatique."
+      ],
+      "features": [
+        "Plancher à profil T-Channel et joints thermiques sur les quatre côtés.",
+        "Éclairage LED."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Semi-remorque porte-voitures (Car Carrier)",
+      "use": "Transport de véhicules sur deux niveaux, avec une capacité choisie selon leur taille.",
+      "specs": [
+        "Deux niveaux pour 6 / 8 / 10 / 12 voitures selon leur taille.",
+        "Longueur : 14–22 m, sous réserve des règles d’exploitation.",
+        "2 ou 3 essieux."
+      ],
+      "features": [
+        "Plateau supérieur hydraulique et plateformes perforées.",
+        "Sangles de roues et treuil avant."
+      ]
+    }
+  ]
+}
