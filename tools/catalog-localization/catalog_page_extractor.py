@@ -1,8 +1,10 @@
-"""Build catalog entries from the localized skid-steer product detail pages.
+"""Extract localized product-page specifications for the standalone catalogs.
 
-Uses only the Python standard library. Product imagery is reused from the
-existing Arabic catalog's embedded galleries so generated catalog files remain
-self-contained and use the same source images in every locale.
+Uses only the Python standard library. Skid-steer entries are built from each
+locale's product pages; truck-pump spec groups can also be synced from a locale's
+product pages. Product imagery is reused from the existing Arabic catalog's
+embedded galleries so generated catalog files remain self-contained and use
+the same source images in every locale.
 """
 from html.parser import HTMLParser
 import json
@@ -21,6 +23,21 @@ MODELS = (
     ("sy50", "SCOR SY 50"),
     ("sy65-crawler", "SCOR SY 65 Crawler"),
     ("sy65-wheel", "SCOR SY 65 Wheel"),
+)
+TRUCK_PUMP_MODELS = (
+    ("de17pm", "SCOR DE17PM"),
+    ("de20pm", "SCOR DE20PM"),
+    ("de25pm", "SCOR DE25PM"),
+    ("de30pm", "SCOR DE30PM"),
+    ("de36-5pm", "SCOR DE36-5PM"),
+    ("de38pm", "SCOR DE38PM"),
+    ("de48pm", "SCOR DE48PM"),
+    ("de52pm", "SCOR DE52PM"),
+    ("de56pm", "SCOR DE56PM"),
+    ("de58pm", "SCOR DE58PM"),
+    ("de62pm", "SCOR DE62PM"),
+    ("de70pm", "SCOR DE70PM"),
+    ("de80pm", "SCOR DE80PM"),
 )
 CATEGORY_LABELS = {
     "en": "Skid Steer Loaders",
@@ -209,6 +226,25 @@ class _SpecPageParser(HTMLParser):
             elif self.row["key"]:
                 self.group["rows"].append([self.row["key"], self.row.get("value", "")])
             self.row = None
+
+
+def build_truck_pump_spec_groups(language):
+    """Return truck-pump spec groups keyed by model, read from localized pages."""
+    if language not in CATEGORY_LABELS:
+        raise ValueError(f"Unsupported catalog language: {language}")
+    groups_by_model = {}
+    for page_slug, display in TRUCK_PUMP_MODELS:
+        path = ROOT / language / "products" / "truck-mounted-concrete-pumps" / f"{page_slug}.html"
+        parser = _SpecPageParser()
+        parser.feed(path.read_text(encoding="utf-8"))
+        groups = [
+            [group["title"], [list(row) for row in group["rows"]]]
+            for group in parser.groups
+        ]
+        if not groups or not any(rows for _, rows in groups):
+            raise ValueError(f"No specification groups were parsed from {path}")
+        groups_by_model[display] = groups
+    return groups_by_model
 
 
 def build_skid_category(language, galleries=None):
