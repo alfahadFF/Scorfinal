@@ -1,0 +1,490 @@
+Equipment Type	Type d’équipement	Tipo de equipo	Tipo de equipamento	Toerustingtipe
+Equipment type	Type d’équipement	Tipo de equipo	Tipo de equipamento	Toerustingtipe
+Operating weight	Poids en ordre de marche	Peso operativo	Peso operacional	Bedryfsgewig
+Bucket capacity	Capacité du godet	Capacidad del cucharón	Capacidade da caçamba	Graafbakkapasiteit
+Engine power	Puissance du moteur	Potencia del motor	Potência do motor	Enjinkrag
+Engine speed	Régime moteur	Régimen del motor	Rotação do motor	Enjinsnelheid
+Travel speed	Vitesse de déplacement	Velocidad de desplazamiento	Velocidade de deslocamento	Ryspoed
+Gradeability	Aptitude en pente	Capacidad de ascenso	Capacidade de rampa	Klimvermoë
+Drive method	Mode d’entraînement	Método de tracción	Método de acionamento	Aandrywingsmetode
+Length	Longueur	Longitud	Comprimento	Lengte
+Width	Largeur	Ancho	Largura	Breedte
+Height	Hauteur	Altura	Altura	Hoogte
+Wheelbase (mm)	Empattement (mm)	Distancia entre ejes (mm)	Entre-eixos (mm)	Wielbasis (mm)
+Wheelbase	Empattement	Distancia entre ejes	Entre-eixos	Wielbasis
+Front track width	Largeur de voie avant	Ancho de vía delantero	Largura da bitola dianteira	Voorste spoorwydte
+Rear track width	Largeur de voie arrière	Ancho de vía trasero	Largura da bitola traseira	Agterste spoorwydte
+Ground clearance	Garde au sol	Despeje al suelo	Vão livre do solo	Grondvryhoogte
+Hydraulic pressure	Pression hydraulique	Presión hidráulica	Pressão hidráulica	Hidrouliese druk
+Swing speed	Vitesse de rotation	Velocidad de giro	Velocidade de giro	Swaaispoed
+Digging force	Force d’excavation	Fuerza de excavación	Força de escavação	Graafkrag
+Max. digging height	Hauteur de fouille max.	Altura máxima de excavación	Altura máxima de escavação	Maks. graafhoogte
+Max. dumping height	Hauteur de déversement max.	Altura máxima de descarga	Altura máxima de descarga	Maks. storthoogte
+Max. digging depth	Profondeur de fouille max.	Profundidad máxima de excavación	Profundidade máxima de escavação	Maks. graafdiepte
+Max. digging reach	Portée de fouille max.	Alcance máximo de excavación	Alcance máximo de escavação	Maks. graafbereik
+Max. digging reach on ground	Portée de fouille max. au sol	Alcance máximo de excavación a nivel del suelo	Alcance máximo de escavação no solo	Maks. graafbereik op grondvlak
+Blade lift height	Hauteur de levage de la lame	Altura de elevación de la hoja	Altura de elevação da lâmina	Lemopheffinghoogte
+Blade lowering depth	Profondeur d’abaissement de la lame	Profundidad de descenso de la hoja	Profundidade de abaixamento da lâmina	Lemverlagingsdiepte
+Cab dimensions	Dimensions de la cabine	Dimensiones de la cabina	Dimensões da cabine	Kajuitafmetings
+Platform height above ground	Hauteur de la plateforme au-dessus du sol	Altura de la plataforma sobre el suelo	Altura da plataforma em relação ao solo	Platformhoogte bo grond
+Platform swing radius	Rayon de rotation de la plateforme	Radio de giro de la plataforma	Raio de giro da plataforma	Platform se swaairadius
+Bucket digging force	Force d’arrachement du godet	Fuerza de excavación del cucharón	Força de escavação da caçamba	Graafbakkafbreekkrag
+Vertical digging depth	Profondeur de fouille verticale	Profundidad de excavación vertical	Profundidade de escavação vertical	Vertikale graafdiepte
+Min. turning radius	Rayon de braquage min.	Radio de giro mín.	Raio de giro mín.	Min. draairadius
+Arm length	Longueur du bras	Longitud del brazo	Comprimento do braço	Armlengte
+Boom length	Longueur de la flèche	Longitud de la pluma	Comprimento da lança	Boomlengte
+Tail swing radius	Rayon de rotation arrière	Radio de giro trasero	Raio de giro traseiro	Agterste swaairadius
+Counterweight clearance	Dégagement du contrepoids	Despeje del contrapeso	Vão livre do contrapeso	Teengewigvryhoogte
+Platform width	Largeur de la plateforme	Ancho de la plataforma	Largura da plataforma	Platformwydte
+Blade width	Largeur de la lame	Ancho de la hoja	Largura da lâmina	Lemwydte
+Engine hood height	Hauteur du capot moteur	Altura del capó del motor	Altura do capô do motor	Enjinkaphoogte
+Traction force	Force de traction	Fuerza de tracción	Força de tração	Trekkrag
+Ground pressure	Pression au sol	Presión sobre el suelo	Pressão sobre o solo	Grondruk
+Front turning radius	Rayon de braquage avant	Radio de giro delantero	Raio de giro dianteiro	Voorste draairadius
+Tire Size	Dimensions des pneus	Tamaño de neumáticos	Tamanho dos pneus	Bandgrootte
+Tire size	Dimensions des pneus	Tamaño de neumáticos	Tamanho dos pneus	Bandgrootte
+Track width	Largeur de voie	Ancho de vía	Largura da bitola	Spoorwydte
+Bucket width	Largeur du godet	Ancho del cucharón	Largura da caçamba	Graafbakwydte
+Engine model	Modèle de moteur	Modelo del motor	Modelo do motor	Enjinmodel
+Power	Puissance	Potencia	Potência	Krag
+Tires	Pneus	Neumáticos	Pneus	Bande
+Max. digging radius	Rayon de fouille max.	Radio máximo de excavación	Raio máximo de escavação	Maks. graafradius
+Overall width	Largeur hors tout	Ancho total	Largura total	Algehele breedte
+Overall height	Hauteur hors tout	Altura total	Altura total	Algehele hoogte
+Overall length	Longueur hors tout	Longitud total	Comprimento total	Algehele lengte
+Dump height	Hauteur de déversement	Altura de descarga	Altura de descarga	Storthoogte
+Tail radius	Rayon arrière	Radio trasero	Raio traseiro	Agterradius
+System pressure	Pression du système	Presión del sistema	Pressão do sistema	Stelseldruk
+Arm digging force	Force d’excavation du bras	Fuerza de excavación del brazo	Força de escavação do braço	Armgraafkrag
+Bucket breakout force	Force d’arrachement du godet	Fuerza de arranque del cucharón	Força de desagregação da caçamba	Graafbakkafbreekkrag
+Outrigger clearance	Dégagement des stabilisateurs	Despeje de los estabilizadores	Vão livre dos estabilizadores	Stutvryhoogte
+Productivity	Productivité	Productividad	Produtividade	Produktiwiteit
+Pumping pressure	Pression de pompage	Presión de bombeo	Pressão de bombeamento	Pompdruk
+Weight	Poids	Peso	Peso	Gewig
+Type	Type	Tipo	Tipo	Tipe
+Design	Conception	Diseño	Projeto	Ontwerp
+Operating System	Système de fonctionnement	Sistema de operación	Sistema de operação	Bedryfstelsel
+Usage	Utilisation	Uso	Uso	Gebruik
+Mixer Type	Type de malaxeur	Tipo de mezcladora	Tipo de betoneira	Mengertipe
+Mixer Capacity	Capacité du malaxeur	Capacidad de la mezcladora	Capacidade da betoneira	Mengerkapasiteit
+Max Mixing Volume	Volume de malaxage max.	Volumen máximo de mezcla	Volume máximo de mistura	Maks. mengvolume
+Mixing System	Système de malaxage	Sistema de mezcla	Sistema de mistura	Mengstelsel
+Engine Type	Type de moteur	Tipo de motor	Tipo de motor	Enjintipe
+Engine Model	Modèle du moteur	Modelo del motor	Modelo do motor	Enjinmodel
+Engine Power	Puissance du moteur	Potencia del motor	Potência do motor	Enjinkrag
+Engine Cooling	Refroidissement du moteur	Refrigeración del motor	Arrefecimento do motor	Enjinverkoeling
+Start / Control System	Système de démarrage / commande	Sistema de arranque / control	Sistema de partida / controle	Aansit- / beheerstelsel
+Total Weight	Poids total	Peso total	Peso total	Totale gewig
+Max Pressure	Pression max.	Presión máxima	Pressão máxima	Maks. druk
+Vertical Delivery (Fine Agg.)	Refoulement vertical (granulats fins)	Impulsión vertical (agregado fino)	Bombeamento vertical (agregado miúdo)	Vertikale lewering (fyn aggregaat)
+Horizontal Delivery (Fine Agg.)	Refoulement horizontal (granulats fins)	Impulsión horizontal (agregado fino)	Bombeamento horizontal (agregado miúdo)	Horisontale lewering (fyn aggregaat)
+Vertical Delivery (Coarse Agg.)	Refoulement vertical (granulats grossiers)	Impulsión vertical (agregado grueso)	Bombeamento vertical (agregado graúdo)	Vertikale lewering (growwe aggregaat)
+Horizontal Delivery (Coarse Agg.)	Refoulement horizontal (granulats grossiers)	Impulsión horizontal (agregado grueso)	Bombeamento horizontal (agregado graúdo)	Horisontale lewering (growwe aggregaat)
+Max Aggregate Size	Granulométrie max. des agrégats	Tamaño máximo del agregado	Tamanho máximo do agregado	Maks. aggregaatgrootte
+Cooling System	Système de refroidissement	Sistema de refrigeración	Sistema de arrefecimento	Verkoelingstelsel
+Oil Cylinder	Vérin hydraulique	Cilindro hidráulico	Cilindro hidráulico	Hidrouliese silinder
+Material Cylinder	Cylindre de matériau	Cilindro de material	Cilindro de material	Materiaalsilinder
+Valve Type	Type de valve	Tipo de válvula	Tipo de válvula	Kleptipe
+Inner Pipe Diameter	Diamètre intérieur du tuyau	Diámetro interior de la tubería	Diâmetro interno do tubo	Pypbinnedeursnee
+Main pump	Pompe principale	Bomba principal	Bomba principal	Hoofpomp
+Gear pump	Pompe à engrenages	Bomba de engranajes	Bomba de engrenagens	Rateltandpomp
+Plunger pump	Pompe à pistons	Bomba de pistones	Bomba de pistões	Plunjerpomp
+Schneider/Delixi electric control system	Système de commande électrique Schneider/Delixi	Sistema de control eléctrico Schneider/Delixi	Sistema de controle elétrico Schneider/Delixi	Schneider/Delixi elektriese beheerstelsel
+Theoretical Output	Débit théorique	Caudal teórico	Vazão teórica	Teoretiese uitset
+Power as Stated in the Catalog	Puissance indiquée dans le catalogue	Potencia indicada en el catálogo	Potência indicada no catálogo	Krag soos in die katalogus aangedui
+Suitable for	Adapté à	Adecuado para	Adequado para	Geskik vir
+Diesel Engine Model	Modèle de moteur diesel	Modelo del motor diésel	Modelo do motor a diesel	Dieselenjinmodel
+Start / Control System (Previous Data)	Système de démarrage / commande (données précédentes)	Sistema de arranque / control (datos anteriores)	Sistema de partida / controle (dados anteriores)	Aansit- / beheerstelsel (vorige data)
+Dimensions	Dimensions	Dimensiones	Dimensões	Afmetings
+Vertical Pumping (Fine Aggregate)	Pompage vertical (granulats fins)	Bombeo vertical (agregado fino)	Bombeamento vertical (agregado miúdo)	Vertikale pompwerk (fyn aggregaat)
+Horizontal Pumping (Fine Aggregate)	Pompage horizontal (granulats fins)	Bombeo horizontal (agregado fino)	Bombeamento horizontal (agregado miúdo)	Horisontale pompwerk (fyn aggregaat)
+Vertical Pumping (Coarse Aggregate)	Pompage vertical (granulats grossiers)	Bombeo vertical (agregado grueso)	Bombeamento vertical (agregado graúdo)	Vertikale pompwerk (growwe aggregaat)
+Horizontal Pumping (Coarse Aggregate)	Pompage horizontal (granulats grossiers)	Bombeo horizontal (agregado grueso)	Bombeamento horizontal (agregado graúdo)	Horisontale pompwerk (growwe aggregaat)
+Maximum Aggregate Size	Taille maximale des granulats	Tamaño máximo del agregado	Tamanho máximo do agregado	Maksimum aggregaatgrootte
+Output	Débit	Caudal	Vazão	Uitset
+Pumping Pressure	Pression de pompage	Presión de bombeo	Pressão de bombeamento	Pompdruk
+Horizontal Pumping Range	Portée de pompage horizontale	Alcance de bombeo horizontal	Alcance de bombeamento horizontal	Horisontale pompreikafstand
+Vertical Pumping Range	Portée de pompage verticale	Alcance de bombeo vertical	Alcance de bombeamento vertical	Vertikale pompreikafstand
+Engine Description	Description du moteur	Descripción del motor	Descrição do motor	Enjinbeskrywing
+Engine Power (hp)	Puissance moteur (hp)	Potencia del motor (hp)	Potência do motor (hp)	Enjinkrag (hp)
+Concrete output / capacity	Débit / capacité de béton	Producción / capacidad de concreto	Produção / capacidade de concreto	Betonuitset / -kapasiteit
+Dimensions (L×W×H mm)	Dimensions (L × l × H, mm)	Dimensiones (L × A × H, mm)	Dimensões (C × L × A, mm)	Afmetings (L × B × H, mm)
+Total machine weight	Poids total de la machine	Peso total de la máquina	Peso total da máquina	Totale masjiengewig
+Engine / power	Moteur / puissance	Motor / potencia	Motor / potência	Enjin / krag
+Drive type	Type d’entraînement	Tipo de tracción	Tipo de acionamento	Aandrywingtipe
+Gearbox	Boîte de vitesses	Caja de cambios	Caixa de câmbio	Ratkas
+Reducer	Réducteur	Reductor	Redutor	Verminderaar
+Hydraulic motor	Moteur hydraulique	Motor hidráulico	Motor hidráulico	Hidrouliese motor
+Max. speed	Vitesse max.	Velocidad máxima	Velocidade máxima	Maks. spoed
+Max. Climbing Capacity	Capacité de franchissement max.	Capacidad máxima de ascenso	Capacidade máxima de rampa	Maks. klimvermoë
+Min Turning Radius	Rayon de braquage min.	Radio de giro mín.	Raio de giro mín.	Min. draairadius
+Min. ground clearance	Garde au sol min.	Despeje mínimo al suelo	Vão livre mínimo do solo	Min. grondvryhoogte
+Mixing drum capacity	Capacité du tambour malaxeur	Capacidad del tambor mezclador	Capacidade do tambor misturador	Mengerdromkapasiteit
+Drum rotation speed	Vitesse de rotation du tambour	Velocidad de rotación del tambor	Velocidade de rotação do tambor	Dromrotasiespoed
+Fuel tank capacity	Capacité du réservoir de carburant	Capacidad del tanque de combustible	Capacidade do tanque de combustível	Brandstoftenkapasiteit
+Water tank capacity	Capacité du réservoir d’eau	Capacidad del tanque de agua	Capacidade do tanque de água	Watertenkapasiteit
+Fuel consumption	Consommation de carburant	Consumo de combustible	Consumo de combustível	Brandstofverbruik
+Model	Modèle	Modelo	Modelo	Model
+Concrete output per batch	Production de béton par gâchée	Producción de concreto por tanda	Produção de concreto por ciclo	Betonuitset per mengsel
+Drum capacity	Capacité du tambour	Capacidad del tambor	Capacidade do tambor	Dromkapasiteit
+Drum rotation	Rotation du tambour	Rotación del tambor	Rotação do tambor	Dromrotasie
+Drum speed	Vitesse du tambour	Velocidad del tambor	Velocidade do tambor	Dromspoed
+Total weight	Poids total	Peso total	Peso total	Totale gewig
+Water tank	Réservoir d’eau	Tanque de agua	Tanque de água	Watertenk
+Fuel tank	Réservoir de carburant	Tanque de combustible	Tanque de combustível	Brandstoftenk
+Overall dimensions (L×W×H)	Dimensions hors tout (L × l × H)	Dimensiones totales (L × A × H)	Dimensões gerais (C × L × A)	Algehele afmetings (L × B × H)
+Rated power	Puissance nominale	Potencia nominal	Potência nominal	Gegradeerde krag
+Mixer hydraulic motor	Moteur hydraulique du malaxeur	Motor hidráulico de la mezcladora	Motor hidráulico da betoneira	Mengerhidrouliese motor
+Weighing system	Système de pesage	Sistema de pesaje	Sistema de pesagem	Weegstelsel
+Drum system	Système de tambour	Sistema del tambor	Sistema do tambor	Dromstelsel
+Driving	Conduite	Conducción	Condução	Ry
+Cab air conditioning	Climatisation de la cabine	Aire acondicionado de la cabina	Ar-condicionado da cabine	Kajuitlugversorging
+Cleaning	Nettoyage	Limpieza	Limpeza	Skoonmaak
+Power source	Source d’alimentation	Fuente de energía	Fonte de alimentação	Kragbron
+Boom	Flèche	Pluma	Lança	Boomarm
+Frame / steering	Châssis / direction	Bastidor / dirección	Chassi / direção	Raamwerk / stuur
+Lifting cylinders	Vérins de levage	Cilindros de elevación	Cilindros de elevação	Hysilinders
+Steering column	Colonne de direction	Columna de dirección	Coluna de direção	Stuurkolom
+Control	Commande	Control	Controle	Beheer
+Standard bucket	Godet standard	Cucharón estándar	Caçamba padrão	Standaardbak
+Optional attachments	Accessoires en option	Implementos opcionales	Acessórios opcionais	Opsionele aanhegsels
+Material handling	Manutention des matériaux	Manipulación de materiales	Manuseio de materiais	Materiaalhantering
+Winter / cleaning	Hiver / nettoyage	Invierno / limpieza	Inverno / limpeza	Winter / skoonmaak
+Emissions	Émissions	Emisiones	Emissões	Uitlaatgasse
+Noise	Bruit	Ruido	Ruído	Geraas
+Rated load	Charge nominale	Capacidad nominal	Capacidade nominal	Gegradeerde vrag
+Bucket type	Type de godet	Tipo de cucharón	Tipo de caçamba	Baktipe
+Max. dump height	Hauteur de déversement max.	Altura máxima de descarga	Altura máxima de descarga	Maks. storthoogte
+Lift height	Hauteur de levage	Altura de elevación	Altura de elevação	Hyshoogte
+Drive	Entraînement	Tracción	Acionamento	Aandrywing
+Body colors (as shown)	Couleurs de la carrosserie (illustrées)	Colores de la carrocería (según se muestra)	Cores da carroceria (conforme mostrado)	Bakwerk-kleure (soos getoon)
+Transmission	Transmission	Transmisión	Transmissão	Transmissie
+Torque converter	Convertisseur de couple	Convertidor de par	Conversor de torque	Wringkragomsetter
+Service brake	Frein de service	Freno de servicio	Freio de serviço	Diensrem
+Parking brake	Frein de stationnement	Freno de estacionamiento	Freio de estacionamento	Parkeerrem
+Axle type	Type d’essieu	Tipo de eje	Tipo de eixo	Astipe
+Max. torque	Couple max.	Par máximo	Torque máximo	Maks. wringkrag
+Speeds	Vitesses	Velocidades	Velocidades	Spoed
+Arm thickness	Épaisseur du bras	Espesor del brazo	Espessura do braço	Arm dikte
+Emission standards	Normes d’émissions	Normas de emisiones	Normas de emissão	Emissiestandaarde
+Steering mode	Mode de direction	Modo de dirección	Modo de direção	Stuurmodus
+Total cycle time	Durée totale du cycle	Tiempo total del ciclo	Tempo total do ciclo	Totale siklustyd
+Steering angle	Angle de braquage	Ángulo de dirección	Ângulo de direção	Stuurhoek
+Dump angle	Angle de déversement	Ángulo de descarga	Ângulo de descarga	Storthoek
+Dump reach	Portée de déversement	Alcance de descarga	Alcance de descarga	Stortreikafstand
+Main reducer	Réducteur principal	Reductor principal	Redutor principal	Hoofverminderaar
+Bucket inner dimensions	Dimensions intérieures du godet	Dimensiones interiores del cucharón	Dimensões internas da caçamba	Bakbinne-afmetings
+Max. lifting force	Force de levage max.	Fuerza máxima de elevación	Força máxima de elevação	Maks. hyskrag
+Max. gradeability	Aptitude en pente max.	Capacidad máxima de ascenso	Capacidade máxima de rampa	Maks. klimvermoë
+Rear tire pressure	Pression des pneus arrière	Presión de los neumáticos traseros	Pressão dos pneus traseiros	Agterbanddruk
+Reduction mode	Mode de réduction	Modo de reducción	Modo de redução	Verminderingsmodus
+Min. operating speed	Vitesse de fonctionnement min.	Velocidad mínima de operación	Velocidade mínima de operação	Min. bedryfspoed
+Max. breakout force	Force d’arrachement max.	Fuerza máxima de arranque	Força máxima de desagregação	Maks. afbreekkrag
+Max. traction force	Force de traction max.	Fuerza máxima de tracción	Força máxima de tração	Maks. trekkrag
+Front tire pressure	Pression des pneus avant	Presión de los neumáticos delanteros	Pressão dos pneus dianteiros	Voorbanddruk
+Working pressure	Pression de service	Presión de trabajo	Pressão de trabalho	Werkdruk
+Lowering time (no load)	Temps d’abaissement (à vide)	Tiempo de descenso (sin carga)	Tempo de abaixamento (sem carga)	Laat sak-tyd (ongelaai)
+Boom lifting time	Temps de levage de la flèche	Tiempo de elevación de la pluma	Tempo de elevação da lança	Boomhystyd
+Unloading time (no load)	Temps de déchargement (à vide)	Tiempo de descarga (sin carga)	Tempo de descarga (sem carga)	Aflaaityd (ongelaai)
+Name	Nom	Nombre	Nome	Naam
+Speed	Vitesse	Velocidad	Velocidade	Spoed
+Engine brand	Marque du moteur	Marca del motor	Marca do motor	Enjinhandelsmerk
+Frame	Châssis	Bastidor	Chassi	Raamwerk
+Turning radius (outer)	Rayon de braquage (extérieur)	Radio de giro (exterior)	Raio de giro (externo)	Draairadius (buitekant)
+Max. travel speed	Vitesse de déplacement max.	Velocidad máxima de desplazamiento	Velocidade máxima de deslocamento	Maks. ryspoed
+Max. dump reach	Portée de déversement max.	Alcance máximo de descarga	Alcance máximo de descarga	Maks. stortreikafstand
+System working pressure	Pression de service du système	Presión de trabajo del sistema	Pressão de trabalho do sistema	Stelselwerkdruk
+Wheel track	Voie des roues	Vía de las ruedas	Bitola das rodas	Wielspoor
+Max. height (bucket raised)	Hauteur max. (godet levé)	Altura máxima (cucharón elevado)	Altura máxima (caçamba elevada)	Maks. hoogte (bak gelig)
+Cylinders — bore × stroke	Vérins — alésage × course	Cilindros — diámetro × carrera	Cilindros — diâmetro × curso	Silinders — boordeursnee × slag
+Gears	Vitesses	Marchas	Marchas	Rateltande
+Front unit	Équipement avant	Unidad delantera	Unidade dianteira	Voorste eenheid
+Cab	Cabine	Cabina	Cabine	Kajuit
+Rear unit	Équipement arrière	Unidad trasera	Unidade traseira	Agterste eenheid
+Height to top of cab	Hauteur au sommet de la cabine	Altura hasta la parte superior de la cabina	Altura até o topo da cabine	Hoogte tot kajuit se bokant
+Height (backhoe in transport position)	Hauteur (pelle rétro en position de transport)	Altura (retroexcavadora en posición de transporte)	Altura (retroescavadeira na posição de transporte)	Hoogte (graaflaaier in vervoerposisie)
+Rear overhang	Porte-à-faux arrière	Voladizo trasero	Balanço traseiro	Agteroorhang
+Departure angle	Angle de fuite	Ángulo de salida	Ângulo de saída	Vertrekhoek
+Loader bucket capacity	Capacité du godet de chargeuse	Capacidad del cucharón de la cargadora	Capacidade da caçamba da carregadeira	Laaierbakkapasiteit
+Digging bucket capacity	Capacité du godet d’excavation	Capacidad del cucharón de excavación	Capacidade da caçamba de escavação	Graafbakkapasiteit
+Stick digging force	Force d’excavation du balancier	Fuerza de excavación del brazo	Força de escavação do braço	Stickgraafkrag
+Lifting force	Force de levage	Fuerza de elevación	Força de elevação	Hyskrag
+Boom swing angle	Angle de rotation de la flèche	Ángulo de giro de la pluma	Ângulo de giro da lança	Boomswaaihoek
+Rear attachment (as shown)	Accessoire arrière (illustré)	Implemento trasero (según se muestra)	Acessório traseiro (conforme mostrado)	Agteraanhegsel (soos getoon)
+Stabilizers	Stabilisateurs	Estabilizadores	Estabilizadores	Stutte
+Tyre pressure (front/rear)	Pression des pneus (avant/arrière)	Presión de neumáticos (delanteros/traseros)	Pressão dos pneus (dianteiros/traseiros)	Banddruk (voor/agter)
+Dozer blade — max. lift	Levage max. de la lame de bulldozer	Elevación máxima de la hoja topadora	Elevação máxima da lâmina de trator	Maks. oplig van stootskraperlem
+Dozer blade — max. cut	Profondeur de coupe max. de la lame	Profundidad máxima de corte de la hoja	Profundidade máxima de corte da lâmina	Maks. snydiepte van stootskraperlem
+Undercarriage width	Largeur du train de roulement	Ancho del tren de rodaje	Largura do material rodante	Onderstelwydte
+Track shoe width	Largeur des patins de chenille	Ancho de las zapatas de oruga	Largura das sapatas da esteira	Kruipskoenwydte
+Track length on ground	Longueur de chenille au sol	Longitud de oruga sobre el suelo	Comprimento da esteira no solo	Kruiplengte op grond
+Max. bucket digging force	Force d’excavation max. du godet	Fuerza máxima de excavación del cucharón	Força máxima de escavação da caçamba	Maks. graafbakkafbreekkrag
+Max. arm digging force	Force d’excavation max. du bras	Fuerza máxima de excavación del brazo	Força máxima de escavação do braço	Maks. armgraafkrag
+Max. vertical digging depth	Profondeur de fouille verticale max.	Profundidad máxima de excavación vertical	Profundidade máxima de escavação vertical	Maks. vertikale graafdiepte
+Axle base	Empattement des essieux	Distancia entre ejes	Distância entre eixos	Asbasis
+Track gauge	Voie	Ancho de vía	Bitola	Spoorwydte
+Min. swing radius	Rayon de rotation min.	Radio mínimo de giro	Raio mínimo de giro	Min. swaairadius
+Overall Dimensions (L×W×H)	Dimensions hors tout (L × l × H)	Dimensiones totales (L × A × H)	Dimensões gerais (C × L × A)	Algehele afmetings (L × B × H)
+Travel Speed	Vitesse de déplacement	Velocidad de desplazamiento	Velocidade de deslocamento	Ryspoed
+Swing Angle	Angle de rotation	Ángulo de giro	Ângulo de giro	Swaaihoek
+Platform Clearance	Dégagement de la plateforme	Despeje de la plataforma	Vão livre da plataforma	Platformvryhoogte
+Hydraulic Oil Tank	Réservoir d’huile hydraulique	Tanque de aceite hidráulico	Tanque de óleo hidráulico	Hidrouliese olietenk
+Diesel Tank	Réservoir de diesel	Tanque de diésel	Tanque de diesel	Dieseltenk
+Max Digging Depth	Profondeur de fouille max.	Profundidad máxima de excavación	Profundidade máxima de escavação	Maks. graafdiepte
+Max Digging Height	Hauteur de fouille max.	Altura máxima de excavación	Altura máxima de escavação	Maks. graafhoogte
+Max Dumping Height	Hauteur de déversement max.	Altura máxima de descarga	Altura máxima de descarga	Maks. storthoogte
+Max Digging Radius	Rayon de fouille max.	Radio máximo de excavación	Raio máximo de escavação	Maks. graafradius
+Blade Lift Height	Hauteur de levage de la lame	Altura de elevación de la hoja	Altura de elevação da lâmina	Lemopheffinghoogte
+Blade Lowering Depth	Profondeur d’abaissement de la lame	Profundidad de descenso de la hoja	Profundidade de abaixamento da lâmina	Lemverlagingsdiepte
+Drive axle (mm)	Essieu moteur (mm)	Eje motriz (mm)	Eixo motriz (mm)	Dryfas (mm)
+Tyre	Pneu	Neumático	Pneu	Band
+Signal	Signal	Señal	Sinal	Sein
+Battery	Batterie	Batería	Bateria	Battery
+Controller	Contrôleur	Controlador	Controlador	Beheerder
+Fork length	Longueur des fourches	Longitud de las horquillas	Comprimento dos garfos	Vurklengte
+Max. load	Charge max.	Carga máxima	Carga máxima	Maks. vrag
+Working time	Durée de fonctionnement	Tiempo de trabajo	Tempo de trabalho	Werkingstyd
+Body material	Matériau de la carrosserie	Material de la carrocería	Material da carroceria	Bakwerkmateriaal
+Charging time	Temps de charge	Tiempo de carga	Tempo de carregamento	Laaityd
+Travel motor	Moteur de déplacement	Motor de desplazamiento	Motor de deslocamento	Ry-enjin
+Gradeability angle	Angle de franchissement	Ángulo de ascenso	Ângulo de rampa	Klimhoek
+Turning radius	Rayon de braquage	Radio de giro	Raio de giro	Draairadius
+Vehicle weight	Poids du véhicule	Peso del vehículo	Peso do veículo	Voertuiggewig
+Steering method	Méthode de direction	Método de dirección	Método de direção	Stuurmetode
+Length (with forks)	Longueur (fourches incluses)	Longitud (con horquillas)	Comprimento (com garfos)	Lengte (met vurke)
+Lift cylinder	Vérin de levage	Cilindro de elevación	Cilindro de elevação	Hysilinder
+Length (without forks)	Longueur (sans fourches)	Longitud (sin horquillas)	Comprimento (sem garfos)	Lengte (sonder vurke)
+Frame material	Matériau du châssis	Material del bastidor	Material do chassi	Raamwerkmateriaal
+Hydraulic lift motor	Moteur hydraulique de levage	Motor hidráulico de elevación	Motor hidráulico de elevação	Hidrouliese hysmotor
+Voltage	Tension	Voltaje	Tensão	Spanning
+Steering axle	Essieu directeur	Eje de dirección	Eixo direcional	Stuur-as
+Standard lift height	Hauteur de levage standard	Altura de elevación estándar	Altura de elevação padrão	Standaardhyshoogte
+Optional lift height	Hauteur de levage en option	Altura de elevación opcional	Altura de elevação opcional	Opsionele hyshoogte
+Mast tilt forward	Inclinaison avant du mât	Inclinación del mástil hacia delante	Inclinação do mastro para a frente	Mast vorentoe kantel
+Mast tilt backward	Inclinaison arrière du mât	Inclinación del mástil hacia atrás	Inclinação do mastro para trás	Mast agtertoe kantel
+Ascent speed, loaded	Vitesse de montée en charge	Velocidad de ascenso con carga	Velocidade de subida com carga	Klimspoed, gelaai
+Ascent speed, unloaded	Vitesse de montée à vide	Velocidad de ascenso sin carga	Velocidade de subida sem carga	Klimspoed, ongelaai
+Front wheel track	Voie avant	Vía delantera	Bitola dianteira	Voorwielspoor
+Rear wheel track	Voie arrière	Vía trasera	Bitola traseira	Agterwielspoor
+Operating voltage	Tension de fonctionnement	Voltaje de operación	Tensão de operação	Bedryfspanning
+Standard battery	Batterie standard	Batería estándar	Bateria padrão	Standaardbattery
+Battery rating	Caractéristiques de la batterie	Especificación de la batería	Especificação da bateria	Batterygradering
+Battery maintenance	Entretien de la batterie	Mantenimiento de la batería	Manutenção da bateria	Batteryinstandhouding
+Drive motor	Moteur d’entraînement	Motor de tracción	Motor de acionamento	Aandryfmotor
+Lift motor	Moteur de levage	Motor de elevación	Motor de elevação	Hysmotor
+Lift mast	Mât de levage	Mástil de elevación	Mastro de elevação	Hysmas
+Front axle	Essieu avant	Eje delantero	Eixo dianteiro	Vooras
+Rear axle	Essieu arrière	Eje trasero	Eixo traseiro	Agteras
+Tyre type	Type de pneu	Tipo de neumático	Tipo de pneu	Bandtipe
+Front tyre size	Dimension du pneu avant	Tamaño del neumático delantero	Tamanho do pneu dianteiro	Voorbandgrootte
+Rear tyre size	Dimension du pneu arrière	Tamaño del neumático trasero	Tamanho do pneu traseiro	Agterbandgrootte
+Braking system	Système de freinage	Sistema de frenos	Sistema de freios	Remstelsel
+Before ordering	Avant la commande	Antes de realizar el pedido	Antes de fazer o pedido	Voor bestelling
+Mast tilt forward / backward	Inclinaison avant / arrière du mât	Inclinación del mástil hacia delante / atrás	Inclinação do mastro para a frente / para trás	Mast vorentoe / agtertoe kantel
+Speed, loaded	Vitesse en charge	Velocidad con carga	Velocidade com carga	Spoed, gelaai
+Speed, unloaded	Vitesse à vide	Velocidad sin carga	Velocidade sem carga	Spoed, ongelaai
+Capacity of each battery	Capacité de chaque batterie	Capacidad de cada batería	Capacidade de cada bateria	Kapasiteit van elke battery
+Climbing / speed, loaded	Capacité d’ascension / vitesse en charge	Capacidad de ascenso / velocidad con carga	Capacidade de rampa / velocidade com carga	Klimvermoë / spoed, gelaai
+Climbing / speed, unloaded	Capacité d’ascension / vitesse à vide	Capacidad de ascenso / velocidad sin carga	Capacidade de rampa / velocidade sem carga	Klimvermoë / spoed, ongelaai
+Front wheel tread	Voie avant	Ancho de vía delantero	Bitola dianteira	Voorwielspoorwydte
+Rear wheel tread	Voie arrière	Ancho de vía trasero	Bitola traseira	Agterwielspoorwydte
+Total service weight	Poids en service total	Peso operativo total	Peso operacional total	Totale bedryfsgewig
+Counterweight	Contrepoids	Contrapeso	Contrapeso	Teengewig
+Climbing, loaded	Capacité d’ascension en charge	Capacidad de ascenso con carga	Capacidade de rampa com carga	Klimvermoë, gelaai
+Climbing, unloaded	Capacité d’ascension à vide	Capacidad de ascenso sin carga	Capacidade de rampa sem carga	Klimvermoë, ongelaai
+Service weight	Poids en service	Peso operativo	Peso operacional	Bedryfsgewig
+Power type	Type d’énergie	Tipo de energía	Tipo de energia	Kragtipe
+Load center distance	Distance du centre de charge	Distancia al centro de carga	Distância do centro de carga	Afstand tot laskern
+Maximum lifting height	Hauteur de levage maximale	Altura máxima de elevación	Altura máxima de elevação	Maksimumhyshoogte
+Maximum fork lift height	Hauteur maximale de levage des fourches	Altura máxima de elevación de las horquillas	Altura máxima de elevação dos garfos	Maksimum vurk-hyshoogte
+Full mast height (vertical)	Hauteur totale du mât (verticale)	Altura total del mástil (vertical)	Altura total do mastro (vertical)	Volle masthoogte (vertikaal)
+Fork size	Dimensions des fourches	Tamaño de las horquillas	Tamanho dos garfos	Vurkgrootte
+Max driving speed (full/empty)	Vitesse de déplacement max. (à pleine charge / à vide)	Velocidad máxima de desplazamiento (cargado / vacío)	Velocidade máxima de deslocamento (carregado / vazio)	Maks. ryspoed (vol / leeg)
+Outside turning radius	Rayon de braquage extérieur	Radio de giro exterior	Raio de giro externo	Buite-draairadius
+Tyre type (front/rear)	Type de pneus (avant/arrière)	Tipo de neumáticos (delanteros/traseros)	Tipo de pneus (dianteiros/traseiros)	Bandtipe (voor/agter)
+Front wheel tyre	Pneu de roue avant	Neumático de la rueda delantera	Pneu da roda dianteira	Voorwielband
+Rear wheel tyre	Pneu de roue arrière	Neumático de la rueda trasera	Pneu da roda traseira	Agterwielband
+Engine model (foreign trade)	Modèle de moteur (exportation)	Modelo del motor (comercio exterior)	Modelo do motor (exportação)	Enjinmodel (buitelandse handel)
+Engine model (domestic)	Modèle de moteur (marché intérieur)	Modelo del motor (mercado nacional)	Modelo do motor (mercado interno)	Enjinmodel (plaaslike mark)
+Engine power (domestic)	Puissance moteur (marché intérieur)	Potencia del motor (mercado nacional)	Potência do motor (mercado interno)	Enjinkrag (plaaslike mark)
+Max climbing capacity (full/empty)	Capacité max. en pente (à pleine charge / à vide)	Capacidad máxima de ascenso (cargado / vacío)	Capacidade máxima de rampa (carregado / vazio)	Maks. klimvermoë (vol / leeg)
+Number of wheels × Drive wheels	Nombre de roues × roues motrices	Número de ruedas × ruedas motrices	Número de rodas × rodas motrizes	Aantal wiele × aangedrewe wiele
+Free lift height	Hauteur de levée libre	Altura de elevación libre	Altura de elevação livre	Vryhyshoogte
+Engine torque / rotational speed	Couple moteur / régime	Par del motor / velocidad de giro	Torque do motor / rotação	Enjinwringkrag / rotasiespoed
+Description	Description	Descripción	Descrição	Beskrywing
+Compatibility	Compatibilité	Compatibilidad	Compatibilidade	Versoenbaarheid
+Available models	Modèles disponibles	Modelos disponibles	Modelos disponíveis	Beskikbare modelle
+Trench width	Largeur de tranchée	Ancho de zanja	Largura da vala	Slootwydte
+Trench depth	Profondeur de tranchée	Profundidad de zanja	Profundidade da vala	Slootdiepte
+Required oil flow	Débit d’huile requis	Caudal de aceite requerido	Vazão de óleo necessária	Vereiste olievloei
+Machine type	Type de machine	Tipo de máquina	Tipo de máquina	Masjientipe
+Spraying capacity	Capacité de projection	Capacidad de proyección	Capacidade de projeção	Spuitkapasiteit
+Maximum vertical height	Hauteur verticale maximale	Altura vertical máxima	Altura vertical máxima	Maksimum vertikale hoogte
+Maximum horizontal distance	Distance horizontale maximale	Distancia horizontal máxima	Distância horizontal máxima	Maksimum horisontale afstand
+Motor power	Puissance du moteur	Potencia del motor	Potência do motor	Motoruitset
+Electrical phase	Phase électrique	Fase eléctrica	Fase elétrica	Elektriese fase
+Hose	Flexible	Manguera	Mangueira	Slang
+Air hose	Flexible à air	Manguera de aire	Mangueira de ar	Lugslang
+Spray gun	Pistolet de projection	Pistola de proyección	Pistola de projeção	Spuitpistool
+Spray nozzles	Buses de projection	Boquillas de pulverización	Bicos de pulverização	Spuitpunte
+Packaging	Emballage	Embalaje	Embalagem	Verpakking
+Hose inner diameter	Diamètre intérieur du flexible	Diámetro interior de la manguera	Diâmetro interno da mangueira	Slangbinnedeursnee
+Diesel engine brand	Marque du moteur diesel	Marca del motor diésel	Marca do motor a diesel	Dieselenjinhandelsmerk
+Air compressor	Compresseur d’air	Compresor de aire	Compressor de ar	Lugkompressor
+Spraying speed	Vitesse de projection	Velocidad de proyección	Velocidade de projeção	Spuitspoed
+Factory model code	Code modèle usine	Código de modelo de fábrica	Código do modelo de fábrica	Fabrieksmodelkode
+Chassis type	Type de châssis	Tipo de chasis	Tipo de chassi	Ondersteltipe
+Engine power (specification table)	Puissance moteur (tableau de spécifications)	Potencia del motor (tabla de especificaciones)	Potência do motor (tabela de especificações)	Enjinkrag (spesifikasietabel)
+Engine speed (specification table)	Régime moteur (tableau de spécifications)	Régimen del motor (tabla de especificaciones)	Rotação do motor (tabela de especificações)	Enjinsnelheid (spesifikasietabel)
+Vertical reach (listed)	Portée verticale (indiquée)	Alcance vertical (indicado)	Alcance vertical (indicado)	Vertikale reikafstand (gelys)
+Horizontal placing range	Portée horizontale de distribution	Alcance horizontal de colocación	Alcance horizontal de distribuição	Horisontale plasingsbereik
+Placing depth	Profondeur de distribution	Profundidad de colocación	Profundidade de distribuição	Plasingsdiepte
+Boom sections (product description)	Sections de flèche (description du produit)	Secciones de pluma (descripción del producto)	Seções da lança (descrição do produto)	Boomseksies (produkbeskrywing)
+Boom arms (specification table)	Bras de flèche (tableau de spécifications)	Brazos de la pluma (tabla de especificaciones)	Braços da lança (tabela de especificações)	Boomarms (spesifikasietabel)
+Boom opening	Déploiement de la flèche	Apertura de la pluma	Abertura da lança	Boomopening
+Front/rear outrigger spans	Écartement des stabilisateurs avant/arrière	Separación de estabilizadores delanteros/traseros	Abertura dos estabilizadores dianteiros/traseiros	Voor-/agterstutspanwydtes
+End hose length	Longueur du flexible terminal	Longitud de la manguera final	Comprimento da mangueira final	Lengte van einds slang
+Concrete delivery pipe diameter	Diamètre de la conduite de refoulement du béton	Diámetro de la tubería de bombeo de concreto	Diâmetro do tubo de bombeamento de concreto	Betonafleweringspypdeursnee
+Theoretical volume (as listed)	Volume théorique (indiqué)	Volumen teórico (indicado)	Volume teórico (indicado)	Teoretiese volume (gelys)
+Pumping rate (high/low speed, as listed)	Débit de pompage (vitesse rapide/lente, indiqué)	Caudal de bombeo (velocidad alta/baja, indicado)	Vazão de bombeamento (velocidade alta/baixa, indicada)	Pomptempo (hoë/lae spoed, soos gelys)
+Concrete outlet pressure (high/low, as listed)	Pression de sortie du béton (haute/basse, indiquée)	Presión de salida del concreto (alta/baja, indicada)	Pressão de saída do concreto (alta/baixa, indicada)	Betonuitlaatdruk (hoog/laag, gelys)
+Receiving hopper capacity	Capacité de la trémie de réception	Capacidad de la tolva receptora	Capacidade da tremonha de recepção	Ontvangsthopperkapasiteit
+Hydraulic system pressure	Pression du système hydraulique	Presión del sistema hidráulico	Pressão do sistema hidráulico	Hidrouliese stelseldruk
+Hydraulic oil tank capacity	Capacité du réservoir d’huile hydraulique	Capacidad del tanque de aceite hidráulico	Capacidade do tanque de óleo hidráulico	Hidrouliese olietenkapasiteit
+Vehicle dimensions (L × W × H)	Dimensions du véhicule (L × l × H)	Dimensiones del vehículo (L × A × H)	Dimensões do veículo (C × L × A)	Voertuigafmetings (L × B × H)
+Chassis options	Options de châssis	Opciones de chasis	Opções de chassi	Onderstelopsies
+Maximum driving speed	Vitesse maximale de déplacement	Velocidad máxima de desplazamiento	Velocidade máxima de deslocamento	Maksimum ryspoed
+Maximum vertical reach	Portée verticale maximale	Alcance vertical máximo	Alcance vertical máximo	Maksimum vertikale reikafstand
+Horizontal placing radius	Rayon horizontal de distribution	Radio horizontal de colocación	Raio horizontal de distribuição	Horisontale plasingsradius
+Number of boom sections	Nombre de sections de flèche	Número de secciones de la pluma	Número de seções da lança	Aantal boomseksies
+Boom opening height	Hauteur de déploiement de la flèche	Altura de apertura de la pluma	Altura de abertura da lança	Boomopeningshoogte
+Outrigger span (front/rear)	Écartement des stabilisateurs (avant/arrière)	Separación de estabilizadores (delanteros/traseros)	Abertura dos estabilizadores (dianteiros/traseiros)	Stutspanwydte (voor/agter)
+Maximum pumping capacity	Capacité maximale de pompage	Capacidad máxima de bombeo	Capacidade máxima de bombeamento	Maksimum pompkapasiteit
+Maximum theoretical delivery volume	Débit théorique maximal	Volumen teórico máximo de bombeo	Volume teórico máximo de bombeamento	Maksimum teoretiese afleweringsvolume
+Concrete distribution valve type	Type de valve de distribution du béton	Tipo de válvula de distribución del concreto	Tipo de válvula de distribuição do concreto	Tipe betonverspreidingsklep
+Concrete outlet pressure (high/low)	Pression de sortie du béton (haute/basse)	Presión de salida del concreto (alta/baja)	Pressão de saída do concreto (alta/baixa)	Betonuitlaatdruk (hoog/laag)
+Hopper capacity	Capacité de la trémie	Capacidad de la tolva	Capacidade da tremonha	Hopperkapasiteit
+Maximum loading height	Hauteur maximale de chargement	Altura máxima de carga	Altura máxima de carregamento	Maksimum laaihoogte
+Maximum aggregate size	Taille maximale des granulats	Tamaño máximo del agregado	Tamanho máximo do agregado	Maksimum aggregaatgrootte
+Lubrication method	Méthode de lubrification	Método de lubricación	Método de lubrificação	Smeermetode
+Hydraulic system type	Type de système hydraulique	Tipo de sistema hidráulico	Tipo de sistema hidráulico	Hidrouliese stelseltipe
+Hydraulic system working pressure	Pression de service du système hydraulique	Presión de trabajo del sistema hidráulico	Pressão de trabalho do sistema hidráulico	Hidrouliese stelselwerkdruk
+Main hydraulic oil pump model	Modèle de la pompe à huile hydraulique principale	Modelo de la bomba principal de aceite hidráulico	Modelo da bomba principal de óleo hidráulico	Model van hoofhidrouliese oliepomp
+Hydraulic oil cooling method	Méthode de refroidissement de l’huile hydraulique	Método de refrigeración del aceite hidráulico	Método de arrefecimento do óleo hidráulico	Verkoelingsmetode vir hidrouliese olie
+Control module	Module de commande	Módulo de control	Módulo de controle	Beheermodule
+Wireless remote-control brand	Marque de la télécommande sans fil	Marca del control remoto inalámbrico	Marca do controle remoto sem fio	Handelsmerk van draadlose afstandbeheer
+Gross vehicle weight	Poids total en charge du véhicule	Peso bruto del vehículo	Peso bruto do veículo	Bruto voertuiggewig
+Upper-body dimensions (approx.)	Dimensions de la superstructure (env.)	Dimensiones de la superestructura (aprox.)	Dimensões da superestrutura (aprox.)	Afmetings van boonste struktuur (ongeveer)
+Upper-body weight (including bracket)	Poids de la superstructure (support inclus)	Peso de la superestructura (incluido el soporte)	Peso da superestrutura (incluindo o suporte)	Gewig van boonste struktuur (insluitend hakie)
+Emission standard	Norme d’émissions	Norma de emisiones	Norma de emissão	Emissiestandaard
+Boom section lengths (sections 1–4)	Longueurs des sections de flèche (sections 1–4)	Longitud de las secciones de pluma (secciones 1–4)	Comprimento das seções da lança (seções 1–4)	Lengtes van boomseksies (seksies 1–4)
+Boom rotation angles	Angles de rotation de la flèche	Ángulos de giro de la pluma	Ângulos de giro da lança	Boomrotasiehoeke
+Boom control mode	Mode de commande de la flèche	Modo de control de la pluma	Modo de controle da lança	Boombeheermodus
+Boom folding type	Type de repliage de la flèche	Tipo de plegado de la pluma	Tipo de dobragem da lança	Boomvoutipe
+Turret rotation angle	Angle de rotation de la tourelle	Ángulo de giro de la torreta	Ângulo de giro da torre	Toringrotasiehoek
+Longitudinal distance between front and rear outriggers	Distance longitudinale entre les stabilisateurs avant et arrière	Distancia longitudinal entre estabilizadores delanteros y traseros	Distância longitudinal entre os estabilizadores dianteiros e traseiros	Lengteafstand tussen voor- en agterstutte
+Outrigger opening mode	Mode de déploiement des stabilisateurs	Modo de apertura de los estabilizadores	Modo de abertura dos estabilizadores	Stutopeningsmodus
+Maximum concrete outlet pressure	Pression maximale de sortie du béton	Presión máxima de salida del concreto	Pressão máxima de saída do concreto	Maksimum betonuitlaatdruk
+Distribution valve reversals	Inversions de la valve de distribution	Inversiones de la válvula de distribución	Inversões da válvula de distribuição	Omkeerbewegings van die verspreidingsklep
+Main hydraulic oil pump displacement	Cylindrée de la pompe à huile hydraulique principale	Cilindrada de la bomba principal de aceite hidráulico	Cilindrada da bomba principal de óleo hidráulico	Verplasing van hoofhidrouliese oliepomp
+High/low pressure switching valve	Valve de commutation haute/basse pression	Válvula de cambio de alta/baja presión	Válvula de comutação de alta/baixa pressão	Hoë-/laagdru-omskakelklep
+Outrigger support configuration	Configuration des supports de stabilisateurs	Configuración de apoyo de los estabilizadores	Configuração de apoio dos estabilizadores	Stutsteunkonfigurasie
+Truck model	Modèle de camion	Modelo del camión	Modelo do caminhão	Vragmotormodel
+Maximum speed	Vitesse maximale	Velocidad máxima	Velocidade máxima	Maksimum spoed
+Vertical reach	Portée verticale	Alcance vertical	Alcance vertical	Vertikale reikafstand
+Horizontal reach	Portée horizontale	Alcance horizontal	Alcance horizontal	Horisontale reikafstand
+Boom-section articulation angles	Angles d’articulation des sections de flèche	Ángulos de articulación de las secciones de pluma	Ângulos de articulação das seções da lança	Artikulasiehoeke van boomseksies
+Front outrigger span	Écartement des stabilisateurs avant	Separación de estabilizadores delanteros	Abertura dos estabilizadores dianteiros	Voorste stutspanwydte
+Rear outrigger span	Écartement des stabilisateurs arrière	Separación de estabilizadores traseros	Abertura dos estabilizadores traseiros	Agterste stutspanwydte
+Longitudinal distance between outriggers	Distance longitudinale entre les stabilisateurs	Distancia longitudinal entre estabilizadores	Distância longitudinal entre os estabilizadores	Lengteafstand tussen stutte
+Outrigger deployment system	Système de déploiement des stabilisateurs	Sistema de despliegue de estabilizadores	Sistema de abertura dos estabilizadores	Stutontplooiingstelsel
+Minimum boom deployment height	Hauteur minimale de déploiement de la flèche	Altura mínima de despliegue de la pluma	Altura mínima de abertura da lança	Minimum boomontplooiingshoogte
+Boom operating system	Système de fonctionnement de la flèche	Sistema de operación de la pluma	Sistema de operação da lança	Boombedryfstelsel
+Theoretical pumping output	Débit théorique de pompage	Caudal teórico de bombeo	Vazão teórica de bombeamento	Teoretiese pompuitset
+Concrete pumping pressure	Pression de pompage du béton	Presión de bombeo del concreto	Pressão de bombeamento do concreto	Betonpompdruk
+Concrete distribution valve	Valve de distribution du béton	Válvula de distribución del concreto	Válvula de distribuição do concreto	Betonverspreidingsklep
+Hydraulic pumping cylinder size	Dimensions du vérin de pompage hydraulique	Tamaño del cilindro hidráulico de bombeo	Dimensão do cilindro hidráulico de bombeamento	Grootte van hidrouliese pompsilinder
+Concrete delivery cylinder diameter	Diamètre du cylindre de refoulement du béton	Diámetro del cilindro de bombeo de concreto	Diâmetro do cilindro de bombeamento do concreto	Deursnee van betonafleweringsilinder
+Pumping cylinder stroke length	Course du cylindre de pompage	Carrera del cilindro de bombeo	Curso do cilindro de bombeamento	Slaglengte van pompsilinder
+Stroke count	Nombre de courses	Número de carreras	Número de cursos	Slagtelling
+Feed hopper capacity	Capacité de la trémie d’alimentation	Capacidad de la tolva de alimentación	Capacidade da tremonha de alimentação	Voerhopperkapasiteit
+Pumpable concrete slump	Affaissement du béton pompable	Revenimiento del concreto bombeable	Abatimento do concreto bombeável	Insinking van pompbare beton
+Central lubrication	Lubrification centralisée	Lubricación centralizada	Lubrificação centralizada	Gesentraliseerde smering
+Lubrication filtration	Filtration du circuit de lubrification	Filtración de lubricación	Filtragem da lubrificação	Smeervloeistoffiltrasie
+Mixer type	Type de malaxeur	Tipo de mezcladora	Tipo de misturador	Mengertipe
+Nominal mixing capacity	Capacité nominale de malaxage	Capacidad nominal de mezcla	Capacidade nominal de mistura	Nominale mengkapasiteit
+Mixer drive	Entraînement du malaxeur	Accionamiento de la mezcladora	Acionamento do misturador	Mengeraandrywing
+Discharge system	Système de déchargement	Sistema de descarga	Sistema de descarga	Aflaaistelsel
+Hydraulic circuit type	Type de circuit hydraulique	Tipo de circuito hidráulico	Tipo de circuito hidráulico	Hidrouliese stroombaan-tipe
+Hydraulic operating pressure	Pression de fonctionnement hydraulique	Presión hidráulica de operación	Pressão hidráulica de operação	Hidrouliese bedryfsdruk
+Pump displacement	Cylindrée de la pompe	Cilindrada de la bomba	Cilindrada da bomba	Pompverplasing
+Hydraulic oil-tank capacity	Capacité du réservoir d’huile hydraulique	Capacidad del tanque de aceite hidráulico	Capacidade do tanque de óleo hidráulico	Hidrouliese olietenkapasiteit
+Oil pump	Pompe à huile	Bomba de aceite	Bomba de óleo	Oliepomp
+Hydraulic valves	Valves hydrauliques	Válvulas hidráulicas	Válvulas hidráulicas	Hidrouliese kleppe
+Oil cooling system	Système de refroidissement de l’huile	Sistema de refrigeración del aceite	Sistema de arrefecimento do óleo	Olieverkoelingstelsel
+Seals	Joints	Sellos	Vedações	Seëls
+Pipe fittings	Raccords de tuyauterie	Conexiones de tubería	Conexões de tubulação	Pyptoebehore
+Hydraulic hoses	Flexibles hydrauliques	Mangueras hidráulicas	Mangueiras hidráulicas	Hidrouliese slange
+Control unit	Unité de commande	Unidad de control	Unidade de controle	Beheereenheid
+Electrical components	Composants électriques	Componentes eléctricos	Componentes elétricos	Elektriese komponente
+Electrical relays	Relais électriques	Relés eléctricos	Relés elétricos	Elektriese relais
+Control panel	Panneau de commande	Panel de control	Painel de controle	Beheerpaneel
+Remote control	Télécommande	Control remoto	Controle remoto	Afstandbeheer
+Alarm system	Système d’alarme	Sistema de alarma	Sistema de alarme	Alarmstelsel
+Operation-error protection	Protection contre les erreurs de fonctionnement	Protección contra errores de operación	Proteção contra erros de operação	Beskerming teen bedryfsfoute
+Engine power adjustment	Réglage de la puissance moteur	Ajuste de potencia del motor	Ajuste da potência do motor	Verstelling van enjinuitset
+Water pump	Pompe à eau	Bomba de agua	Bomba de água	Waterpomp
+Required engine power	Puissance moteur requise	Potencia del motor requerida	Potência do motor necessária	Vereiste enjinkrag
+Suitable wheelbase	Empattement adapté	Distancia entre ejes adecuada	Entre-eixos adequado	Geskikte wielbasis
+Boom articulation angles	Angles d’articulation de la flèche	Ángulos de articulación de la pluma	Ângulos de articulação da lança	Boomartikulasiehoeke
+Boom control method	Méthode de commande de la flèche	Método de control de la pluma	Método de controle da lança	Boombeheermetode
+Outrigger deployment pattern	Schéma de déploiement des stabilisateurs	Patrón de despliegue de los estabilizadores	Padrão de abertura dos estabilizadores	Stutontplooiingspatroon
+Concrete pipe diameter	Diamètre de la conduite à béton	Diámetro de la tubería de concreto	Diâmetro do tubo de concreto	Betonpypdeursnee
+Power supply	Alimentation électrique	Alimentación eléctrica	Alimentação elétrica	Kragtoevoer
+Wireless controller brand	Marque de la commande sans fil	Marca del control inalámbrico	Marca do controle sem fio	Handelsmerk van draadlose beheerder
+System operating pressure	Pression de fonctionnement du système	Presión de operación del sistema	Pressão de operação do sistema	Stelselbedryfsdruk
+Main hydraulic pump brand	Marque de la pompe hydraulique principale	Marca de la bomba hidráulica principal	Marca da bomba hidráulica principal	Handelsmerk van hoofhidrouliese pomp
+Main hydraulic pump model	Modèle de la pompe hydraulique principale	Modelo de la bomba hidráulica principal	Modelo da bomba hidráulica principal	Model van hoofhidrouliese pomp
+Main pump displacement	Cylindrée de la pompe principale	Cilindrada de la bomba principal	Cilindrada da bomba principal	Hoofpompverplasing
+Suction and return filter brand	Marque du filtre d’aspiration et de retour	Marca del filtro de succión y retorno	Marca do filtro de sucção e retorno	Handelsmerk van suig- en terugvoersfilter
+Boom directional valve brand	Marque de la valve directionnelle de flèche	Marca de la válvula direccional de la pluma	Marca da válvula direcional da lança	Handelsmerk van boomrigtingklep
+Boom counterbalance valve brand	Marque de la valve d’équilibrage de flèche	Marca de la válvula de contrabalance de la pluma	Marca da válvula de contrabalanço da lança	Handelsmerk van boomteengewigklep
+Outrigger directional valve brand	Marque de la valve directionnelle des stabilisateurs	Marca de la válvula direccional de estabilizadores	Marca da válvula direcional dos estabilizadores	Handelsmerk van stutrigtingklep
+Cylinder seal brand	Marque des joints de vérin	Marca de los sellos de cilindro	Marca das vedações do cilindro	Handelsmerk van silinderseëls
+Oil cooling method	Méthode de refroidissement de l’huile	Método de refrigeración del aceite	Método de arrefecimento do óleo	Olieverkoelingsmetode
+Main hydraulic cylinder brand	Marque du vérin hydraulique principal	Marca del cilindro hidráulico principal	Marca do cilindro hidráulico principal	Handelsmerk van hoofhidrouliese silinder
+Transmission case brand	Marque de la boîte de transmission	Marca de la caja de transmisión	Marca da caixa de transmissão	Handelsmerk van transmissiekas
+Hose fitting brand	Marque des raccords de flexible	Marca de los conectores de manguera	Marca dos encaixes da mangueira	Handelsmerk van slangtoebehore
+Water tank configuration	Configuration du réservoir d’eau	Configuración del tanque de agua	Configuração do tanque de água	Watertenkopstelling
+Washing-water tank capacity	Capacité du réservoir d’eau de lavage	Capacidad del tanque de agua de lavado	Capacidade do tanque de água de lavagem	Waswatertenkapasiteit
+Upper-structure dimensions (L × W × H)	Dimensions de la superstructure (L × l × H)	Dimensiones de la superestructura (L × A × H)	Dimensões da superestrutura (C × L × A)	Afmetings van boonste struktuur (L × B × H)
+Approximate upper-structure weight	Poids approximatif de la superstructure	Peso aproximado de la superestructura	Peso aproximado da superestrutura	Benaderde gewig van boonste struktuur
+Upper-structure shipping containers	Conteneurs d’expédition de la superstructure	Contenedores de transporte de la superestructura	Contêineres de transporte da superestrutura	Verskepingshouers vir boonste struktuur
+Concrete piston manufacture	Fabrication du piston à béton	Fabricación del pistón de concreto	Fabricação do pistão de concreto	Vervaardiging van betonplunjer
+Pumping drive-cylinder size	Dimensions du vérin d’entraînement de pompage	Tamaño del cilindro de accionamiento de bombeo	Dimensão do cilindro de acionamento do bombeamento	Grootte van pompaandryfsilinder
+Maximum theoretical pumping rate	Débit théorique maximal de pompage	Caudal teórico máximo de bombeo	Vazão teórica máxima de bombeamento	Maksimum teoretiese pomptempo
+Concrete cylinder bore × stroke	Alésage × course du cylindre à béton	Diámetro × carrera del cilindro de concreto	Diâmetro × curso do cilindro de concreto	Boordeursnee × slag van betonsilinder
+Maximum theoretical stroke rate	Fréquence théorique maximale de course	Frecuencia teórica máxima de carreras	Frequência teórica máxima de cursos	Maksimum teoretiese slagtempo
+Pumpable-concrete slump	Affaissement du béton pompable	Revenimiento del concreto bombeable	Abatimento do concreto bombeável	Insinking van pompbare beton
+Concrete cylinder	Cylindre à béton	Cilindro de concreto	Cilindro de concreto	Betonsilinder
+Maximum feeding height	Hauteur maximale d’alimentation	Altura máxima de alimentación	Altura máxima de alimentação	Maksimum toevoerhoogte
+Slump of pumped concrete	Affaissement du béton pompé	Revenimiento del concreto bombeado	Abatimento do concreto bombeado	Insinking van gepompte beton
+High-low pressure changeover valve	Valve de commutation haute/basse pression	Válvula de cambio de alta/baja presión	Válvula de comutação de alta/baixa pressão	Hoë-/laagdru-omskakelklep
+Chassis brand	Marque du châssis	Marca del chasis	Marca do chassi	Onderstelhandelsmerk
+Overall vehicle dimensions (L × W × H)	Dimensions hors tout du véhicule (L × l × H)	Dimensiones totales del vehículo (L × A × H)	Dimensões gerais do veículo (C × L × A)	Algehele voertuigafmetings (L × B × H)
+Upper-structure weight	Poids de la superstructure	Peso de la superestructura	Peso da superestrutura	Gewig van boonste struktuur
+Concrete outlet pressure	Pression de sortie du béton	Presión de salida del concreto	Pressão de saída do concreto	Betonuitlaatdruk
+Pumping capacity	Capacité de pompage	Capacidad de bombeo	Capacidade de bombeamento	Pompkapasiteit
+Supplier configuration	Configuration du fournisseur	Configuración del proveedor	Configuração do fornecedor	Verskafferopstelling
+Chassis engine power	Puissance du moteur du châssis	Potencia del motor del chasis	Potência do motor do chassi	Onderstelenjinkrag
+Multi-way valve	Valve multivoies	Válvula multivía	Válvula multidirecional	Meerwegklep
+Multi-tandem valve for outriggers	Valve multitandem des stabilisateurs	Válvula multitándem de estabilizadores	Válvula multitandem dos estabilizadores	Multi-tandemklep vir stutte
+Oil return filter element	Élément filtrant de retour d’huile	Elemento del filtro de retorno de aceite	Elemento do filtro de retorno de óleo	Olieretourfilterelement
+Multi-tandem valve for boom	Valve multitandem de flèche	Válvula multitándem de la pluma	Válvula multitandem da lança	Multi-tandemklep vir boom
+Hydraulic hose	Flexible hydraulique	Manguera hidráulica	Mangueira hidráulica	Hidrouliese slang
+High/low-pressure exchanger	Échangeur haute/basse pression	Intercambiador de alta/baja presión	Trocador de alta/baixa pressão	Hoë-/laagdrukomsetter
+PTO box	Boîtier de prise de force	Caja de toma de fuerza	Caixa de tomada de força	Kragafneemkas
+Total length	Longueur totale	Longitud total	Comprimento total	Totale lengte
+Total width	Largeur totale	Ancho total	Largura total	Totale breedte
+Total height	Hauteur totale	Altura total	Altura total	Totale hoogte
+Distribution valve reversing times	Nombre d’inversions de la valve de distribution	Número de inversiones de la válvula de distribución	Número de inversões da válvula de distribuição	Omkeerfrekwensie van verspreidingsklep
