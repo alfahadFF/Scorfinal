@@ -1,6 +1,8 @@
 from pathlib import Path
 import re, json, html, sys, collections
 
+import catalog_page_extractor as catalog_pages
+
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'SCOR_Catalog_EN.html'
 LANGS = ('fr', 'es-419', 'pt-br', 'af')
@@ -241,6 +243,12 @@ def translate_catalog(lang,dry=False):
         cat['label']=translate_text(cat['label'],lang)
         cat['eyebrow']=translate_text(cat['eyebrow'],lang)
         for item in cat['items']: translate_item(item,lang)
+    # Build the established skid-steer category from each locale's own product
+    # pages so all technical labels/specifications stay correctly translated.
+    skid_category=catalog_pages.build_skid_category(lang)
+    skid_index=next((i for i,cat in enumerate(catalog) if cat.get('slug')=='skid-steer-loaders'),None)
+    if skid_index is None: raise ValueError('Missing skid-steer category in the English source catalog')
+    catalog[skid_index]=skid_category
     for ex in additions.values():
         if ex.get('label'): ex['label']=translate_text(ex['label'],lang)
         for item in ex.get('items',[]): translate_item(item,lang)
@@ -265,7 +273,8 @@ def translate_catalog(lang,dry=False):
     category_static={
         'wheel':'Wheel Excavators','pumps':'Trailer Concrete Pumps','truck-mounted-pumps':'Truck-Mounted Concrete Pumps',
         'mortar-spraying-machines':'Mortar Spraying Machines','mixers':'Self-Loading Mixers','wheel-loaders':'Wheel Loaders',
-        'backhoe-loaders':'Backhoe Loaders','crawler-excavators':'Crawler Excavators','electric-forklifts':'Electric Forklifts',
+        'backhoe-loaders':'Backhoe Loaders','skid-steer-loaders':'Skid Steer Loaders',
+        'crawler-excavators':'Crawler Excavators','electric-forklifts':'Electric Forklifts',
         'diesel-forklifts':'Diesel Forklifts','attachments':'Attachments',
     }
     for slug,label in category_static.items():

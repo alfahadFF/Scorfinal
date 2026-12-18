@@ -2,12 +2,14 @@
 """Structural and data-integrity checks for generated localized catalogs."""
 from collections import Counter
 from copy import deepcopy
+from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
 import sys
 
 import localize_catalog as loc
+import catalog_page_extractor as catalog_pages
 
 EXPECTED = {
     'wheel': 11,
@@ -15,6 +17,7 @@ EXPECTED = {
     'mixers': 17,
     'wheel-loaders': 6,
     'backhoe-loaders': 2,
+    'skid-steer-loaders': 8,
     'crawler-excavators': 11,
     'electric-forklifts': 9,
     'diesel-forklifts': 8,
@@ -108,7 +111,7 @@ def assert_numeric_values_preserved(source_catalog, source_additions, target_cat
 def assert_catalog_data(source_catalog, source_additions, target_catalog, target_additions, lang):
     counts = all_category_counts(target_catalog, target_additions)
     assert counts == EXPECTED, f'{lang}: category/item counts differ: {counts}'
-    assert len(counts) == 11 and sum(counts.values()) == 142, f'{lang}: expected 11 categories and 142 items'
+    assert len(counts) == 12 and sum(counts.values()) == 150, f'{lang}: expected 12 categories and 150 items'
     assert image_snapshot(source_catalog, source_additions) == image_snapshot(target_catalog, target_additions), (
         f'{lang}: hero/gallery image references changed'
     )
@@ -122,14 +125,134 @@ def assert_catalog_data(source_catalog, source_additions, target_catalog, target
     )
 
 
-def parse_html_constants(path):
+def parse_html_constants(path, names=('UI', 'CATALOG', 'CATALOG_ADDITIONS')):
     text = Path(path).read_text(encoding='utf-8')
     data = {}
-    for name in ('UI', 'CATALOG', 'CATALOG_ADDITIONS'):
+    for name in names:
         m = re.search(r'const\s+' + re.escape(name) + r'\s*=\s*', text)
         assert m, f'{path}: missing {name}'
         data[name], _ = json.JSONDecoder().raw_decode(text, m.end())
     return text, data
+
+
+class ControlParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.category_buttons = []
+        self.category_labels = {}
+        self.current_category = None
+        self.current_label_parts = []
+        self.has_select = False
+        self.has_language_switch = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = set((attrs.get('class') or '').split())
+        if tag == 'select':
+            self.has_select = True
+        if 'hreflang' in attrs or 'data-lang' in attrs or 'data-language' in attrs:
+            self.has_language_switch = True
+        if classes.intersection({'language-switch', 'lang-switch', 'locale-switch'}):
+            self.has_language_switch = True
+        if tag == 'button' and attrs.get('data-category'):
+            self.current_category = attrs['data-category']
+            self.current_label_parts = []
+            self.category_buttons.append(self.current_category)
+
+    def handle_data(self, data):
+        if self.current_category is not None:
+            self.current_label_parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'button' and self.current_category is not None:
+            self.category_labels[self.current_category] = ''.join(self.current_label_parts).strip()
+            self.current_category = None
+            self.current_label_parts = []
+
+
+def assert_catalog_controls(text, catalog, additions, path):
+    parser = ControlParser()
+    parser.feed(text)
+    slugs = {category.get('slug') for category in catalog}
+    slugs.update(additions)
+    assert set(parser.category_buttons) == slugs, (
+        f'{path}: category buttons do not match catalog categories: '
+        f'{parser.category_buttons} vs {sorted(slugs)}'
+    )
+    assert len(parser.category_buttons) == len(slugs), f'{path}: duplicate category button'
+    assert not parser.has_select and not parser.has_language_switch, (
+        f'{path}: catalog contains a language switch or selector'
+    )
+    return parser
+
+
+def assert_all_catalogs(source):
+    suffix = {
+        'en':'EN', 'ar':'AR', 'de':'DE', 'tr':'TR', 'fr':'FR',
+        'es-419':'ES-419', 'pt-br':'PT-BR', 'af':'AF',
+    }
+    html_lang = {
+        'en':'en', 'ar':'ar', 'de':'de', 'tr':'tr', 'fr':'fr',
+        'es-419':'es-419', 'pt-br':'pt-BR', 'af':'af',
+    }
+    expected_slugs = set(EXPECTED)
+    expected_ar = dict(EXPECTED)
+    expected_ar.update({
+        'mixers':11,
+        'wheel-loaders':8,
+        'backhoe-loaders':5,
+    })
+    expected_ar_total = 149
+    source_category = next(c for c in source['CATALOG'] if c.get('slug') == 'skid-steer-loaders')
+    assert source_category == catalog_pages.build_skid_category('en'), (
+        'English source skid-steer category differs from its localized product pages'
+    )
+
+    for language, file_suffix in suffix.items():
+        path = loc.ROOT / f'SCOR_Catalog_{file_suffix}.html'
+        text, data = parse_html_constants(path, names=('CATALOG', 'CATALOG_ADDITIONS'))
+        catalog, additions = data['CATALOG'], data['CATALOG_ADDITIONS']
+        counts = all_category_counts(catalog, additions)
+        assert set(counts) == expected_slugs, f'{path.name}: category set incomplete: {sorted(counts)}'
+        expected_counts = expected_ar if language == 'ar' else EXPECTED
+        assert counts == expected_counts, f'{path.name}: category/product counts differ: {counts}'
+        assert sum(counts.values()) == (expected_ar_total if language == 'ar' else 150), (
+            f'{path.name}: unexpected total product count'
+        )
+        assert f'<html dir="{"rtl" if language == "ar" else "ltr"}" lang="{html_lang[language]}">' in text[:500], (
+            f'{path.name}: incorrect language/direction metadata'
+        )
+        assert counts['skid-steer-loaders'] == 8 and counts['truck-mounted-pumps'] == 13, (
+            f'{path.name}: missing a skid-steer model or truck-mounted pump'
+        )
+        assert len(additions.get('attachments', {}).get('items', [])) == 1, (
+            f'{path.name}: expected one RS Series attachment addition'
+        )
+        controls = assert_catalog_controls(text, catalog, additions, path.name)
+
+        skid = next(c for c in catalog if c.get('slug') == 'skid-steer-loaders')
+        skid_button = controls.category_labels['skid-steer-loaders']
+        if language == 'ar':
+            assert skid_button == 'اللوادر الانزلاقية', f'{path.name}: Arabic category button not localized'
+        else:
+            assert skid_button == skid.get('label'), f'{path.name}: translated skid-steer button/heading mismatch'
+        expected_models = [display for _, display in catalog_pages.MODELS]
+        actual_models = [item.get('display') for item in skid.get('items', [])]
+        assert Counter(actual_models) == Counter(expected_models), (
+            f'{path.name}: skid-steer model list changed'
+        )
+        if language == 'ar':
+            assert skid.get('eyebrow') == skid.get('label'), (
+                f'{path.name}: skid-steer eyebrow is not localized'
+            )
+        else:
+            expected_skid = catalog_pages.build_skid_category(language)
+            assert skid == expected_skid, (
+                f'{path.name}: skid-steer specs differ from the localized product pages'
+            )
+            assert_numeric_values_preserved([source_category], {}, [skid], {})
+
+    print('PASS all 8 catalogs: 12 categories each; skid-steer (8), truck pumps (13), RS attachment; no language selector')
 
 
 def main():
@@ -157,9 +280,10 @@ def main():
             )
             assert out['UI']['no_results'] == target_ui['no_results'], f'{lang}: generated UI differs from preflight'
             assert 'lang="en"' not in target_text[:500], f'{target_path.name}: English html lang remains'
-            print(f'PASS {target_path.name}: {target_path.stat().st_size:,} bytes; 11 categories, 142 items; images, IDs, and numeric specs intact')
+            print(f'PASS {target_path.name}: {target_path.stat().st_size:,} bytes; 12 categories, 150 items; images, IDs, and numeric specs intact')
         else:
-            print(f'PREFLIGHT {loc.SUFFIX[lang]}: 11 categories, 142 items; images, IDs, and numeric specs intact')
+            print(f'PREFLIGHT {loc.SUFFIX[lang]}: 12 categories, 150 items; images, IDs, and numeric specs intact')
+    assert_all_catalogs(source)
 
 
 if __name__ == '__main__':
