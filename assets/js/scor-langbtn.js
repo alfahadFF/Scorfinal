@@ -1,26 +1,74 @@
-/* SCOR language globe button (standalone launcher for #localization) */
+/* SCOR language globe button (single, accessible launcher for #localization) */
 (function () {
   function init() {
     if (document.querySelector('.scor-lang-btn')) return;
+    var header = document.querySelector('#subHeader') || document.querySelector('header') || document.body;
+    var loc = document.querySelector('#localization');
+    if (!loc) return;
+
     var lang = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
     var currentLabels = { ar: 'عربي', en: 'EN', de: 'DE', tr: 'TR', fr: 'FR', 'es-419': 'ES', 'pt-br': 'PT-BR', af: 'AF' };
-    var current = currentLabels[lang] || currentLabels[lang.split('-')[0]] || 'EN';
     var ariaLabels = { ar: 'اللغة', en: 'Language', de: 'Sprache', tr: 'Dil', fr: 'Langue', 'es-419': 'Idioma', 'pt-br': 'Idioma', af: 'Taal' };
+    var current = currentLabels[lang] || currentLabels[lang.split('-')[0]] || 'EN';
+    var ariaLabel = ariaLabels[lang] || ariaLabels[lang.split('-')[0]] || 'Language';
     var btn = document.createElement('button');
-    btn.type = 'button'; btn.className = 'scor-lang-btn';
-    btn.setAttribute('aria-label', ariaLabels[lang] || ariaLabels[lang.split('-')[0]] || 'Language');
+    var isOpen = false;
+    btn.type = 'button';
+    btn.className = 'scor-lang-btn';
+    btn.setAttribute('aria-label', ariaLabel);
+    btn.setAttribute('aria-controls', 'localization');
+    btn.setAttribute('aria-haspopup', 'dialog');
+    btn.setAttribute('aria-expanded', 'false');
     btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg><span>' + current + '</span>';
-    btn.addEventListener('click', function () {
-      var loc = document.querySelector('#localization');
-      if (loc) { loc.style.display = 'block'; }
-    });
-    (document.querySelector('header') || document.body).appendChild(btn);
-    var loc = document.querySelector('#localization');
-    if (loc) {
-      loc.addEventListener('click', function (ev) {
-        if (ev.target === loc || (ev.target.closest && !ev.target.closest('.container'))) { loc.style.display = 'none'; }
-      });
+    loc.setAttribute('role', 'dialog');
+    loc.setAttribute('aria-label', ariaLabel);
+    loc.setAttribute('tabindex', '-1');
+
+    function close(restoreFocus) {
+      isOpen = false;
+      loc.style.display = 'none';
+      btn.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) btn.focus();
     }
+    function open() {
+      isOpen = true;
+      loc.style.display = 'block';
+      btn.setAttribute('aria-expanded', 'true');
+      var firstLink = loc.querySelector('a[href]');
+      (firstLink || loc).focus();
+    }
+
+    btn.addEventListener('click', function () {
+      if (isOpen) close(true);
+      else open();
+    });
+    loc.addEventListener('click', function (ev) {
+      var clickedClose = ev.target.closest && ev.target.closest('.close');
+      var clickedBackdrop = ev.target === loc || (ev.target.closest && !ev.target.closest('.container'));
+      if (clickedClose || clickedBackdrop) close(true);
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (isOpen && ev.key === 'Escape') close(true);
+    });
+    loc.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Tab') return;
+      var links = loc.querySelectorAll('a[href]');
+      if (!links.length) {
+        ev.preventDefault();
+        loc.focus();
+        return;
+      }
+      var first = links[0];
+      var last = links[links.length - 1];
+      if (ev.shiftKey && document.activeElement === first) {
+        ev.preventDefault();
+        last.focus();
+      } else if (!ev.shiftKey && document.activeElement === last) {
+        ev.preventDefault();
+        first.focus();
+      }
+    });
+    header.appendChild(btn);
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();
