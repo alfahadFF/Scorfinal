@@ -5,6 +5,17 @@
     var header = document.querySelector('#subHeader') || document.querySelector('header') || document.body;
     var loc = document.querySelector('#localization');
     if (!loc) return;
+    var englishBadge = loc.querySelector('a[hreflang="en"] .scor-en, a[lang="en"] .scor-en');
+    if (englishBadge && !englishBadge.parentNode.querySelector('.scor-flag')) {
+      var englishFlag = document.createElement('img');
+      englishFlag.className = 'scor-flag';
+      englishFlag.src = '/assets/img/flags/en.svg';
+      englishFlag.alt = '';
+      englishFlag.width = 26;
+      englishFlag.height = 17;
+      englishFlag.decoding = 'async';
+      englishBadge.parentNode.replaceChild(englishFlag, englishBadge);
+    }
 
     var lang = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
     var currentLabels = { ar: 'عربي', en: 'EN', de: 'DE', tr: 'TR', fr: 'FR', 'es-419': 'ES', 'pt-br': 'PT-BR', af: 'AF' };
@@ -71,6 +82,66 @@
     header.appendChild(btn);
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+
+/* Expose the new tanker and general-trailer categories in desktop and mobile product menus. */
+(function () {
+  var SLUGS = ['tankers', 'trailers'];
+  var LABELS = {
+    tankers: { en: 'Tankers', ar: 'الصهاريج', de: 'Tankauflieger', tr: 'Tankerler', fr: 'Citernes', 'es-419': 'Tanques cisterna', 'pt-br': 'Semirreboques-tanque', af: 'Tanker-sleepwaens' },
+    trailers: { en: 'Trailers', ar: 'المقطورات', de: 'Anhänger', tr: 'Römorklar', fr: 'Remorques', 'es-419': 'Remolques', 'pt-br': 'Reboques', af: 'Sleepwaens' }
+  };
+
+  function initCategoryLinks() {
+    var raw = (document.documentElement.lang || (document.body && document.body.lang) || 'en').toLowerCase();
+    var lang = (raw === 'es-419' || raw === 'pt-br') ? raw : raw.split('-')[0];
+    if (!LABELS.tankers[lang]) lang = 'en';
+
+    function pathFor(slug) { return '/' + lang + '/products/' + slug + '.html'; }
+    function hasLink(container, slug) {
+      var wanted = pathFor(slug);
+      return Array.prototype.some.call(container.querySelectorAll('a[href]'), function (link) {
+        try { return new URL(link.getAttribute('href'), document.baseURI).pathname.replace(/\/$/, '') === wanted; }
+        catch (error) { return false; }
+      });
+    }
+    function addMobile(list, slug) {
+      if (!list || hasLink(list, slug)) return;
+      var item = document.createElement('li');
+      var link = document.createElement('a');
+      link.className = 'transition';
+      link.href = pathFor(slug);
+      link.textContent = LABELS[slug][lang];
+      item.appendChild(link);
+      list.appendChild(item);
+    }
+    function addDesktop(list, slug) {
+      if (!list || hasLink(list, slug)) return;
+      var item = document.createElement('li');
+      item.className = 'columns small-3 scor-category-nav-card';
+      var wrapper = document.createElement('div');
+      wrapper.className = 'transition';
+      var title = document.createElement('div');
+      title.className = 'title';
+      var link = document.createElement('a');
+      link.href = pathFor(slug);
+      link.textContent = LABELS[slug][lang];
+      title.appendChild(link);
+      wrapper.appendChild(title);
+      item.appendChild(wrapper);
+      list.appendChild(item);
+    }
+
+    var mobileProducts = document.querySelector('#mobileMenu .subLinks ul');
+    var desktopProducts = document.querySelector('#subHeader .productGroups');
+    SLUGS.forEach(function (slug) {
+      addMobile(mobileProducts, slug);
+      addDesktop(desktopProducts, slug);
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initCategoryLinks);
+  else initCategoryLinks();
 })();
 
 /* Add the MS category to existing header menus. Other menu items stay intact. */

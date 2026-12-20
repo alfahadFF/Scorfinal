@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "category": "Semirreboques",
+    "heroTitle": "Semirreboques — fabricação e fornecimento sob encomenda",
+    "cardSubtitle": "Sete tipos configuráveis para transporte de cargas, materiais, contêineres e veículos.",
+    "description": "A SCOR projeta e fornece semirreboques personalizáveis. As dimensões, a capacidade de carga, a quantidade de eixos e a suspensão são definidas para cada projeto e conforme as regras de carga por eixo do país de destino.",
+    "allTypes": "Sete tipos de semirreboque",
+    "use": "Uso típico",
+    "specifications": "Especificações típicas configuráveis",
+    "features": "Recursos e equipamentos oferecidos",
+    "viewCategory": "Ver tipos de semirreboque",
+    "requestQuote": "Solicite uma cotação e especificações técnicas",
+    "back": "Todos os semirreboques",
+    "commonOptionsTitle": "Opções comuns de personalização",
+    "commonOptions": [
+      "Eixos: BPW / FUWA ou outra marca conforme solicitado.",
+      "Suspensão: mecânica ou pneumática; eixo elevável opcional.",
+      "Freios: válvula WABCO; ABS / EBS opcionais.",
+      "Pneus: 12R22.5 ou 315/80R22.5.",
+      "Pino-rei (kingpin): JOST ou equivalente, de 2 ou 3,5 polegadas; pés de apoio de 28 t.",
+      "Pintura e logotipo do cliente sob encomenda."
+    ],
+    "axleWeightTitle": "Observação sobre cargas por eixo",
+    "axleWeightNote": "As especificações e dimensões finais são definidas de acordo com o pedido do cliente e as regras de carga por eixo do país de destino.",
+    "photoNote": "Agora são exibidas fotos específicas para cada um dos sete tipos de semirreboque.",
+    "photoAlt": "Foto ilustrativa compartilhada de um semirreboque","photoView": "Vista",
+    "contact": "Contato",
+    "metaDescription": "Semirreboques SCOR fabricados e fornecidos sob encomenda. Conheça sete tipos configuráveis, especificações, equipamentos e requisitos de carga por eixo."
+  },
+  "types": [
+    {
+      "slug": "flatbed",
+      "name": "Semirreboque prancha (Flatbed)",
+      "use": "Transporte em plataforma aberta para cargas que exigem acesso lateral ou superior durante o carregamento.",
+      "specs": [
+        "Comprimento: 12,5 m ou 13,6 m; largura: 2,5 m; capacidade de carga: 30–60 t.",
+        "Estrutura em aço Q345B / T700 e piso em chapa xadrez.",
+        "3 ou 4 eixos BPW / FUWA; suspensão por molas ou pneumática."
+      ],
+      "features": [
+        "8–12 travas Twist Lock.",
+        "Pontos laterais de amarração e caixa de ferramentas.",
+        "Plataforma aberta, sem laterais."
+      ]
+    },
+    {
+      "slug": "lowbed",
+      "name": "Semirreboque rebaixado (Lowbed / Lowboy)",
+      "use": "Transporte de equipamentos pesados ou altos para os quais uma plataforma de baixa altura facilita o carregamento.",
+      "specs": [
+        "Capacidade de carga: 40–120 t ou mais, conforme a configuração dos eixos.",
+        "Comprimento: 13–18 m; altura da plataforma: 850–1.250 mm.",
+        "Aço HG60 / T700; de 2 a 6 eixos fixos ou com direção hidráulica."
+      ],
+      "features": [
+        "Rampas traseiras de carregamento.",
+        "Configuração RGN opcional.",
+        "Pescoço e vigas de alargamento / extensão opcionais."
+      ]
+    },
+    {
+      "slug": "tipper",
+      "name": "Semirreboque basculante (Tipper / Dump)",
+      "use": "Transporte de materiais a granel com descarga por basculamento hidráulico.",
+      "specs": [
+        "Volume da caçamba: 25–60 m³; capacidade de carga: 40–80 t.",
+        "Caçamba em U ou retangular em aço HARDOX 450 / T700 / Q345.",
+        "Cilindro dianteiro de elevação com múltiplos estágios: HYVA ou equivalente."
+      ],
+      "features": [
+        "Tampa traseira automática e sistema de travamento.",
+        "Proteção das luzes traseiras."
+      ]
+    },
+    {
+      "slug": "skeletal-chassis",
+      "name": "Semirreboque chassis porta-contêiner (Skeletal Chassis)",
+      "use": "Transporte de contêineres de 20, 40 ou 45 pés.",
+      "specs": [
+        "Para contêineres de 20 / 40 / 45 pés; opção extensível.",
+        "Capacidade de carga: 30–50 t; peso vazio: 5–6,5 t.",
+        "2 ou 3 eixos."
+      ],
+      "features": [
+        "4–12 travas ISO para contêineres.",
+        "Chassi aberto e para-choque traseiro reforçado."
+      ]
+    },
+    {
+      "slug": "fence-side-wall",
+      "name": "Semirreboque com laterais altas (Fence Side Wall)",
+      "use": "Transporte de cargas que precisam de contenção lateral alta ou removível.",
+      "specs": [
+        "Comprimento: 12,5–13,6 m; altura das laterais: 600–2.200 mm; capacidade de carga: 30–60 t.",
+        "3 ou 4 eixos BPW / FUWA."
+      ],
+      "features": [
+        "Laterais e portas que podem abrir ou ser removidas.",
+        "Arcos de teto removíveis para lona."
+      ]
+    },
+    {
+      "slug": "box-refrigerated",
+      "name": "Semirreboque baú / frigorífico (Box / Refrigerated)",
+      "use": "Transporte em baú fechado, com configuração frigorífica para cargas com temperatura controlada.",
+      "specs": [
+        "Comprimento: 12,5 m ou 13,6 m; largura: 2,55–2,60 m.",
+        "Isolamento em PU com 80–100 mm de espessura.",
+        "Refrigeração Thermo King ou Carrier opcional, de +25 a −25 °C.",
+        "3 eixos com suspensão pneumática."
+      ],
+      "features": [
+        "Piso T-Channel e vedações térmicas nos quatro lados.",
+        "Iluminação LED."
+      ]
+    },
+    {
+      "slug": "car-carrier",
+      "name": "Semirreboque cegonha (Car Carrier)",
+      "use": "Transporte de veículos em dois níveis, com capacidade definida conforme o tamanho de cada veículo.",
+      "specs": [
+        "Dois níveis para 6 / 8 / 10 / 12 carros, conforme o tamanho.",
+        "Comprimento: 14–22 m, sujeito às regras de operação.",
+        "2 ou 3 eixos."
+      ],
+      "features": [
+        "Piso superior hidráulico e plataformas perfuradas.",
+        "Cintas para as rodas e guincho dianteiro."
+      ]
+    }
+  ]
+}

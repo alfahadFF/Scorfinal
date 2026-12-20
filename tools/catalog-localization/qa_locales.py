@@ -10,6 +10,7 @@ import sys
 
 import localize_catalog as loc
 import catalog_page_extractor as catalog_pages
+import sync_tanker_trailer_catalogs as tanker_trailer_sync
 
 EXPECTED = {
     'wheel': 11,
@@ -22,6 +23,8 @@ EXPECTED = {
     'electric-forklifts': 9,
     'diesel-forklifts': 8,
     'attachments': 49,
+    'tankers': 9,
+    'trailers': 7,
     'mortar-spraying-machines': 6,
     'truck-mounted-pumps': 13,
 }
@@ -85,10 +88,24 @@ def translate_data(lang, catalog, additions, ui):
     return catalog, additions, ui
 
 
-def assert_numeric_values_preserved(source_catalog, source_additions, target_catalog, target_additions):
-    source_items = [it for category in source_catalog for it in category.get('items', [])]
+def assert_numeric_values_preserved(
+    source_catalog,
+    source_additions,
+    target_catalog,
+    target_additions,
+    *,
+    exclude_categories=(),
+):
+    excluded = set(exclude_categories)
+    source_items = [
+        it for category in source_catalog if category.get('slug') not in excluded
+        for it in category.get('items', [])
+    ]
     source_items += [it for category in source_additions.values() for it in category.get('items', [])]
-    target_items = [it for category in target_catalog for it in category.get('items', [])]
+    target_items = [
+        it for category in target_catalog if category.get('slug') not in excluded
+        for it in category.get('items', [])
+    ]
     target_items += [it for category in target_additions.values() for it in category.get('items', [])]
     assert len(source_items) == len(target_items), 'Item count changed'
     for idx, (source, target) in enumerate(zip(source_items, target_items)):
@@ -111,28 +128,75 @@ def assert_numeric_values_preserved(source_catalog, source_additions, target_cat
 def assert_catalog_data(source_catalog, source_additions, target_catalog, target_additions, lang):
     counts = all_category_counts(target_catalog, target_additions)
     assert counts == EXPECTED, f'{lang}: category/item counts differ: {counts}'
-    assert len(counts) == 12 and sum(counts.values()) == 150, f'{lang}: expected 12 categories and 150 items'
+    assert len(counts) == 14 and sum(counts.values()) == 166, f'{lang}: expected 14 categories and 166 items'
     assert image_snapshot(source_catalog, source_additions) == image_snapshot(target_catalog, target_additions), (
         f'{lang}: hero/gallery image references changed'
     )
     assert model_snapshot(source_catalog, source_additions) == model_snapshot(target_catalog, target_additions), (
         f'{lang}: product/model identifiers changed'
     )
-    assert_numeric_values_preserved(source_catalog, source_additions, target_catalog, target_additions)
+    # Tanker/trailer values come from reviewed per-language JSON, not the
+    # English-to-locale phrase translator; their exact localized data is checked
+    # against that source independently in assert_all_catalogs().
+    assert_numeric_values_preserved(
+        source_catalog,
+        source_additions,
+        target_catalog,
+        target_additions,
+        exclude_categories={'tankers', 'trailers'},
+    )
     assert all(target_catalog[i].get('label') for i in range(len(target_catalog))), f'{lang}: empty category label'
     assert all(value for value in loc.translate_text('Specifications may change without notice.', lang).split()), (
         f'{lang}: empty translated warning'
     )
 
 
-def parse_html_constants(path, names=('UI', 'CATALOG', 'CATALOG_ADDITIONS')):
+def parse_html_constants(path, names=('UI', 'CATALOG', 'CATALOG_ADDITIONS', 'CATALOG_IMAGE_BANK')):
     text = Path(path).read_text(encoding='utf-8')
     data = {}
     for name in names:
         m = re.search(r'const\s+' + re.escape(name) + r'\s*=\s*', text)
+        if not m and name == 'CATALOG_IMAGE_BANK':
+            data[name] = {}
+            continue
         assert m, f'{path}: missing {name}'
         data[name], _ = json.JSONDecoder().raw_decode(text, m.end())
+    image_bank = data.get('CATALOG_IMAGE_BANK', {})
+    for name in ('CATALOG', 'CATALOG_ADDITIONS'):
+        if name in data:
+            data[name] = tanker_trailer_sync.expand_catalog_image_refs(data[name], image_bank)
     return text, data
+
+
+def assert_compact_image_bank(text, image_bank, path):
+    if not image_bank:
+        return
+
+    def collect(value, refs, inline):
+        if isinstance(value, str):
+            if value.startswith(tanker_trailer_sync.IMAGE_REF_PREFIX):
+                refs.add(value[len(tanker_trailer_sync.IMAGE_REF_PREFIX):])
+            elif value.startswith('data:image/'):
+                inline.append(value)
+        elif isinstance(value, list):
+            for item in value:
+                collect(item, refs, inline)
+        elif isinstance(value, dict):
+            for item in value.values():
+                collect(item, refs, inline)
+
+    refs, inline = set(), []
+    for name in ('CATALOG', 'CATALOG_ADDITIONS'):
+        raw, *_ = tanker_trailer_sync._parse_const(text, name)
+        collect(raw, refs, inline)
+    assert not inline, f'{path}: catalog data still repeats inline image payloads outside the bank'
+    assert refs == set(image_bank), f'{path}: compact image references and bank keys differ'
+    assert all(value.startswith('data:image/') and ';base64,' in value for value in image_bank.values()), (
+        f'{path}: invalid inline image bank entry'
+    )
+    hydrate = text.find('resolveCatalogImages(CATALOG);')
+    merge = text.find('for (const [slug, extra] of Object.entries(CATALOG_ADDITIONS)) {')
+    assert 0 <= hydrate < merge, f'{path}: image references are not expanded before catalog rendering'
 
 
 class ControlParser(HTMLParser):
@@ -202,7 +266,13 @@ def assert_all_catalogs(source):
         'wheel-loaders':8,
         'backhoe-loaders':5,
     })
-    expected_ar_total = 149
+    expected_ar_total = 165
+    approved_images, image_stats = tanker_trailer_sync.build_optimized_image_map(loc.ROOT)
+    assert image_stats['type_specific_sources'] == 39, 'Expected all 20 tanker and 19 semi-trailer photos'
+    expected_new_categories = {
+        language: tanker_trailer_sync.build_categories_for_language(language, approved_images, loc.ROOT)
+        for language in suffix
+    }
     source_category = next(c for c in source['CATALOG'] if c.get('slug') == 'skid-steer-loaders')
     assert source_category == catalog_pages.build_skid_category('en'), (
         'English source skid-steer category differs from its localized product pages'
@@ -210,14 +280,30 @@ def assert_all_catalogs(source):
 
     for language, file_suffix in suffix.items():
         path = loc.ROOT / f'SCOR_Catalog_{file_suffix}.html'
-        text, data = parse_html_constants(path, names=('CATALOG', 'CATALOG_ADDITIONS'))
+        text, data = parse_html_constants(path, names=('CATALOG', 'CATALOG_ADDITIONS', 'CATALOG_IMAGE_BANK'))
+        assert_compact_image_bank(text, data['CATALOG_IMAGE_BANK'], path.name)
         catalog, additions = data['CATALOG'], data['CATALOG_ADDITIONS']
         counts = all_category_counts(catalog, additions)
         assert set(counts) == expected_slugs, f'{path.name}: category set incomplete: {sorted(counts)}'
         expected_counts = expected_ar if language == 'ar' else EXPECTED
         assert counts == expected_counts, f'{path.name}: category/product counts differ: {counts}'
-        assert sum(counts.values()) == (expected_ar_total if language == 'ar' else 150), (
+        assert sum(counts.values()) == (expected_ar_total if language == 'ar' else 166), (
             f'{path.name}: unexpected total product count'
+        )
+        for expected_category in expected_new_categories[language]:
+            actual_category = next(
+                (category for category in catalog if category.get('slug') == expected_category['slug']),
+                None,
+            )
+            assert actual_category == expected_category, (
+                f'{path.name}: {expected_category["slug"]} differs from reviewed localized JSON/photo mapping'
+            )
+            for item in actual_category['items']:
+                assert item.get('gallery') and all(
+                    image.startswith('data:image/webp;base64,') for image in item['gallery']
+                ), f'{path.name}: {expected_category["slug"]}/{item.get("display")} is missing compressed gallery photos'
+        assert not any(category.get('slug') == 'truck-mounted-pumps' for category in catalog), (
+            f'{path.name}: truck-mounted concrete pumps must remain a separate runtime addition'
         )
         assert f'<html dir="{"rtl" if language == "ar" else "ltr"}" lang="{html_lang[language]}">' in text[:500], (
             f'{path.name}: incorrect language/direction metadata'
@@ -229,6 +315,14 @@ def assert_all_catalogs(source):
             f'{path.name}: expected one RS Series attachment addition'
         )
         controls = assert_catalog_controls(text, catalog, additions, path.name)
+        for category_slug in ('tankers', 'trailers'):
+            category = next(c for c in catalog if c.get('slug') == category_slug)
+            assert controls.category_labels[category_slug] == category.get('label'), (
+                f'{path.name}: {category_slug} button label differs from its localized heading'
+            )
+        assert controls.category_labels['truck-mounted-pumps'] == additions['truck-mounted-pumps'].get('label'), (
+            f'{path.name}: truck-mounted pumps lost their separate localized category label'
+        )
 
         skid = next(c for c in catalog if c.get('slug') == 'skid-steer-loaders')
         skid_button = controls.category_labels['skid-steer-loaders']
@@ -263,7 +357,7 @@ def assert_all_catalogs(source):
             )
             assert_numeric_values_preserved([source_category], {}, [skid], {})
 
-    print('PASS all 8 catalogs: 12 categories each; skid-steer (8), truck pumps (13), RS attachment; no language selector')
+    print('PASS all 8 catalogs: 14 categories, 9 tanker types, 7 semi-trailer types, 39 compressed type photos, 8 skid-steers, 13 separate truck pumps, RS attachment, complete HTML shell; no language selector')
 
 
 def main():
@@ -291,9 +385,9 @@ def main():
             )
             assert out['UI']['no_results'] == target_ui['no_results'], f'{lang}: generated UI differs from preflight'
             assert 'lang="en"' not in target_text[:500], f'{target_path.name}: English html lang remains'
-            print(f'PASS {target_path.name}: {target_path.stat().st_size:,} bytes; 12 categories, 150 items; images, IDs, and numeric specs intact')
+            print(f'PASS {target_path.name}: {target_path.stat().st_size:,} bytes; 14 categories, 166 items; images, IDs, and numeric specs intact')
         else:
-            print(f'PREFLIGHT {loc.SUFFIX[lang]}: 12 categories, 150 items; images, IDs, and numeric specs intact')
+            print(f'PREFLIGHT {loc.SUFFIX[lang]}: 14 categories, 166 items; images, IDs, and numeric specs intact')
     assert_all_catalogs(source)
 
 

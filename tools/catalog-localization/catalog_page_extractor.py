@@ -135,12 +135,29 @@ def _norm_model(value):
     return re.sub(r"[^a-z0-9]", "", value.casefold())
 
 
+def _expand_catalog_image_refs(value, image_bank):
+    if isinstance(value, str) and value.startswith("@img:"):
+        key = value[5:]
+        if key not in image_bank:
+            raise ValueError(f"Catalog image reference {value!r} has no bank entry")
+        return image_bank[key]
+    if isinstance(value, list):
+        return [_expand_catalog_image_refs(item, image_bank) for item in value]
+    if isinstance(value, dict):
+        return {key: _expand_catalog_image_refs(item, image_bank) for key, item in value.items()}
+    return value
+
+
 def _read_constant(path, name):
     text = Path(path).read_text(encoding="utf-8")
     match = re.search(r"const\s+" + re.escape(name) + r"\s*=\s*", text)
     if not match:
         raise ValueError(f"{path}: missing {name}")
     value, _ = json.JSONDecoder().raw_decode(text, match.end())
+    if name in {"CATALOG", "CATALOG_ADDITIONS"}:
+        bank_match = re.search(r"const\s+CATALOG_IMAGE_BANK\s*=\s*", text)
+        image_bank = json.JSONDecoder().raw_decode(text, bank_match.end())[0] if bank_match else {}
+        value = _expand_catalog_image_refs(value, image_bank)
     return value
 
 

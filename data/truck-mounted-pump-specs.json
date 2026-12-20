@@ -34,9 +34,9 @@
           "name_en": "Chassis and Model",
           "rows": [
             {
-              "label_en": "Factory model code",
-              "value": "JH5200THB-17m",
-              "source_value_ar": "JH5200THB-17m",
+              "label_en": "Model code",
+              "value": "DE17PM",
+              "source_value_ar": "DE17PM",
               "value_is_translated": false
             },
             {
@@ -210,9 +210,9 @@
           "name_en": "Chassis and Performance",
           "rows": [
             {
-              "label_en": "Factory model code",
-              "value": "JH5200THB-20m",
-              "source_value_ar": "JH5200THB-20m",
+              "label_en": "Model code",
+              "value": "DE20PM",
+              "source_value_ar": "DE20PM",
               "value_is_translated": false
             },
             {
@@ -466,9 +466,9 @@
           "name_en": "Chassis and Performance",
           "rows": [
             {
-              "label_en": "Factory model code",
-              "value": "JH5200THB-25m",
-              "source_value_ar": "JH5200THB-25m",
+              "label_en": "Model code",
+              "value": "DE25PM",
+              "source_value_ar": "DE25PM",
               "value_is_translated": false
             },
             {
@@ -737,9 +737,9 @@
           "name_en": "Chassis and Performance",
           "rows": [
             {
-              "label_en": "Factory model code",
-              "value": "JH5200THB-30m",
-              "source_value_ar": "JH5200THB-30m",
+              "label_en": "Model code",
+              "value": "DE30PM",
+              "source_value_ar": "DE30PM",
               "value_is_translated": false
             },
             {
@@ -3173,7 +3173,7 @@
       "card_description_en": "Maximum vertical boom height: 78.2 m. Horizontal distribution radius: 73 m. Maximum output: 180 m³/h.",
       "notes_en": [
         "The official page is titled “80M Concrete Pump Truck” and separately lists a maximum vertical boom height of 78.2 m; the nominal page heading and the stated height are kept distinct.",
-        "Units not specified by the source page have not been inferred. The source does not provide a factory model code; DE80PM is the locally approved display code."
+        "Units not specified by the source page have not been inferred. The source does not provide a separate product identifier; DE80PM is the approved display code."
       ],
       "spec_groups": [
         {
