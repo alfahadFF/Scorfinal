@@ -22,8 +22,9 @@
     ],
     "axleWeightTitle": "Axle-weight note",
     "axleWeightNote": "Final specifications and dimensions are determined according to the customer's request and the axle-weight laws in the destination country.",
-    "photoNote": "The same temporary photo is used for all seven types until type-specific photos are supplied.",
+    "photoNote": "Type-specific photos are now shown for all seven semi-trailer types.",
     "photoAlt": "Shared illustrative semi-trailer photo",
+    "photoView": "View",
     "contact": "Contact",
     "metaDescription": "SCOR semi-trailers built and supplied to order. Explore seven customizable types, specifications, equipment options and axle-weight considerations."
   },

@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 
 from catalog_page_extractor import CATEGORY_LABELS, build_skid_category
+import sync_tanker_trailer_catalogs as catalog_sync
 
 ROOT = Path(__file__).resolve().parents[2]
 CORE_LANGS = ("en", "de", "tr")
@@ -65,24 +66,17 @@ def use_gallery_cover(text):
         text = text.replace(old_map, new_map, 1)
     elif new_map not in text:
         raise ValueError("Could not find the catalog card renderer")
-    old_card = (
-        '<button class="tile" data-i="${i}">${d.hero?`<img loading="eager" '
-        'src="${d.hero}" alt="${escapeHtml(d.display)}">`:ef40Pending(d,true)}'
+    if '${cover?`<img' in text and 'src="${cover}"' in text:
+        return text
+    card_pattern = re.compile(
+        r'\$\{d\.hero\?`<img(?P<attrs>[^`]*?)`:(?P<pending>ef40Pending\(d,true\)|modelPlaceholder\(true\))\}'
     )
-    new_card = (
-        '<button class="tile" data-i="${i}">${cover?`<img loading="eager" '
-        'src="${cover}" alt="${escapeHtml(d.display)}">`:ef40Pending(d,true)}'
-    )
-    if old_card in text:
-        text = text.replace(old_card, new_card, 1)
-    else:
-        old_ar = old_card.replace('ef40Pending(d,true)', 'modelPlaceholder(true)')
-        new_ar = new_card.replace('ef40Pending(d,true)', 'modelPlaceholder(true)')
-        if old_ar in text:
-            text = text.replace(old_ar, new_ar, 1)
-        elif new_card not in text and new_ar not in text:
-            raise ValueError("Could not update the catalog card image fallback")
-    return text
+    match = card_pattern.search(text)
+    if not match or 'src="${d.hero}"' not in match.group('attrs'):
+        raise ValueError("Could not update the catalog card image fallback")
+    attrs = match.group('attrs').replace('src="${d.hero}"', 'src="${cover}"', 1)
+    replacement = '${cover?`<img' + attrs + '`:' + match.group('pending') + '}'
+    return text[:match.start()] + replacement + text[match.end():]
 
 
 def insert_category(catalog, language):
@@ -107,6 +101,7 @@ def sync_core_catalog(language):
     text = set_const(text, "CATALOG", catalog)
     text = add_category_button(text, CATEGORY_LABELS[language])
     text = use_gallery_cover(text)
+    text, _ = catalog_sync.compact_catalog_image_data(text)
     path.write_text(text, encoding="utf-8")
     print(f"Updated {path.name}: skid-steer category, 8 localized models")
 
@@ -121,6 +116,7 @@ def sync_arabic_eyebrow():
     category["eyebrow"] = category["label"]
     text = set_const(text, "CATALOG", catalog)
     text = use_gallery_cover(text)
+    text, _ = catalog_sync.compact_catalog_image_data(text)
     path.write_text(text, encoding="utf-8")
     print(f"Updated {path.name}: localized skid-steer heading and gallery thumbnails")
 

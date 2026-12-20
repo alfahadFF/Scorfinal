@@ -22,8 +22,8 @@
     ],
     "axleWeightTitle": "Dingil yükü notu",
     "axleWeightNote": "Nihai teknik özellikler ve ölçüler, müşteri talebine ve varış ülkesindeki dingil yükü mevzuatına göre belirlenir.",
-    "photoNote": "Her tipe özel fotoğraflar sağlanana kadar yedi tipin tamamında aynı geçici fotoğraf kullanılır.",
-    "photoAlt": "Yarı römork için ortak tanıtım fotoğrafı",
+    "photoNote": "Yedi yarı römork türünün tamamı için artık türe özgü fotoğraflar gösteriliyor.",
+    "photoAlt": "Yarı römork için ortak tanıtım fotoğrafı","photoView": "Görünüm",
     "contact": "İletişim",
     "metaDescription": "SCOR yarı römorkları siparişe göre üretilir ve tedarik edilir. Özelleştirilebilir yedi tipi, teknik özellikleri, donanım seçeneklerini ve dingil yükü notlarını inceleyin."
   },

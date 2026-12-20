@@ -2,6 +2,7 @@ from pathlib import Path
 import re, json, html, sys, collections
 
 import catalog_page_extractor as catalog_pages
+import sync_tanker_trailer_catalogs as catalog_sync
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'SCOR_Catalog_EN.html'
@@ -218,6 +219,12 @@ def set_const(text,name,value):
     _,_,start,end=parse_const(text,name)
     return text[:start]+json.dumps(value,ensure_ascii=False,separators=(',',':'))+text[end:]
 
+def image_snapshot(catalog, additions, image_bank):
+    catalog, additions = catalog_sync.expand_catalog_image_refs([catalog, additions], image_bank)
+    images = [(it.get('hero'), list(it.get('gallery', []))) for c in catalog for it in c.get('items', [])]
+    images += [(it.get('hero'), list(it.get('gallery', []))) for extra in additions.values() for it in extra.get('items', [])]
+    return images
+
 def translate_item(item,lang):
     display=item.get('display','')
     # Preserve bare model names, but translate model-prefixed descriptive titles
@@ -237,8 +244,11 @@ def translate_catalog(lang,dry=False):
     ui,*_=parse_const(source,'UI')
     catalog,*_=parse_const(source,'CATALOG')
     additions,*_=parse_const(source,'CATALOG_ADDITIONS')
-    image_snapshot=[(it.get('hero'),list(it.get('gallery',[]))) for c in catalog for it in c['items']]
-    image_snapshot += [(it.get('hero'),list(it.get('gallery',[]))) for ex in additions.values() for it in ex.get('items',[])]
+    try:
+        image_bank,*_=parse_const(source,'CATALOG_IMAGE_BANK')
+    except ValueError:
+        image_bank={}
+    images_before=image_snapshot(catalog,additions,image_bank)
     for cat in catalog:
         cat['label']=translate_text(cat['label'],lang)
         cat['eyebrow']=translate_text(cat['eyebrow'],lang)
@@ -301,9 +311,8 @@ def translate_catalog(lang,dry=False):
     source=set_const(source,'UI',ui)
     source=set_const(source,'CATALOG',catalog)
     source=set_const(source,'CATALOG_ADDITIONS',additions)
-    after_images=[(it.get('hero'),list(it.get('gallery',[]))) for c in catalog for it in c['items']]
-    after_images += [(it.get('hero'),list(it.get('gallery',[]))) for ex in additions.values() for it in ex.get('items',[])]
-    if image_snapshot != after_images: raise AssertionError('Image URI values changed')
+    after_images=image_snapshot(catalog,additions,image_bank)
+    if images_before != after_images: raise AssertionError('Image URI values changed')
     final_counts={c['slug']:len(c['items']) for c in catalog}
     final_counts['attachments']=len(next(c for c in catalog if c['slug']=='attachments')['items'])+len(additions.get('attachments',{}).get('items',[]))
     final_counts['truck-mounted-pumps']=len(additions['truck-mounted-pumps']['items'])
@@ -313,12 +322,30 @@ def translate_catalog(lang,dry=False):
         print(' categories:',len(catalog)+1,'items including additions:',sum(len(c['items']) for c in catalog)+sum(len(x.get('items',[])) for x in additions.values()),'counts:',final_counts)
         print(' labels:',[c['label'] for c in catalog]+[translate_text('Truck-Mounted Concrete Pumps',lang)])
         print(' sample warning:',translate_text('Specifications may change without notice. Please confirm the final equipment and specifications before ordering.',lang))
-        print(' image URIs unchanged:',image_snapshot==after_images)
+        print(' image URIs unchanged:',images_before==after_images)
         return
     target=ROOT/f'SCOR_Catalog_{SUFFIX[lang]}.html'
     target.write_text(source,encoding='utf-8')
     print(f'Wrote {target.name}: {target.stat().st_size:,} bytes')
 
-if __name__=='__main__':
+def main():
+    dry='--dry-run' in sys.argv
+    sync=None
+    image_map=None
+    image_stats=None
+    if not dry:
+        import sync_tanker_trailer_catalogs as sync
+        image_map,image_stats=sync.build_optimized_image_map(ROOT)
+        # Ensure the English source contains the reviewed local JSON before the
+        # four generated locales are translated from it.
+        sync.sync_catalogs(ROOT,image_map=image_map,image_stats=image_stats)
     for language in LANGS:
-        translate_catalog(language,dry='--dry-run' in sys.argv)
+        translate_catalog(language,dry=dry)
+    if not dry:
+        # Translation can alter these entries; restore each locale's reviewed
+        # data, complete image galleries, and lazy-loading markup afterwards.
+        sync.sync_catalogs(ROOT,image_map=image_map,image_stats=image_stats)
+
+
+if __name__=='__main__':
+    main()

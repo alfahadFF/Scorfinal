@@ -33,6 +33,8 @@
 .type-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 5px 20px rgba(23,32,44,.05)}
 .type-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
 .type-card-photo{display:block;width:100%;height:176px;object-fit:contain;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line)}
+.type-photo-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 10px 10px}
+.type-card-extra-photo{display:block;width:100%;height:92px;object-fit:contain;padding:4px;border:1px solid var(--line);border-radius:9px;background:#fff}
 .photo-note{margin:5px 0 0;color:var(--muted);font-size:.82rem}
 .type-card-content{display:flex;flex:1;flex-direction:column;padding:18px 19px 20px}
 .type-card h3{margin:0 0 11px;font-size:1.16rem;line-height:1.32}
@@ -64,8 +66,8 @@
     <a href="/pt-br/contact.html">Contato</a>
   </nav>
   <details class="language-switcher" aria-label="Idioma">
-    <summary aria-label="Idioma"><img src="/assets/img/flags/pt-br.svg" alt="" width="26" height="17"><span>PT-BR</span><span class="language-chevron" aria-hidden="true">⌄</span></summary>
-    <nav class="language-menu" aria-label="Idioma"><a href="/en/products/trailers.html" hreflang="en" lang="en"><img src="/assets/img/flags/en.svg" alt="" width="26" height="17" decoding="async"><span>English</span></a><a href="/ar/products/trailers.html" hreflang="ar" lang="ar"><img src="/assets/img/flags/syria-new.svg" alt="" width="26" height="17" decoding="async"><span>العربية</span></a><a href="/de/products/trailers.html" hreflang="de" lang="de"><img src="/assets/img/flags/de.svg" alt="" width="26" height="17" decoding="async"><span>Deutsch</span></a><a href="/tr/products/trailers.html" hreflang="tr" lang="tr"><img src="/assets/img/flags/tr.svg" alt="" width="26" height="17" decoding="async"><span>Türkçe</span></a><a href="/fr/products/trailers.html" hreflang="fr" lang="fr"><img src="/assets/img/flags/fr.svg" alt="" width="26" height="17" decoding="async"><span>Français</span></a><a href="/es-419/products/trailers.html" hreflang="es-419" lang="es-419"><img src="/assets/img/flags/es-419.svg" alt="" width="26" height="17" decoding="async"><span>Español (Latinoamérica)</span></a><a href="/pt-br/products/trailers.html" hreflang="pt-BR" lang="pt-BR" aria-current="page"><img src="/assets/img/flags/pt-br.svg" alt="" width="26" height="17" decoding="async"><span>Português (Brasil)</span></a><a href="/af/products/trailers.html" hreflang="af" lang="af"><img src="/assets/img/flags/af.svg" alt="" width="26" height="17" decoding="async"><span>Afrikaans</span></a></nav>
+    <summary aria-label="Idioma"><img src="/assets/img/flags/pt-br.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>PT-BR</span><span class="language-chevron" aria-hidden="true">⌄</span></summary>
+    <nav class="language-menu" aria-label="Idioma"><a href="/en/products/trailers.html" hreflang="en" lang="en"><img src="/assets/img/flags/en.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>English</span></a><a href="/ar/products/trailers.html" hreflang="ar" lang="ar"><img src="/assets/img/flags/syria-new.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>العربية</span></a><a href="/de/products/trailers.html" hreflang="de" lang="de"><img src="/assets/img/flags/de.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Deutsch</span></a><a href="/tr/products/trailers.html" hreflang="tr" lang="tr"><img src="/assets/img/flags/tr.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Türkçe</span></a><a href="/fr/products/trailers.html" hreflang="fr" lang="fr"><img src="/assets/img/flags/fr.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Français</span></a><a href="/es-419/products/trailers.html" hreflang="es-419" lang="es-419"><img src="/assets/img/flags/es-419.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Español (Latinoamérica)</span></a><a href="/pt-br/products/trailers.html" hreflang="pt-BR" lang="pt-BR" aria-current="page"><img src="/assets/img/flags/pt-br.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Português (Brasil)</span></a><a href="/af/products/trailers.html" hreflang="af" lang="af"><img src="/assets/img/flags/af.svg" alt="" width="26" height="17" decoding="async" loading="lazy"><span>Afrikaans</span></a></nav>
   </details>
 </div></header>
 <main id="main" class="container">
@@ -82,9 +84,10 @@
   </section>
   <section aria-labelledby="types-title">
     <div class="section-heading"><h2 id="types-title">Sete tipos de semirreboque</h2><p>7 tipos</p></div>
-    <p class="photo-note">A mesma foto temporária é usada nos sete tipos até que sejam fornecidas imagens específicas para cada um.</p>
+    <p class="photo-note">Agora são exibidas fotos específicas para cada um dos sete tipos de semirreboque.</p>
     <div class="type-grid"><article class="type-card" id="flatbed">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="eager">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/flatbed-2.jpg" alt="Semirreboque prancha (Flatbed)" width="2079" height="765" decoding="async" loading="eager" fetchpriority="high">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/flatbed-1.jpg" alt="Semirreboque prancha (Flatbed) — Vista 2" loading="lazy" decoding="async" width="1728" height="2032"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/flatbed-3.jpg" alt="Semirreboque prancha (Flatbed) — Vista 3" loading="lazy" decoding="async" width="1728" height="1987"></div>
   <div class="type-card-content">
     <h3>Semirreboque prancha (Flatbed)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte em plataforma aberta para cargas que exigem acesso lateral ou superior durante o carregamento.</p>
@@ -96,7 +99,8 @@
     </section>
   </div>
 </article><article class="type-card" id="lowbed">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/lowbed-1.jpg" alt="Semirreboque rebaixado (Lowbed / Lowboy)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/lowbed-2.jpg" alt="Semirreboque rebaixado (Lowbed / Lowboy) — Vista 2" loading="lazy" decoding="async" width="2688" height="1315"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/lowbed-3.jpg" alt="Semirreboque rebaixado (Lowbed / Lowboy) — Vista 3" loading="lazy" decoding="async" width="1728" height="2080"></div>
   <div class="type-card-content">
     <h3>Semirreboque rebaixado (Lowbed / Lowboy)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte de equipamentos pesados ou altos para os quais uma plataforma de baixa altura facilita o carregamento.</p>
@@ -108,7 +112,8 @@
     </section>
   </div>
 </article><article class="type-card" id="tipper">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/tipper-2.jpg" alt="Semirreboque basculante (Tipper / Dump)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/tipper-1.jpg" alt="Semirreboque basculante (Tipper / Dump) — Vista 2" loading="lazy" decoding="async" width="2049" height="1643"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/tipper-3.jpg" alt="Semirreboque basculante (Tipper / Dump) — Vista 3" loading="lazy" decoding="async" width="1672" height="2176"></div>
   <div class="type-card-content">
     <h3>Semirreboque basculante (Tipper / Dump)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte de materiais a granel com descarga por basculamento hidráulico.</p>
@@ -120,7 +125,8 @@
     </section>
   </div>
 </article><article class="type-card" id="skeletal-chassis">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/skeletal-chassis-2.jpg" alt="Semirreboque chassis porta-contêiner (Skeletal Chassis)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/skeletal-chassis-1.jpg" alt="Semirreboque chassis porta-contêiner (Skeletal Chassis) — Vista 2" loading="lazy" decoding="async" width="2100" height="1603"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/skeletal-chassis-3.jpg" alt="Semirreboque chassis porta-contêiner (Skeletal Chassis) — Vista 3" loading="lazy" decoding="async" width="1728" height="1926"></div>
   <div class="type-card-content">
     <h3>Semirreboque chassis porta-contêiner (Skeletal Chassis)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte de contêineres de 20, 40 ou 45 pés.</p>
@@ -132,7 +138,8 @@
     </section>
   </div>
 </article><article class="type-card" id="fence-side-wall">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/fence-side-wall-1.jpg" alt="Semirreboque com laterais altas (Fence Side Wall)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/fence-side-wall-2.jpg" alt="Semirreboque com laterais altas (Fence Side Wall) — Vista 2" loading="lazy" decoding="async" width="1672" height="2128"></div>
   <div class="type-card-content">
     <h3>Semirreboque com laterais altas (Fence Side Wall)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte de cargas que precisam de contenção lateral alta ou removível.</p>
@@ -144,7 +151,8 @@
     </section>
   </div>
 </article><article class="type-card" id="box-refrigerated">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/box-refrigerated-2.jpg" alt="Semirreboque baú / frigorífico (Box / Refrigerated)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/box-refrigerated-1.jpg" alt="Semirreboque baú / frigorífico (Box / Refrigerated) — Vista 2" loading="lazy" decoding="async" width="2304" height="1598"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/box-refrigerated-3.jpg" alt="Semirreboque baú / frigorífico (Box / Refrigerated) — Vista 3" loading="lazy" decoding="async" width="1728" height="2168"></div>
   <div class="type-card-content">
     <h3>Semirreboque baú / frigorífico (Box / Refrigerated)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte em baú fechado, com configuração frigorífica para cargas com temperatura controlada.</p>
@@ -156,7 +164,8 @@
     </section>
   </div>
 </article><article class="type-card" id="car-carrier">
-  <img class="type-card-photo" src="/assets/img/scor-products/trailers/T1.jpg" alt="Foto ilustrativa compartilhada de um semirreboque" width="2079" height="765" decoding="async" loading="lazy">
+  <img class="type-card-photo" src="/assets/img/scor-products/trailers/car-carrier-1.jpg" alt="Semirreboque cegonha (Car Carrier)" width="2079" height="765" decoding="async" loading="lazy">
+  <div class="type-photo-gallery"><img class="type-card-extra-photo" src="/assets/img/scor-products/trailers/car-carrier-2.jpg" alt="Semirreboque cegonha (Car Carrier) — Vista 2" loading="lazy" decoding="async" width="1728" height="2304"></div>
   <div class="type-card-content">
     <h3>Semirreboque cegonha (Car Carrier)</h3>
     <p class="type-use"><span class="field-label">Uso típico:</span> Transporte de veículos em dois níveis, com capacidade definida conforme o tamanho de cada veículo.</p>

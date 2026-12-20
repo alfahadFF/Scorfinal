@@ -22,8 +22,8 @@
     ],
     "axleWeightTitle": "Nota sobre carga por eje",
     "axleWeightNote": "Las especificaciones y dimensiones finales se determinan según el pedido del cliente y las normas de carga por eje del país de destino.",
-    "photoNote": "Se usa la misma foto temporal en los siete tipos hasta contar con imágenes específicas para cada uno.",
-    "photoAlt": "Foto ilustrativa compartida de un semirremolque",
+    "photoNote": "Ahora se muestran fotos específicas para cada uno de los siete tipos de semirremolque.",
+    "photoAlt": "Foto ilustrativa compartida de un semirremolque","photoView": "Vista",
     "contact": "Contacto",
     "metaDescription": "Semirremolques SCOR fabricados y suministrados a pedido. Conozca siete tipos configurables, sus especificaciones, equipos y consideraciones de carga por eje."
   },

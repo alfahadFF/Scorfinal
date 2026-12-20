@@ -7,11 +7,25 @@ from html.parser import HTMLParser
 import json
 import re
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "tools" / "catalog-localization"))
+import sync_product_category_menus
+
 DATA_DIR = Path(__file__).resolve().parent
 BASE_URL = "https://www.scor-sy.de"
 TRAILER_IMAGE = "/assets/img/scor-products/trailers/T1.jpg"
+TRAILER_ASSET_PATH = "/assets/img/scor-products/trailers"
+TRAILER_IMAGE_GROUPS = {
+    "flatbed": ("flatbed-2.jpg", "flatbed-1.jpg", "flatbed-3.jpg"),
+    "lowbed": tuple(f"lowbed-{i}.jpg" for i in range(1, 4)),
+    "tipper": ("tipper-2.jpg", "tipper-1.jpg", "tipper-3.jpg"),
+    "skeletal-chassis": ("skeletal-chassis-2.jpg", "skeletal-chassis-1.jpg", "skeletal-chassis-3.jpg"),
+    "fence-side-wall": tuple(f"fence-side-wall-{i}.jpg" for i in range(1, 3)),
+    "box-refrigerated": ("box-refrigerated-2.jpg", "box-refrigerated-1.jpg", "box-refrigerated-3.jpg"),
+    "car-carrier": tuple(f"car-carrier-{i}.jpg" for i in range(1, 3)),
+}
 LANGS = ("en", "ar", "de", "tr", "fr", "es-419", "pt-br", "af")
 HTML_LANG = {"en": "en", "ar": "ar", "de": "de", "tr": "tr", "fr": "fr", "es-419": "es-419", "pt-br": "pt-BR", "af": "af"}
 HREFLANG = {**HTML_LANG, "x-default": "en"}
@@ -56,6 +70,8 @@ CSS += r"""
 .type-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 5px 20px rgba(23,32,44,.05)}
 .type-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
 .type-card-photo{display:block;width:100%;height:176px;object-fit:contain;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line)}
+.type-photo-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 10px 10px}
+.type-card-extra-photo{display:block;width:100%;height:92px;object-fit:contain;padding:4px;border:1px solid var(--line);border-radius:9px;background:#fff}
 .photo-note{margin:5px 0 0;color:var(--muted);font-size:.82rem}
 .type-card-content{display:flex;flex:1;flex-direction:column;padding:18px 19px 20px}
 .type-card h3{margin:0 0 11px;font-size:1.16rem;line-height:1.32}
@@ -88,6 +104,13 @@ def locale_path(lang: str, relative: str) -> str:
 
 def absolute_url(path: str) -> str:
     return BASE_URL + path
+
+
+def trailer_image_paths(slug: str) -> list[str]:
+    filenames = TRAILER_IMAGE_GROUPS.get(slug, ())
+    if not filenames:
+        return [TRAILER_IMAGE]
+    return [f"{TRAILER_ASSET_PATH}/{filename}" for filename in filenames]
 
 
 def load_data(lang: str) -> dict:
@@ -170,8 +193,18 @@ def render_page(lang: str, data: dict) -> str:
         specs = "".join(f'<li dir="auto">{e(value)}</li>' for value in item["specs"])
         features = "".join(f'<li dir="auto">{e(value)}</li>' for value in item["features"])
         loading = "eager" if index == 0 else "lazy"
+        image_paths = trailer_image_paths(item["slug"])
+        image_alt = item["name"] if item["slug"] in TRAILER_IMAGE_GROUPS else ui["photoAlt"]
+        extra_photos = []
+        for view_number, image_path in enumerate(image_paths[1:], start=2):
+            alt_text = f"{item['name']} — {ui['photoView']} {view_number}"
+            extra_photos.append(
+                f'''<img class="type-card-extra-photo" src="{e(image_path)}" alt="{e(alt_text)}" loading="lazy" decoding="async">'''
+            )
+        extra_photo_markup = f'''<div class="type-photo-gallery">{"".join(extra_photos)}</div>''' if extra_photos else ""
+        extra_photo_block = f"\n  {extra_photo_markup}" if extra_photo_markup else ""
         cards.append(f'''<article class="type-card" id="{e(item['slug'])}">
-  <img class="type-card-photo" src="{e(TRAILER_IMAGE)}" alt="{e(ui['photoAlt'])}" width="2079" height="765" decoding="async" loading="{loading}">
+  <img class="type-card-photo" src="{e(image_paths[0])}" alt="{e(image_alt)}" width="2079" height="765" decoding="async" loading="{loading}">{extra_photo_block}
   <div class="type-card-content">
     <h3>{e(item['name'])}</h3>
     <p class="type-use"><span class="field-label">{e(ui['use'])}:</span> {e(item['use'])}</p>
@@ -383,12 +416,23 @@ def validate_data() -> dict[str, dict]:
         "category", "heroTitle", "cardSubtitle", "description", "allTypes", "use",
         "specifications", "features", "viewCategory", "requestQuote", "back",
         "commonOptionsTitle", "commonOptions", "axleWeightTitle", "axleWeightNote",
-        "photoNote", "photoAlt", "contact", "metaDescription",
+        "photoNote", "photoAlt", "photoView", "contact", "metaDescription",
     }
     reference_slugs = [
         "flatbed", "lowbed", "tipper", "skeletal-chassis", "fence-side-wall",
         "box-refrigerated", "car-carrier",
     ]
+    unknown_image_slugs = set(TRAILER_IMAGE_GROUPS) - set(reference_slugs)
+    if unknown_image_slugs:
+        raise ValueError(f"Photo mapping contains unknown trailer types: {sorted(unknown_image_slugs)}")
+    missing_image_slugs = set(reference_slugs) - set(TRAILER_IMAGE_GROUPS)
+    if missing_image_slugs:
+        raise ValueError(f"Photo mapping is missing trailer types: {sorted(missing_image_slugs)}")
+    asset_dir = ROOT / "assets" / "img" / "scor-products" / "trailers"
+    for filenames in TRAILER_IMAGE_GROUPS.values():
+        for filename in filenames:
+            if not (asset_dir / filename).is_file():
+                raise FileNotFoundError(f"Missing supplied trailer photo: {asset_dir / filename}")
     for lang, locale_data in data.items():
         missing = required_ui - set(locale_data.get("ui", {}))
         if missing:
@@ -415,6 +459,7 @@ def main() -> None:
         print(f"{out.relative_to(ROOT)}: page written; homepage and products cards updated")
     update_sitemap(ROOT / "sitemap.xml")
     update_sitemap(ROOT / "sitemap-products.xml")
+    sync_product_category_menus.sync_product_category_menus(ROOT)
     print("Updated the localized trailer category pages and both XML sitemaps.")
 
 
