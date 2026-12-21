@@ -39,3 +39,5 @@
 @media (max-width:520px){.scor-footer .sf-top-grid{grid-template-columns:1fr}.scor-footer .sf-wrap{padding:0 16px}}
 
 .official-text .company-lead{font-size:25px;font-weight:700;text-align:center;color:#151515;margin:4px 0 22px;padding-bottom:12px;border-bottom:3px solid #F5B400;letter-spacing:.01em}
+.official-text .brand-ownership{display:table;width:fit-content;max-width:100%;margin:-8px auto 22px;padding:8px 16px;border:1px solid #f1dfb3;border-inline-start:3px solid #F5B400;border-radius:8px;background:#fffaf0;color:#475467;font-size:14px;line-height:1.7;text-align:center}
+.official-text .brand-ownership bdi{direction:ltr;unicode-bidi:isolate}
