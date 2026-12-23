@@ -273,8 +273,14 @@ def assert_all_catalogs(source):
         language: tanker_trailer_sync.build_categories_for_language(language, approved_images, loc.ROOT)
         for language in suffix
     }
+    for categories in expected_new_categories.values():
+        for category in categories:
+            tanker_trailer_sync.keep_main_image_only(category.get('items', []))
     source_category = next(c for c in source['CATALOG'] if c.get('slug') == 'skid-steer-loaders')
-    assert source_category == catalog_pages.build_skid_category('en'), (
+    expected_source_category = catalog_pages.build_skid_category('en')
+    tanker_trailer_sync.keep_main_image_only(source_category.get('items', []))
+    tanker_trailer_sync.keep_main_image_only(expected_source_category.get('items', []))
+    assert source_category == expected_source_category, (
         'English source skid-steer category differs from its localized product pages'
     )
 
@@ -283,6 +289,18 @@ def assert_all_catalogs(source):
         text, data = parse_html_constants(path, names=('CATALOG', 'CATALOG_ADDITIONS', 'CATALOG_IMAGE_BANK'))
         assert_compact_image_bank(text, data['CATALOG_IMAGE_BANK'], path.name)
         catalog, additions = data['CATALOG'], data['CATALOG_ADDITIONS']
+        assert path.stat().st_size < 10_000_000, (
+            f'{path.name}: exceeds the 10 MB WhatsApp sharing limit ({path.stat().st_size:,} bytes)'
+        )
+        catalog_items = [item for category in catalog for item in category.get('items', [])]
+        catalog_items += [item for category in additions.values() for item in category.get('items', [])]
+        for item in catalog_items:
+            gallery = item.get('gallery', [])
+            assert len(gallery) <= 1, f'{path.name}: {item.get("display")} has more than one product photo'
+            if gallery:
+                assert item.get('hero') == gallery[0], (
+                    f'{path.name}: {item.get("display")} main card photo differs from detail photo'
+                )
         counts = all_category_counts(catalog, additions)
         assert set(counts) == expected_slugs, f'{path.name}: category set incomplete: {sorted(counts)}'
         expected_counts = expected_ar if language == 'ar' else EXPECTED
@@ -299,9 +317,9 @@ def assert_all_catalogs(source):
                 f'{path.name}: {expected_category["slug"]} differs from reviewed localized JSON/photo mapping'
             )
             for item in actual_category['items']:
-                assert item.get('gallery') and all(
+                assert len(item.get('gallery', [])) == 1 and all(
                     image.startswith('data:image/webp;base64,') for image in item['gallery']
-                ), f'{path.name}: {expected_category["slug"]}/{item.get("display")} is missing compressed gallery photos'
+                ), f'{path.name}: {expected_category["slug"]}/{item.get("display")} must have one compressed main photo'
         assert not any(category.get('slug') == 'truck-mounted-pumps' for category in catalog), (
             f'{path.name}: truck-mounted concrete pumps must remain a separate runtime addition'
         )
@@ -352,12 +370,14 @@ def assert_all_catalogs(source):
                 )
         else:
             expected_skid = catalog_pages.build_skid_category(language)
+            tanker_trailer_sync.keep_main_image_only(skid.get('items', []))
+            tanker_trailer_sync.keep_main_image_only(expected_skid.get('items', []))
             assert skid == expected_skid, (
                 f'{path.name}: skid-steer specs differ from the localized product pages'
             )
             assert_numeric_values_preserved([source_category], {}, [skid], {})
 
-    print('PASS all 8 catalogs: 14 categories, 9 tanker types, 7 semi-trailer types, 39 compressed type photos, 8 skid-steers, 13 separate truck pumps, RS attachment, complete HTML shell; no language selector')
+    print('PASS all 8 catalogs: 14 categories, one main photo per item, under 10 MB, 9 tanker types, 7 semi-trailer types, 8 skid-steers, 13 separate truck pumps, RS attachment, complete HTML shell; no language selector')
 
 
 def main():

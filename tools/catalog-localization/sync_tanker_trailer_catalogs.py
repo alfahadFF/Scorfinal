@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Add localized tanker and semi-trailer types to all standalone SCOR catalogs.
 
-Approved JPEG originals are left untouched. Catalog-only WebP data URIs are
-created in memory at a bounded size/quality and embedded so each catalog stays
-self-contained without copying the full-resolution source photos.
+Each catalog keeps only the main image per product, pruning additional gallery
+views before embedding its compact image bank. Approved JPEG originals remain
+untouched; retained catalog images use bounded, catalog-only WebP data URIs.
 """
 from __future__ import annotations
 
@@ -260,14 +260,38 @@ def _install_catalog_image_hydrator(text: str) -> str:
     return text[:position] + hydrator + text[position:]
 
 
+def keep_main_image_only(items: list[dict]) -> int:
+    """Keep only each product's designated main image and its caption."""
+    removed_views = 0
+    for item in items:
+        gallery = item.get("gallery")
+        if not isinstance(gallery, list):
+            gallery = []
+        hero = item.get("hero")
+        main_image = hero or (gallery[0] if gallery else None)
+        removed_views += max(0, len(gallery) - 1)
+        if main_image:
+            item["hero"] = main_image
+            item["gallery"] = [main_image]
+            if isinstance(item.get("galleryKinds"), list):
+                item["galleryKinds"] = item["galleryKinds"][:1]
+        else:
+            item["gallery"] = []
+            if isinstance(item.get("galleryKinds"), list):
+                item["galleryKinds"] = []
+    return removed_views
+
+
 def compact_catalog_image_data(text: str) -> tuple[str, dict[str, int]]:
-    """Store each embedded catalog photo once, keeping the file self-contained."""
+    """Keep one main photo per product and compact the self-contained image bank."""
     catalog, *_ = _parse_const(text, "CATALOG")
     additions, *_ = _parse_const(text, "CATALOG_ADDITIONS")
     try:
         image_bank, *_ = _parse_const(text, IMAGE_BANK_CONST)
     except ValueError:
         image_bank = {}
+    removed_views = sum(keep_main_image_only(category.get("items", [])) for category in catalog)
+    removed_views += sum(keep_main_image_only(category.get("items", [])) for category in additions.values())
     catalog = expand_catalog_image_refs(catalog, image_bank)
     additions = expand_catalog_image_refs(additions, image_bank)
     catalog, additions, image_bank, occurrences = _compact_catalog_images(catalog, additions)
@@ -279,6 +303,7 @@ def compact_catalog_image_data(text: str) -> tuple[str, dict[str, int]]:
         "image_uri_occurrences": occurrences,
         "unique_images": len(image_bank),
         "duplicate_image_references": max(0, occurrences - len(image_bank)),
+        "removed_gallery_views": removed_views,
     }
 
 
@@ -553,10 +578,12 @@ def _sync_catalog_text(text: str, lang: str, image_map: dict[str, str]) -> tuple
     catalog = _catalog_with_categories(catalog, categories)
     text = _set_const(text, "CATALOG", catalog)
     text = _upsert_category_buttons(text, categories)
-    text, embedded_stats = optimize_embedded_catalog_images(text)
     text, compact_stats = compact_catalog_image_data(text)
-    embedded_stats["duplicate_image_references"] = compact_stats["duplicate_image_references"]
-    embedded_stats["unique_images_in_bank"] = compact_stats["unique_images"]
+    text, embedded_stats = optimize_embedded_catalog_images(text)
+    text, final_compact_stats = compact_catalog_image_data(text)
+    embedded_stats["duplicate_image_references"] = final_compact_stats["duplicate_image_references"]
+    embedded_stats["unique_images_in_bank"] = final_compact_stats["unique_images"]
+    embedded_stats["removed_gallery_views"] = compact_stats["removed_gallery_views"]
     eager_count = text.count('loading="eager"')
     lazy_count = text.count('loading="lazy" decoding="async"')
     if eager_count:
@@ -594,6 +621,7 @@ def sync_catalogs(
     embedded_converted = 0
     duplicate_refs = 0
     unique_bank_images = 0
+    removed_gallery_views = 0
     for lang in LANGS:
         path = root / f"SCOR_Catalog_{SUFFIX[lang]}.html"
         if not path.is_file():
@@ -605,30 +633,30 @@ def sync_catalogs(
         embedded_converted += embedded_stats["converted_unique_payloads"]
         duplicate_refs += embedded_stats["duplicate_image_references"]
         unique_bank_images += embedded_stats["unique_images_in_bank"]
+        removed_gallery_views += embedded_stats["removed_gallery_views"]
         if updated != original:
             if check_only:
                 raise RuntimeError(f"{path.name}: catalog data or embedded images need synchronization")
             path.write_text(updated, encoding="utf-8")
             changed += 1
 
-    base64_per_catalog = image_stats["data_uri_bytes"]
     print(
         f"{'Verified' if check_only else 'Updated'} all {len(LANGS)} standalone catalogs "
         f"({changed} file(s) {'would change' if check_only else 'changed'})."
     )
     print(
-        f"Approved type photos: {image_stats['type_specific_sources']} plus 2 category covers; "
+        f"Approved source set: {image_stats['type_specific_sources']} type photos plus 2 category covers; "
         f"source bytes {image_stats['original_bytes']:,} -> WebP {image_stats['webp_bytes']:,} "
-        f"({100 * (1 - image_stats['webp_bytes'] / image_stats['original_bytes']):.1f}% smaller); "
-        f"unique new inline image data about {base64_per_catalog / 1024 / 1024:.2f} MiB per catalog "
-        f"before repeated fallbacks. Source JPEGs are unchanged."
+        f"({100 * (1 - image_stats['webp_bytes'] / image_stats['original_bytes']):.1f}% smaller). "
+        f"One main image per product is retained; source JPEGs are unchanged."
     )
     average_before = embedded_before / len(LANGS)
     average_after = embedded_after / len(LANGS)
     print(
-        f"Existing embedded catalog galleries: average unique payload {average_before / 1024 / 1024:.2f} -> "
+        f"Retained catalog images: average unique payload {average_before / 1024 / 1024:.2f} -> "
         f"{average_after / 1024 / 1024:.2f} MiB per catalog; "
-        f"{embedded_converted} locale-specific image payload(s) converted/resized."
+        f"{removed_gallery_views:,} additional gallery views omitted across locales; "
+        f"{embedded_converted} retained image payload(s) converted/resized."
     )
     print(
         f"Self-contained image deduplication: {duplicate_refs:,} repeated references now point to "
@@ -641,6 +669,7 @@ def sync_catalogs(
         "embedded_converted_payloads": embedded_converted,
         "deduplicated_image_references": duplicate_refs,
         "bank_image_entries": unique_bank_images,
+        "omitted_gallery_views": removed_gallery_views,
         **image_stats,
     }
 

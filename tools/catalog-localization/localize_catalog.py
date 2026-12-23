@@ -262,6 +262,12 @@ def translate_catalog(lang,dry=False):
     for ex in additions.values():
         if ex.get('label'): ex['label']=translate_text(ex['label'],lang)
         for item in ex.get('items',[]): translate_item(item,lang)
+    # Keep catalogs lightweight and synchronize the tile image with the single
+    # main photo shown in each localized product detail.
+    for category in catalog:
+        catalog_sync.keep_main_image_only(category.get('items', []))
+    for ex in additions.values():
+        catalog_sync.keep_main_image_only(ex.get('items', []))
     ui={k:translate_text(v,lang) for k,v in ui.items()}
 
     statics={
